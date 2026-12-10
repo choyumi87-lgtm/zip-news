@@ -8,7 +8,7 @@
 <div class="stats"><div class="stat"><span>수집된 뉴스</span><b id="total">–</b></div><div class="stat"><span>추천 소재 (80점 이상)</span><b id="hot">–</b></div><div class="stat"><span>제작 예정</span><b id="planned">–</b></div><div class="stat"><span>제작 완료</span><b id="done">–</b></div></div>
 <div class="section"><div class="filterrow"><input class="search" id="search" placeholder="지역·단지명·이슈 검색 (예: 강남, 재초환)"><select class="selector" id="range"><option value="1">최근 24시간</option><option value="3" selected>최근 3일</option><option value="7">최근 7일</option><option value="0">전체 수집 기사</option></select><select class="selector" id="source"><option value="all">모든 언론사</option></select></div><div class="tags" id="categories"></div><div class="switches"><label><input type="checkbox" id="savedOnly"> 저장한 기사만</label><label><input type="checkbox" id="notDone"> 제작 완료 제외</label><span style="margin-left:auto">※ 숏츠 점수는 제목 기반 참고 지표입니다.</span></div></div>
 <div id="notice" class="notice" style="display:none"></div>
-<div class="heading"><h2 id="listTitle">추천 뉴스</h2><select id="sort" class="sort"><option value="score">숏츠 추천순</option><option value="latest">최신순</option></select></div><div id="list"></div><div class="section help"><b>어떻게 사용하나요?</b> 기사별로 「숏츠 프롬프트 복사」를 누른 후 ChatGPT 채팅창에 붙여 넣으면 됩니다. AI가 실제 기사 원문을 열람할 수 있도록 기사 링크도 포함됩니다. 기사 상태와 저장 표시는 이 브라우저에만 저장되며 다른 PC와 자동 동기화되지는 않습니다.<div style="margin-top:8px">기사 제목·언론사·발행 시간·링크는 Google 뉴스 RSS 검색 결과를 활용합니다. 뉴스 기사 전문이나 사진을 재배포하지 않습니다. 원문 기사의 수치·사실관계는 반드시 확인하세요.</div><button class="act" id="export" style="margin-top:11px">나의 제작 목록 백업(JSON)</button><label class="act" style="display:inline-block;margin-top:11px">백업 불러오기<input id="import" type="file" accept="application/json" hidden></label></div>
+<div class="heading"><h2 id="listTitle">추천 뉴스</h2><select id="sort" class="sort"><option value="score">숏츠 추천순</option><option value="latest">최신순</option></select></div><div id="list"></div><div class="section help"><b>어떻게 사용하나요?</b> 기사별 「ChatGPT로 숏츠 기획 ↗」를 누르면 새 탭의 ChatGPT 입력창에 해당 기사의 제목·언론사·링크와 숏츠 기획 요청문이 채워집니다. ChatGPT에서 전송 버튼을 누르세요. 입력이 채워지지 않는 환경에서는 「프롬프트 복사」 버튼을 사용하세요. 기사 전문은 자동으로 전달되지 않습니다. 기사 상태와 저장 표시는 이 브라우저에만 저장되며 다른 PC와 자동 동기화되지는 않습니다.<div style="margin-top:8px">기사 제목·언론사·발행 시간·링크는 Google 뉴스 RSS 검색 결과를 활용합니다. 뉴스 기사 전문이나 사진을 재배포하지 않습니다. 원문 기사의 수치·사실관계는 반드시 확인하세요.</div><button class="act" id="export" style="margin-top:11px">나의 제작 목록 백업(JSON)</button><label class="act" style="display:inline-block;margin-top:11px">백업 불러오기<input id="import" type="file" accept="application/json" hidden></label></div>
 <footer>ZIP NEWS · 개인 숏츠 제작을 위한 뉴스 큐레이션 · 외부 언론사와 무관한 독립 도구</footer></main><div id="toast" class="toast" role="status"></div>
 <script>
 'use strict';
@@ -31,7 +31,13 @@ article.innerHTML=`<div class="cardtop"><div class="badges"><span class="pill">$
 const actions=article.querySelector('.actions');
 const add=(label,fn,primary=false)=>{let b=document.createElement('button');b.className='act'+(primary?' primary':'');b.textContent=label;b.addEventListener('click',fn);actions.append(b)};
 const link=document.createElement('a');link.className='act';link.href=a.link;link.target='_blank';link.rel='noopener noreferrer';link.textContent='기사 원문 ↗';actions.append(link);
-add('숏츠 프롬프트 복사',()=>copyText(promptText(a)),true);
+add('ChatGPT로 숏츠 기획 ↗',()=>{
+  const url='https://chatgpt.com/?q='+encodeURIComponent(promptText(a));
+  const opened=window.open(url,'_blank');
+  if(opened){opened.opener=null;}
+  else {copyText(promptText(a));toast('새 탭이 차단되어 프롬프트를 복사했습니다. ChatGPT에 붙여 넣으세요.');}
+},true);
+add('프롬프트 복사',()=>copyText(promptText(a)));
 add(fav?'★ 저장됨':'☆ 저장',()=>{favorites[id]=!favorites[id];save();render()});
 const sel=document.createElement('select');sel.className='status';sel.setAttribute('aria-label','제작 상태');for(const [value,label] of [['','상태 미지정'],['planned','제작 예정'],['done','제작 완료'],['hold','보류']])sel.add(new Option(label,value));sel.value=status;sel.addEventListener('change',()=>{if(sel.value)statuses[id]=sel.value;else delete statuses[id];save();setStats();render()});actions.append(sel);
 return article;}
