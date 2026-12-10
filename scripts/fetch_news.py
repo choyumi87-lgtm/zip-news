@@ -50,7 +50,7 @@ def classify(title,excerpt):
     best=max(scores,key=scores.get)
     return best if scores[best] else '기타'
 
-def score(title):
+def old_score(title):
     n=45
     if re.search(r'\d[\d,.]*(?:억|조|만|%|배|가구|채|원)',title):n+=15
     if re.search(r'\d+(?:\.\d+)?%',title):n+=7
@@ -59,6 +59,33 @@ def score(title):
     if any(w in title for w in ['?','…','!','왜','어쩌나','무슨','대체']):n+=7
     if any(w in title for w in ['집값','분양가','세금','대출','부담금']):n+=5
     return min(99,n)
+
+def potential_score(title):
+    """Heuristic out of 40, not a prediction of YouTube performance."""
+    points = 8
+    if re.search(r'\d[\d,.]*(?:억|조|만|%|배|가구|채|원)', title): points += 9
+    if re.search(r'\d+(?:\.\d+)?%', title): points += 3
+    if any(w in title for w in ['역전','반전','급등','급락','폭등','폭락','논란','갈등','충격','반발','무산','폭탄','뒤집']): points += 9
+    if any(w.lower() in title.lower() for w in ['서울','강남','수도권','GTX','재건축','청약','집값','종부세','대출']): points += 6
+    if any(w in title for w in ['?','…','왜','어쩌나','대체','결국']): points += 5
+    return min(40, points)
+
+def novelty_score(row, previous_rows):
+    """Compare earlier coverage during the 72 hours preceding this story.
+
+    This measures *news coverage* only, not whether a YouTube short was made.
+    """
+    current=dt.datetime.fromisoformat(row['published'])
+    older=[]
+    for other in previous_rows:
+        if other['id']==row['id'] or other['title']==row['title']: continue
+        try: other_time=dt.datetime.fromisoformat(other['published'])
+        except (TypeError,ValueError,KeyError): continue
+        hours=(current-other_time).total_seconds()/3600
+        if 0 < hours <= 72 and similar(row['title'],other['title']): older.append(other)
+    if len(older)>=3: return 0,'반복 보도',len(older)
+    if len(older)>=1: return 10,'유사 보도 있음',len(older)
+    return 25,'새 이슈 후보',0
 
 def tokens(s):
     return {w for w in re.sub(r'[^0-9가-힣a-zA-Z ]',' ',s.lower()).split() if len(w)>1 and w not in STOP}
@@ -83,7 +110,7 @@ def get_feed(query):
         age=(dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(published)).total_seconds()
         if age>7*86400 or age< -1800:continue
         excerpt=clean(item.findtext('description'))[:220]
-        result.append({'id':(item.findtext('guid') or link).strip()[:500], 'title':title,'source':source,'link':link,'published':published,'category':classify(title,excerpt),'excerpt':excerpt if excerpt!=title else '','score':score(title),'relatedCount':0})
+        result.append({'id':(item.findtext('guid') or link).strip()[:500], 'title':title,'source':source,'link':link,'published':published,'category':classify(title,excerpt),'excerpt':excerpt if excerpt!=title else '','score':0,'relatedCount':0})
     return result
 
 def main():
@@ -96,15 +123,56 @@ def main():
     for r in rows:
         key=re.sub(r'\s+','',r['title']).lower()
         if key not in exact or r['published']>exact[key]['published']:exact[key]=r
+    unique=sorted(exact.values(),key=lambda x:x['published'],reverse=True)
+    # Preserve seven days of earlier headlines across scheduled runs. These are
+    # comparison candidates only: no full-text copies, engagement numbers or images.
+    history_path=OUTPUT.parent/'headline_history.json'
+    history=[]
+    if history_path.exists():
+        try: history=json.loads(history_path.read_text(encoding='utf-8')).get('headlines',[])
+        except (OSError,ValueError,TypeError): history=[]
+    now=dt.datetime.now(dt.timezone.utc)
+    fresh=[]
+    for h in history:
+        if not all(h.get(k) for k in ('title','id','published')): continue
+        try:
+            if 0 <= (now-dt.datetime.fromisoformat(h['published'])).total_seconds() < 7*86400: fresh.append(h)
+        except (ValueError,TypeError): pass
+    history=fresh
+    candidate_by_id={h['id']:h for h in history}
+    for row in unique: candidate_by_id[row['id']]={k:row[k] for k in ('id','title','published')}
+    candidates=list(candidate_by_id.values())
     grouped=[]
-    for r in sorted(exact.values(),key=lambda x:x['published'],reverse=True):
+    for r in unique:
         match=next((x for x in grouped if similar(x['title'],r['title'])),None)
         if match:match['relatedCount']+=1
         else:grouped.append(r)
     grouped=grouped[:300]
     if not grouped:raise RuntimeError('No usable RSS articles; previous data preserved. '+str(errors[:3]))
-    payload={'updatedAt':dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),'count':len(grouped),'articles':grouped,'source':'Google News RSS 검색 결과','notes':'숏츠 점수는 제목의 수치와 키워드를 평가하며 실제 조회수를 예측하지 않습니다.'}
+    for row in grouped:
+        potential=potential_score(row['title'])
+        novelty,label,related=novelty_score(row,candidates)
+        row['score']=potential+novelty  # Available evidence: at most 65/100
+        row['potentialScore']=potential
+        row['noveltyScore']=novelty
+        row['noveltyLabel']=label
+        row['priorCoverageCount']=related
+        row['engagementScore']=None
+        row['engagementStatus']='데이터 없음'
+        row['scoreAvailableMax']=65
+        row['scoreMax']=100
+        row['scoreCoveragePercent']=65
+        row['scoreReasons']=[
+            '제목 기반 숏츠 적합성: '+str(potential)+'/40점 (규칙 기반 추정)',
+            '72시간 뉴스 중복도: '+str(novelty)+'/25점 ('+label+')',
+            '기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)'
+        ]
+    payload={'updatedAt':dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),
+             'count':len(grouped),'articles':grouped,'source':'Google News RSS 검색 결과',
+             'scoreModelVersion':2,
+             'notes':'표시 점수는 평가 가능한 최대 65점 중 획득점수입니다. 참여도 35점은 실제 데이터를 확보하지 못해 미평가하며, 신규성은 뉴스 보도 기준(숏츠 제작 여부 아님)입니다.'}
     OUTPUT.parent.mkdir(parents=True,exist_ok=True)
+    history_path.write_text(json.dumps({'updatedAt':payload['updatedAt'],'headlines':candidates[:1400]},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     OUTPUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('Saved',len(grouped),'stories; feed errors:',errors[:3])
 
