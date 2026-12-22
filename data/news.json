@@ -1,7 +1,357 @@
 {
-  "updatedAt": "2026-12-22T12:59:15+00:00",
+  "updatedAt": "2026-12-22T15:53:55+00:00",
   "count": 300,
   "articles": [
+    {
+      "id": "CBMiakFVX3lxTE9tb2g5Rm1SRTZDeXZhRE02UnVZU3NoVUMzR0dUVXVpalZiclVvN3dSSjJBc3ZjQ1d5ZlpJSFQ0Q01WaXRuTHZmOWNVdklEaUdYelJFTjR0TURBOHN2MUJvSDBuZkM0QnlEb0E",
+      "title": "국토부, 외국인 부동산 위법 의심 543건…국세청 통보 2.8배로 급증",
+      "source": "OBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tb2g5Rm1SRTZDeXZhRE02UnVZU3NoVUMzR0dUVXVpalZiclVvN3dSSjJBc3ZjQ1d5ZlpJSFQ0Q01WaXRuTHZmOWNVdklEaUdYelJFTjR0TURBOHN2MUJvSDBuZkM0QnlEb0E?oc=5",
+      "published": "2026-12-22T15:31:05+00:00",
+      "category": "정책·규제",
+      "excerpt": "국토부, 외국인 부동산 위법 의심 543건…국세청 통보 2.8배로 급증 OBC 뉴스",
+      "score": 32,
+      "relatedCount": 2,
+      "potentialScore": 22,
+      "noveltyScore": 10,
+      "noveltyLabel": "유사 보도 있음",
+      "priorCoverageCount": 2,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 22/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiZkFVX3lxTFAzNm9iNXdIaDdDdW91TGkzTnZReXZlWDdCZldIX05BU29wLWQ1TGE3QkVqdjlLci1nVWNCb202Q2Ztb2dzbjRYejFnT3F1NHBEX0VCbzlJcmFadmRKUHBwTG5JNTNOQQ",
+      "title": "한진·GS건설, 아파트 단지 로봇 배송물류체계 구축 추진",
+      "source": "콜드체인뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzNm9iNXdIaDdDdW91TGkzTnZReXZlWDdCZldIX05BU29wLWQ1TGE3QkVqdjlLci1nVWNCb202Q2Ztb2dzbjRYejFnT3F1NHBEX0VCbzlJcmFadmRKUHBwTG5JNTNOQQ?oc=5",
+      "published": "2026-12-22T15:29:00+00:00",
+      "category": "기타",
+      "excerpt": "한진·GS건설, 아파트 단지 로봇 배송물류체계 구축 추진 콜드체인뉴스",
+      "score": 33,
+      "relatedCount": 0,
+      "potentialScore": 8,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiS0FVX3lxTE9qMDBJM1RmdlhfWENZX0FocGlCT24xYUE1alJxRGd2cVhaMHVjSjU4NDJsU0xib2NzQ19QX3hzM0VaNDFLZUVvMEFycw",
+      "title": "부산도시공사, 공공주택 디자인 기준 만든다…민간 아파트 수준 품질 목표",
+      "source": "아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qMDBJM1RmdlhfWENZX0FocGlCT24xYUE1alJxRGd2cVhaMHVjSjU4NDJsU0xib2NzQ19QX3hzM0VaNDFLZUVvMEFycw?oc=5",
+      "published": "2026-12-22T15:12:39+00:00",
+      "category": "기타",
+      "excerpt": "부산도시공사, 공공주택 디자인 기준 만든다…민간 아파트 수준 품질 목표 아이뉴스24",
+      "score": 38,
+      "relatedCount": 0,
+      "potentialScore": 13,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiS0FVX3lxTE9YNENVcXdjY2Zxa1pEc20tMXZnODdlRUFvcFE2V0VyOXJYT2xiX2RETno5Y1V3M1F5MU5nQmEwaldOdGxhb3pBckVSaw",
+      "title": "\"맞벌이로 마련한 9억원 아파트를\"⋯이혼 요구 받은 남편이 한 짓 [결혼과 이혼]",
+      "source": "아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YNENVcXdjY2Zxa1pEc20tMXZnODdlRUFvcFE2V0VyOXJYT2xiX2RETno5Y1V3M1F5MU5nQmEwaldOdGxhb3pBckVSaw?oc=5",
+      "published": "2026-12-22T15:05:00+00:00",
+      "category": "기타",
+      "excerpt": "\"맞벌이로 마련한 9억원 아파트를\"⋯이혼 요구 받은 남편이 한 짓 [결혼과 이혼] 아이뉴스24",
+      "score": 42,
+      "relatedCount": 0,
+      "potentialScore": 17,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 17/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiYEFVX3lxTFAyZFBxUjZ5V0FZVWE1X1IzMkp5bXhsY04wbE15cjNQdm1Ub1RVVVJqT1RYZ0Q1NUd6MGk1X296N0FVZEJWTWpjeTNKVUlzcmhUaWRIQUhZNTU3aVhib3gzb9IBeEFVX3lxTFBFaDZ6bHRXbGhvRW40VXNFU2V1Wi1COWRVZ212NzdzU0NSak55SnMxZDhwbjY1SWxoYlIzUkc2WkFsbFJpSk5POXAwSHpsOUZGVzVhWldJcDJJbmdaRE4zeWtTOGxqOExZclZMQjNkWVotQl95M0NROQ",
+      "title": "이혼하자니 9억 아파트 시누이에게 '증여'한 남편…아내 몫은 없을까",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyZFBxUjZ5V0FZVWE1X1IzMkp5bXhsY04wbE15cjNQdm1Ub1RVVVJqT1RYZ0Q1NUd6MGk1X296N0FVZEJWTWpjeTNKVUlzcmhUaWRIQUhZNTU3aVhib3gzb9IBeEFVX3lxTFBFaDZ6bHRXbGhvRW40VXNFU2V1Wi1COWRVZ212NzdzU0NSak55SnMxZDhwbjY1SWxoYlIzUkc2WkFsbFJpSk5POXAwSHpsOUZGVzVhWldJcDJJbmdaRE4zeWtTOGxqOExZclZMQjNkWVotQl95M0NROQ?oc=5",
+      "published": "2026-12-22T15:00:00+00:00",
+      "category": "기타",
+      "excerpt": "이혼하자니 9억 아파트 시누이에게 '증여'한 남편…아내 몫은 없을까 뉴시스",
+      "score": 47,
+      "relatedCount": 0,
+      "potentialScore": 22,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 22/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiY0FVX3lxTE1JY1o4MHNOdFhBRmRpSVh0dmZieEhqbG1NUmlJVldFV0g3OEpDWXBrV0F4WG9DaTB6bHpjaS0tWWlaOS0zUXlQcHlaZXBfQV9HZzNKSjdzVkpHeW9XR1hvQjg5cw",
+      "title": "고위공직자 56명 평균 재산 20억…강상희 전기연구원장 69억 1위",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JY1o4MHNOdFhBRmRpSVh0dmZieEhqbG1NUmlJVldFV0g3OEpDWXBrV0F4WG9DaTB6bHpjaS0tWWlaOS0zUXlQcHlaZXBfQV9HZzNKSjdzVkpHeW9XR1hvQjg5cw?oc=5",
+      "published": "2026-12-22T15:00:00+00:00",
+      "category": "기타",
+      "excerpt": "고위공직자 56명 평균 재산 20억…강상희 전기연구원장 69억 1위 한겨레",
+      "score": 47,
+      "relatedCount": 0,
+      "potentialScore": 22,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 22/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiakFVX3lxTE9sb05zVlBMdG5JR2dsQ0xtRWF3X1dtb0l6bnBzaGtGODhFLXJGLTM5UEZ6ejBiSEI0SEdfaE91aFhzM0Z6ZVNqMFdnWDhxLWp0dXVUNXVaQWNIYkUzc3VmdG9iWjRXekhEb1E",
+      "title": "인천시, 내항 재개발 대비 악취 실태 조사 완료",
+      "source": "경기도민일보 미디어",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sb05zVlBMdG5JR2dsQ0xtRWF3X1dtb0l6bnBzaGtGODhFLXJGLTM5UEZ6ejBiSEI0SEdfaE91aFhzM0Z6ZVNqMFdnWDhxLWp0dXVUNXVaQWNIYkUzc3VmdG9iWjRXekhEb1E?oc=5",
+      "published": "2026-12-22T14:58:21+00:00",
+      "category": "재건축·재개발",
+      "excerpt": "인천시, 내항 재개발 대비 악취 실태 조사 완료 경기도민일보 미디어",
+      "score": 33,
+      "relatedCount": 0,
+      "potentialScore": 8,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiakFVX3lxTE1mcENhZWd4Mml5NzlCWFVuRExnSndrUVJFcHVudzFPR1JGVWZxQk8xcXN5emowN1M2ZFRSYjN5dnRVQ3hNYWxhdEFkVlJBZi10dWZWblpZcExsSlhBdFJUcnZsTnZIV2FVOWc",
+      "title": "인천항 내항 1·8부두 재개발사업, 20년 숙원 끝 착공 시작",
+      "source": "경기도민일보 미디어",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mcENhZWd4Mml5NzlCWFVuRExnSndrUVJFcHVudzFPR1JGVWZxQk8xcXN5emowN1M2ZFRSYjN5dnRVQ3hNYWxhdEFkVlJBZi10dWZWblpZcExsSlhBdFJUcnZsTnZIV2FVOWc?oc=5",
+      "published": "2026-12-22T14:58:17+00:00",
+      "category": "재건축·재개발",
+      "excerpt": "인천항 내항 1·8부두 재개발사업, 20년 숙원 끝 착공 시작 경기도민일보 미디어",
+      "score": 18,
+      "relatedCount": 1,
+      "potentialScore": 8,
+      "noveltyScore": 10,
+      "noveltyLabel": "유사 보도 있음",
+      "priorCoverageCount": 1,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMib0FVX3lxTFBaNndaRXhfSzJzbVFIeDlMcmYwMHYtSEpoY2dSUzNNU2N2ZWd3ZlRpTVNqZXBuYjA2MGQxcTBVZnhLSFFBTFBOdVN0R0VwanN4RHFRY083Tm5lUk9FNDZhMXk0Z1E3aXR4aW44MWsxUQ",
+      "title": "월 1299만원 버는 4인 가구도 공공임대…중대형 아파트 개조해 ‘분할 임대’ 추진 [2027 경제정책방향]",
+      "source": "서울신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaNndaRXhfSzJzbVFIeDlMcmYwMHYtSEpoY2dSUzNNU2N2ZWd3ZlRpTVNqZXBuYjA2MGQxcTBVZnhLSFFBTFBOdVN0R0VwanN4RHFRY083Tm5lUk9FNDZhMXk0Z1E3aXR4aW44MWsxUQ?oc=5",
+      "published": "2026-12-22T14:51:51+00:00",
+      "category": "정책·규제",
+      "excerpt": "월 1299만원 버는 4인 가구도 공공임대…중대형 아파트 개조해 ‘분할 임대’ 추진 [2027 경제정책방향] 서울신문",
+      "score": 47,
+      "relatedCount": 0,
+      "potentialScore": 22,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 22/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMia0FVX3lxTE40WFVfZmlfTnYtT0s4ckpDWFpTNDJXU0x1aHlzU2NId1J2eHZJek9ORXVSemJXVWxkdjFCS1lwZVNIZW9xX2F5cWE4S19UN3EtQzBDS1RCZ1hEWFZmdFhzSG8xdmNfa0VNd0pZ",
+      "title": "내 돈 한 푼 없이 18억 아파트 산 외국인…부동산 거래 들여다보니",
+      "source": "주간조선",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40WFVfZmlfTnYtT0s4ckpDWFpTNDJXU0x1aHlzU2NId1J2eHZJek9ORXVSemJXVWxkdjFCS1lwZVNIZW9xX2F5cWE4S19UN3EtQzBDS1RCZ1hEWFZmdFhzSG8xdmNfa0VNd0pZ?oc=5",
+      "published": "2026-12-22T14:30:28+00:00",
+      "category": "기타",
+      "excerpt": "내 돈 한 푼 없이 18억 아파트 산 외국인…부동산 거래 들여다보니 주간조선",
+      "score": 47,
+      "relatedCount": 0,
+      "potentialScore": 22,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 22/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMic0FVX3lxTFBtRlJsdXR6MlVMN3ZuZGtuYUZLMUIyUEdxRFppY1BUOXd4aWVDNTd3Q190TmpLd0oxc2Q0WmUzSEt1aVJOam9MbkdGUW9iN3NITnA5SEtmSjJXb2RJQ25RcURTdzltUGNwejZMWFV5RGpXODA",
+      "title": "보증금 못 받았는데 새 세입자 입주…법원 \"점유 침탈\"",
+      "source": "뉴스프리존",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtRlJsdXR6MlVMN3ZuZGtuYUZLMUIyUEdxRFppY1BUOXd4aWVDNTd3Q190TmpLd0oxc2Q0WmUzSEt1aVJOam9MbkdGUW9iN3NITnA5SEtmSjJXb2RJQ25RcURTdzltUGNwejZMWFV5RGpXODA?oc=5",
+      "published": "2026-12-22T14:11:39+00:00",
+      "category": "공급·교통",
+      "excerpt": "보증금 못 받았는데 새 세입자 입주…법원 \"점유 침탈\" 뉴스프리존",
+      "score": 38,
+      "relatedCount": 0,
+      "potentialScore": 13,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiVkFVX3lxTE9NZzN0d1dsZF9zaXNuNk9fb283bnBfcGtNeTlsSWZJa2x1TEpsMU5uWjhfSHVGaHVudDlkbmtnZUFVRk45c3ZqQTlOdUVjdkhOSmt4WXpn",
+      "title": "2026 연말정산 세대별 환급 전략 총정리｜청년 월세·50대 교육비 공제·식비 아끼는 세테크",
+      "source": "고향사랑기부제 위기브",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NZzN0d1dsZF9zaXNuNk9fb283bnBfcGtNeTlsSWZJa2x1TEpsMU5uWjhfSHVGaHVudDlkbmtnZUFVRk45c3ZqQTlOdUVjdkhOSmt4WXpn?oc=5",
+      "published": "2026-12-22T13:28:28+00:00",
+      "category": "임대차",
+      "excerpt": "2026 연말정산 세대별 환급 전략 총정리｜청년 월세·50대 교육비 공제·식비 아끼는 세테크 고향사랑기부제 위기브",
+      "score": 33,
+      "relatedCount": 0,
+      "potentialScore": 8,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMia0FVX3lxTFBLSjhreHFiNDRHUURnSWRRa3lHaHd2WWdyOXBma1hEVGI3UGZIM3Y4VkNPU2lYREpqQkdyRFg3V3JkUWxtZ0dTQUtLLTVIMnh5VDNqUXFfM1FwWm1PZm9MZWJIeEI5Tjgzbzg4",
+      "title": "성남시, 분당 재건축 수요 외면한 정부 물량 배정에 강한 유감",
+      "source": "CNB뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLSjhreHFiNDRHUURnSWRRa3lHaHd2WWdyOXBma1hEVGI3UGZIM3Y4VkNPU2lYREpqQkdyRFg3V3JkUWxtZ0dTQUtLLTVIMnh5VDNqUXFfM1FwWm1PZm9MZWJIeEI5Tjgzbzg4?oc=5",
+      "published": "2026-12-22T13:05:41+00:00",
+      "category": "정책·규제",
+      "excerpt": "성남시, 분당 재건축 수요 외면한 정부 물량 배정에 강한 유감 CNB뉴스",
+      "score": 39,
+      "relatedCount": 0,
+      "potentialScore": 14,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMibEFVX3lxTE5YVEpqeGdOY1N6UnJNMEEtUDV3QVZITUk0dTJxVmRlT1dkLU9zZk9uX3k0b2daZTlvMm01R1RnYnFlbDJvR3l4eVZ6cm9raDBTRGY2SmUtLTdzVWRWb2dZLWtESFdGZ3hyYk9Tcg",
+      "title": "국토부, 외국인 부동산 위법 의심 행위 543건 적발...관계기관 통보",
+      "source": "도농라이프타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YVEpqeGdOY1N6UnJNMEEtUDV3QVZITUk0dTJxVmRlT1dkLU9zZk9uX3k0b2daZTlvMm01R1RnYnFlbDJvR3l4eVZ6cm9raDBTRGY2SmUtLTdzVWRWb2dZLWtESFdGZ3hyYk9Tcg?oc=5",
+      "published": "2026-12-22T12:58:21+00:00",
+      "category": "정책·규제",
+      "excerpt": "국토부, 외국인 부동산 위법 의심 행위 543건 적발...관계기관 통보 도농라이프타임즈",
+      "score": 8,
+      "relatedCount": 3,
+      "potentialScore": 8,
+      "noveltyScore": 0,
+      "noveltyLabel": "반복 보도",
+      "priorCoverageCount": 5,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 0/25점 (반복 보도)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
     {
       "id": "CBMia0FVX3lxTFBta241STFrOGFtck4wY3QtZ0NDeFZYalBSakZVU2tsRzhNZ3VvQmhZUDM0Smp0NmZJc2NlYWtrblhsZndvbzZLWTA3R1RydERIMS1UUnc2UVk0S1RrdGJlT0otZF8tekF5RXA00gFwQVVfeXFMTlRvYUxtOXluUVN3eVFhY2dlZWYyamNfb2U0WUxPSHNMWEdfdDhHNVNXb1FoSlc2N1RfU1dfR2MwcWF2OUx2RFRXZkFLNjlxNzFyRDRzejF1RGMzbmQ4dURiNHhfcEwya0x2aVVGM0tQRQ",
       "title": "2550억 강남 빌딩을 전액 현금으로…넥슨家 20대 자매, 월세만 7억",
@@ -28,6 +378,31 @@
       ]
     },
     {
+      "id": "CBMiZkFVX3lxTFBsc0xTemtmZktIM0J4dGdnaV9jWW4ydXFvdmI3VnRmcmE2YXJiOWRyalpwd0pLdUFydkF0cDg3cnVVV0pBMHZXNWV0MlptOEpJSkRvSmpOUE9Ucl8xR0VfYm9wNXc0QQ",
+      "title": "200억 기부한 장나라, 사는 집은 10억 일산 아파트…대출 3.8억 갚는 데 23년",
+      "source": "제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsc0xTemtmZktIM0J4dGdnaV9jWW4ydXFvdmI3VnRmcmE2YXJiOWRyalpwd0pLdUFydkF0cDg3cnVVV0pBMHZXNWV0MlptOEpJSkRvSmpOUE9Ucl8xR0VfYm9wNXc0QQ?oc=5",
+      "published": "2026-12-22T12:54:57+00:00",
+      "category": "세금·대출",
+      "excerpt": "200억 기부한 장나라, 사는 집은 10억 일산 아파트…대출 3.8억 갚는 데 23년 제민일보",
+      "score": 53,
+      "relatedCount": 0,
+      "potentialScore": 28,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 28/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
       "id": "CBMiaEFVX3lxTE5GcnRFWVRqYTFmYUdzX0JmclJ4Uzd6d2VwWDFaaFRDRTRJMHZxZ1BkaUpXRWhraFhVZC1WMGpndndzRVlkUms1ZkVaUWVSaFZwLWxtZENnam93aUd5UTU2eC1xMUFiMXd2",
       "title": "강성삼 경기도의원 “GH 전세임대 피해 신혼부부 보증금 4천만 원 반환, 도지사·GH의 적극적인 해결 노력에 감사”",
       "source": "뉴스피크",
@@ -36,11 +411,11 @@
       "category": "임대차",
       "excerpt": "강성삼 경기도의원 “GH 전세임대 피해 신혼부부 보증금 4천만 원 반환, 도지사·GH의 적극적인 해결 노력에 감사” 뉴스피크",
       "score": 18,
-      "relatedCount": 2,
+      "relatedCount": 1,
       "potentialScore": 8,
       "noveltyScore": 10,
       "noveltyLabel": "유사 보도 있음",
-      "priorCoverageCount": 2,
+      "priorCoverageCount": 1,
       "engagementScore": null,
       "engagementStatus": "데이터 없음",
       "scoreAvailableMax": 65,
@@ -53,13 +428,13 @@
       ]
     },
     {
-      "id": "CBMib0FVX3lxTE5TWUttU1FPQU1EdHh2SFNwM1l5NXBfTVdSaHFwYkxIMzNJZmRRaXhQRjE3NkVpTnFQTlVlSWJsc2l4dU80V2hlSUNqS1lCYlRBOFVub3FwNDJleHZhWG11UnR6ZDc2aldlRXVPYTFuaw",
+      "id": "CBMibEFVX3lxTE1nM3Q1NzFPTlpkMVFKd3V0bmhFUXZJZzByR2NiOUpZSWFiQWZMUmdKbHpZWTNwemdnWUlVVTF2N1lJemJXU1NCdzNkbF9qZG1UNTMtcFNBTG9jazJSRUR0anNybHJFNWltSENGcA",
       "title": "“1000~2000세대 단지에 전세가 1~2개뿐”…전월세 불안, ‘외곽 내집마련’ 불쏘시개 되나",
-      "source": "프리진뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TWUttU1FPQU1EdHh2SFNwM1l5NXBfTVdSaHFwYkxIMzNJZmRRaXhQRjE3NkVpTnFQTlVlSWJsc2l4dU80V2hlSUNqS1lCYlRBOFVub3FwNDJleHZhWG11UnR6ZDc2aldlRXVPYTFuaw?oc=5",
+      "source": "프리진경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nM3Q1NzFPTlpkMVFKd3V0bmhFUXZJZzByR2NiOUpZSWFiQWZMUmdKbHpZWTNwemdnWUlVVTF2N1lJemJXU1NCdzNkbF9qZG1UNTMtcFNBTG9jazJSRUR0anNybHJFNWltSENGcA?oc=5",
       "published": "2026-12-22T12:31:15+00:00",
       "category": "임대차",
-      "excerpt": "“1000~2000세대 단지에 전세가 1~2개뿐”…전월세 불안, ‘외곽 내집마련’ 불쏘시개 되나 프리진뉴스",
+      "excerpt": "“1000~2000세대 단지에 전세가 1~2개뿐”…전월세 불안, ‘외곽 내집마련’ 불쏘시개 되나 프리진경제",
       "score": 38,
       "relatedCount": 0,
       "potentialScore": 13,
@@ -78,10 +453,85 @@
       ]
     },
     {
-      "id": "CBMickFVX3lxTFA1REx6LU42WHNud01vcnN1WTRnZjhqTkM1RGxDRVltRGNvSnBxTDN3UVFDb2owRDBTdHFlTUdFdUNrdGJJX0RETlRiaXoxVWhObEoxd1JwRC1NeERFRVFyS3BxVnJiSDYxRjhSMjNFUWpjZ9IBZkFVX3lxTE5HZkZ5eXJPLTJkd0xwTEVaR0pWR2RXQ0Mwam1SejJiNmRoLTB5aTlHbURVRnZrS3liTEd0R1Y2UjRpUlhpMlVVUUJVbDIxY1ZKZ1F1Ty1oSC1ON3ZUT2ZDQnl3eHB0dw",
+      "id": "CBMia0FVX3lxTE5PTy01TnhqaFFkRTBKb1dFOHhOY3dfeHVSZDM5bE5Db3M3WTlfVXNyNzktbVFRdXlodzZpWkxXeHNMTjJTbTRsMFYxZkJYYkxHVm1pdlNqd3RSSmxaUUV2bkg3cWRHR1UtLVo0",
+      "title": "[신간] 초고층 아파트의 청구서",
+      "source": "대구신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PTy01TnhqaFFkRTBKb1dFOHhOY3dfeHVSZDM5bE5Db3M3WTlfVXNyNzktbVFRdXlodzZpWkxXeHNMTjJTbTRsMFYxZkJYYkxHVm1pdlNqd3RSSmxaUUV2bkg3cWRHR1UtLVo0?oc=5",
+      "published": "2026-12-22T12:31:08+00:00",
+      "category": "기타",
+      "excerpt": "[신간] 초고층 아파트의 청구서 대구신문",
+      "score": 33,
+      "relatedCount": 0,
+      "potentialScore": 8,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiVkFVX3lxTFBkdGVYSC1wdXNqeFpZS1NEWWJFQVJ4X2ZneVpwQ1RrbHlUYzJLQmpnVWhERFEwTkxER2ZZaGdNbnpib1ZiMGlaWGpDdk9fNWc3Vk82cTJR",
+      "title": "이혼하자고 했더니 9억 아파트가 사라졌다…남편이 몰래 벌인 일",
+      "source": "위키트리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkdGVYSC1wdXNqeFpZS1NEWWJFQVJ4X2ZneVpwQ1RrbHlUYzJLQmpnVWhERFEwTkxER2ZZaGdNbnpib1ZiMGlaWGpDdk9fNWc3Vk82cTJR?oc=5",
+      "published": "2026-12-22T12:18:00+00:00",
+      "category": "기타",
+      "excerpt": "이혼하자고 했더니 9억 아파트가 사라졌다…남편이 몰래 벌인 일 위키트리",
+      "score": 47,
+      "relatedCount": 0,
+      "potentialScore": 22,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 22/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMicEFVX3lxTE9hSnFoR21QTEhLNFZiYktfVFJ5aHFQUVlNZTFJa3RjN240SExTTC0xRTZabThoZk9MZjBWMHlUcXphNzUyX2dZZ0xfcmhVeU5rU3Z3OHpCbUhwdEd5VUQ2NTJDc3BLMVBqdDNwQnItTGvSAXRBVV95cUxPOFBGei1ILW5HVmhmTmkwWmNYNnR5c2g2WElyNlVtVFRSZmFYbzBlTFNvNnVHb0poZVdCczRDaFUzREhLdlVzTko5T3dyVHBQS3h2STlrcHJBNklueEFzZ01IcG9uM3JhMWRlMURVWVhsWE9CNg",
+      "title": "강남구, 논현동현아파트 재건축 조합설립인가… 추진위 승인 8개월 만에 결실",
+      "source": "포인트데일리",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hSnFoR21QTEhLNFZiYktfVFJ5aHFQUVlNZTFJa3RjN240SExTTC0xRTZabThoZk9MZjBWMHlUcXphNzUyX2dZZ0xfcmhVeU5rU3Z3OHpCbUhwdEd5VUQ2NTJDc3BLMVBqdDNwQnItTGvSAXRBVV95cUxPOFBGei1ILW5HVmhmTmkwWmNYNnR5c2g2WElyNlVtVFRSZmFYbzBlTFNvNnVHb0poZVdCczRDaFUzREhLdlVzTko5T3dyVHBQS3h2STlrcHJBNklueEFzZ01IcG9uM3JhMWRlMURVWVhsWE9CNg?oc=5",
+      "published": "2026-12-22T12:05:00+00:00",
+      "category": "재건축·재개발",
+      "excerpt": "강남구, 논현동현아파트 재건축 조합설립인가… 추진위 승인 8개월 만에 결실 포인트데일리",
+      "score": 44,
+      "relatedCount": 0,
+      "potentialScore": 19,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMibEFVX3lxTE5sQWN1cFFldWFvcE0tQ0EtSFVydnVZZHVrSGJxZVpnWVhDczdYMEllSlFiczRkdjUwOHF0c2hvd3dBRzhqbEQ1TmpoeFc2NEZCQVlEdzdBb01zaDRwQ09neUhFaEpFOHBkMmM5bdIBZkFVX3lxTE5HZkZ5eXJPLTJkd0xwTEVaR0pWR2RXQ0Mwam1SejJiNmRoLTB5aTlHbURVRnZrS3liTEd0R1Y2UjRpUlhpMlVVUUJVbDIxY1ZKZ1F1Ty1oSC1ON3ZUT2ZDQnl3eHB0dw",
       "title": "수도권 집주인들 내년 집값 상승 전망",
       "source": "동아일보",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1REx6LU42WHNud01vcnN1WTRnZjhqTkM1RGxDRVltRGNvSnBxTDN3UVFDb2owRDBTdHFlTUdFdUNrdGJJX0RETlRiaXoxVWhObEoxd1JwRC1NeERFRVFyS3BxVnJiSDYxRjhSMjNFUWpjZ9IBZkFVX3lxTE5HZkZ5eXJPLTJkd0xwTEVaR0pWR2RXQ0Mwam1SejJiNmRoLTB5aTlHbURVRnZrS3liTEd0R1Y2UjRpUlhpMlVVUUJVbDIxY1ZKZ1F1Ty1oSC1ON3ZUT2ZDQnl3eHB0dw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sQWN1cFFldWFvcE0tQ0EtSFVydnVZZHVrSGJxZVpnWVhDczdYMEllSlFiczRkdjUwOHF0c2hvd3dBRzhqbEQ1TmpoeFc2NEZCQVlEdzdBb01zaDRwQ09neUhFaEpFOHBkMmM5bdIBZkFVX3lxTE5HZkZ5eXJPLTJkd0xwTEVaR0pWR2RXQ0Mwam1SejJiNmRoLTB5aTlHbURVRnZrS3liTEd0R1Y2UjRpUlhpMlVVUUJVbDIxY1ZKZ1F1Ty1oSC1ON3ZUT2ZDQnl3eHB0dw?oc=5",
       "published": "2026-12-22T12:04:47+00:00",
       "category": "집값·거래",
       "excerpt": "수도권 집주인들 내년 집값 상승 전망 동아일보",
@@ -99,6 +549,31 @@
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiakFVX3lxTFBLYk03bEktSHhpVUtRWmtZZXJKUkgybS1NbVpVNDN1TzVPVEVGbGU0bTVoUDhjdHZzX09Xbkxia2FORlhfdVF0eHJfbWp3VWI2OXNsV1JNSFBNV21URGZYN3FHd0hMc1pXVkE",
+      "title": "GH 전세임대 피해 신혼부부 4000만 원 돌려받아... 강성삼 의원 \"재발 방지해야\"",
+      "source": "미디어와이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLYk03bEktSHhpVUtRWmtZZXJKUkgybS1NbVpVNDN1TzVPVEVGbGU0bTVoUDhjdHZzX09Xbkxia2FORlhfdVF0eHJfbWp3VWI2OXNsV1JNSFBNV21URGZYN3FHd0hMc1pXVkE?oc=5",
+      "published": "2026-12-22T12:04:28+00:00",
+      "category": "임대차",
+      "excerpt": "GH 전세임대 피해 신혼부부 4000만 원 돌려받아... 강성삼 의원 \"재발 방지해야\" 미디어와이",
+      "score": 42,
+      "relatedCount": 0,
+      "potentialScore": 17,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 17/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
     },
@@ -128,31 +603,6 @@
       ]
     },
     {
-      "id": "CBMijwFBVV95cUxQUGpOdjJrRXZvdU4ya2dQUHlOMl8ycThuSXZJTGlBaTJZU0RETk9ZeV9NTDNsWVp0YUJicV9sRFNRSnhWM191a2dDVE5ON2ViOU1Uc0tiU2xuTUk4c2dUdWxISm5QMkJkZTk3d1ZkQWtNV01qalFvWWlDYlBVTzlFRzZKMDNxUy1jeDcxajNsSdIBZkFVX3lxTE52cGRQODdhTVZOQzRua1ZjemZidm5LOXA0LURwQlhRYVMtYzBfeU91a0cxYjZUWW04dlViNXVUTjAxdElrTkNYaTJ3Mk44Q3B5OU55U1c4N1VSeHU4X0RFRmRHMC1EZw",
-      "title": "외국인 부동산 '위법 의심' 543건…절반이 서울",
-      "source": "SBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUGpOdjJrRXZvdU4ya2dQUHlOMl8ycThuSXZJTGlBaTJZU0RETk9ZeV9NTDNsWVp0YUJicV9sRFNRSnhWM191a2dDVE5ON2ViOU1Uc0tiU2xuTUk4c2dUdWxISm5QMkJkZTk3d1ZkQWtNV01qalFvWWlDYlBVTzlFRzZKMDNxUy1jeDcxajNsSdIBZkFVX3lxTE52cGRQODdhTVZOQzRua1ZjemZidm5LOXA0LURwQlhRYVMtYzBfeU91a0cxYjZUWW04dlViNXVUTjAxdElrTkNYaTJ3Mk44Q3B5OU55U1c4N1VSeHU4X0RFRmRHMC1EZw?oc=5",
-      "published": "2026-12-22T12:01:34+00:00",
-      "category": "기타",
-      "excerpt": "외국인 부동산 '위법 의심' 543건…절반이 서울 SBS 뉴스",
-      "score": 19,
-      "relatedCount": 9,
-      "potentialScore": 19,
-      "noveltyScore": 0,
-      "noveltyLabel": "반복 보도",
-      "priorCoverageCount": 9,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 0/25점 (반복 보도)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMia0FVX3lxTE41MjBBaUJZbUNvekVpc1F4LXppOGltVzNJaGdWM1ZNTFktWFhjN3VBODFkQXBELVJKQ0J0a2FwcDJLUUlPc3pDRXBHUTM2cTNnNUptd1ZFM3g4a2ItVXVhOUNFMThoWEtuRmxF",
       "title": "인천시, 23일 상상플랫폼서 내항 1·8부두 재개발 착공식",
       "source": "일간투데이",
@@ -174,6 +624,31 @@
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMickFVX3lxTE52R1lwSVVpUW4zbGh0RTJDS0xmeE1xUzViU21VRjh1SGN0aE03eWhzRFZUZ253UEpkbVlkeGQ0bVRXcUtya3ZZa3NZbkhfYUlIRldRR3R0RWw0d2pKZ2hKdUF5Q2tkci1ydXE0djJPSXkzUQ",
+      "title": "서울시 신혼부부 전세이자 지원, 23일부터 토스뱅크 앱으로 신청",
+      "source": "https://www.newscenterkorea.com/",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52R1lwSVVpUW4zbGh0RTJDS0xmeE1xUzViU21VRjh1SGN0aE03eWhzRFZUZ253UEpkbVlkeGQ0bVRXcUtya3ZZa3NZbkhfYUlIRldRR3R0RWw0d2pKZ2hKdUF5Q2tkci1ydXE0djJPSXkzUQ?oc=5",
+      "published": "2026-12-22T11:57:22+00:00",
+      "category": "임대차",
+      "excerpt": "서울시 신혼부부 전세이자 지원, 23일부터 토스뱅크 앱으로 신청 https://www.newscenterkorea.com/",
+      "score": 24,
+      "relatedCount": 1,
+      "potentialScore": 14,
+      "noveltyScore": 10,
+      "noveltyLabel": "유사 보도 있음",
+      "priorCoverageCount": 1,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
     },
@@ -203,10 +678,35 @@
       ]
     },
     {
-      "id": "CBMiXkFVX3lxTE44RDhnTF9zU3RvUHlOd29jbW5qRUVEUEEyX2VQSGdDWkdQSC1XYnhzSl9ZZ2g1TWNnSF8wR250UzRfMW4xcG1oY0Z0UUpYQW5idV9tMW55ZzNjcFZ4S1E",
+      "id": "CBMiakFVX3lxTE9hSjlvQVhCX045VzZBbTlsampNMTZGNTVzUXVSODFWRUVtZjYzbkpoUjg2N2ZiRVFFWlF6cFFRTUtzTGlLajkzME5BUUUwekdLZ0stZjZrYnllYWxvQ2pSRDRUajZMYS1TbnfSAWZBVV95cUxOY3BheElBRDR3UE5Bem5xUVRyR0o2ZVpmVlViMzVyRHktWWxieFhyMnFSZUlBdWhQdjRGOGl4dzdpbXhISlg4OEhsbG54VXAxNDA5bkkwdUdVQUhvOVFHZWloT1VZeEE",
+      "title": "배달 기사 대신 로봇…'천룡인 아파트' 대책 될까",
+      "source": "SBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hSjlvQVhCX045VzZBbTlsampNMTZGNTVzUXVSODFWRUVtZjYzbkpoUjg2N2ZiRVFFWlF6cFFRTUtzTGlLajkzME5BUUUwekdLZ0stZjZrYnllYWxvQ2pSRDRUajZMYS1TbnfSAWZBVV95cUxOY3BheElBRDR3UE5Bem5xUVRyR0o2ZVpmVlViMzVyRHktWWxieFhyMnFSZUlBdWhQdjRGOGl4dzdpbXhISlg4OEhsbG54VXAxNDA5bkkwdUdVQUhvOVFHZWloT1VZeEE?oc=5",
+      "published": "2026-12-22T11:47:32+00:00",
+      "category": "정책·규제",
+      "excerpt": "배달 기사 대신 로봇…'천룡인 아파트' 대책 될까 SBS 뉴스",
+      "score": 38,
+      "relatedCount": 0,
+      "potentialScore": 13,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMidkFVX3lxTE45QUI3cHVjemw5N0RaZUNxQU9iVmJfZXlvX3BXX1RFX01SZ1hLbUZ4dFhuVWdiZnFWLTU2ejhLWkVXWDdFNV90eU1hSkd3VG1qQlM0TnZEMFc1Q3ljdjlQTVU5Q1lpZXZTLWN6RF8xamMzWnF1WFE",
       "title": "이 대통령 \"전·월세 씨 안 말라...가격 결정 왜곡\"",
       "source": "YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44RDhnTF9zU3RvUHlOd29jbW5qRUVEUEEyX2VQSGdDWkdQSC1XYnhzSl9ZZ2g1TWNnSF8wR250UzRfMW4xcG1oY0Z0UUpYQW5idV9tMW55ZzNjcFZ4S1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45QUI3cHVjemw5N0RaZUNxQU9iVmJfZXlvX3BXX1RFX01SZ1hLbUZ4dFhuVWdiZnFWLTU2ejhLWkVXWDdFNV90eU1hSkd3VG1qQlM0TnZEMFc1Q3ljdjlQTVU5Q1lpZXZTLWN6RF8xamMzWnF1WFE?oc=5",
       "published": "2026-12-22T11:31:00+00:00",
       "category": "임대차",
       "excerpt": "이 대통령 \"전·월세 씨 안 말라...가격 결정 왜곡\" YTN",
@@ -223,6 +723,31 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiUkFVX3lxTE9GYUdndlREbkNzenhfX1ZqV2UxRG4tUW5yMThYRFdkbUE0NEFWbGl6c2gtWVlUVjctMHluT0tOSm5pd2c0LUlCZktZRkE3LWx4OEE",
+      "title": "이 대통령, 집값 보도 직접 반박…\"폭락 중이라고 한 적 없어\"",
+      "source": "JTBC",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GYUdndlREbkNzenhfX1ZqV2UxRG4tUW5yMThYRFdkbUE0NEFWbGl6c2gtWVlUVjctMHluT0tOSm5pd2c0LUlCZktZRkE3LWx4OEE?oc=5",
+      "published": "2026-12-22T11:23:41+00:00",
+      "category": "집값·거래",
+      "excerpt": "이 대통령, 집값 보도 직접 반박…\"폭락 중이라고 한 적 없어\" JTBC",
+      "score": 53,
+      "relatedCount": 0,
+      "potentialScore": 28,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 28/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -361,7 +886,7 @@
       "category": "세금·대출",
       "excerpt": "토스뱅크, 서울시 신혼부부 전세대출 협약은행 합류… 최대 3억원 비대면 대출 비즈트리뷴",
       "score": 38,
-      "relatedCount": 2,
+      "relatedCount": 1,
       "potentialScore": 28,
       "noveltyScore": 10,
       "noveltyLabel": "유사 보도 있음",
@@ -379,15 +904,15 @@
     },
     {
       "id": "CBMiWkFVX3lxTE9qOEk4NWt5LXFmTkNEOW1nQnhhSDFtZy1ldWhoeXRDaDh1djByOTVla1ZJTDN3Mm9qaWhyQ3MxRzBndU1XZVItc0M5WlJ2YkVBaDlGdmduUmJXQdIBX0FVX3lxTE1rYU5BakZDVzg5SHZkSHNUcV9wS3Z6N205VFVuWmJIclpwcXpvTi1tcHBmbzQxR0tuNWI4Yy1ZUVM0TVRQcWtnVGIybHJZRThUSVNHNnI1OFI2cTVCZktv",
-      "title": "39살도 청년 전세대출 받을 수 있나요?…내가 받을 수 있는 주거 혜택은?[Q&A]",
+      "title": "‘월 소득 1천만원’ 신혼부부도 공공임대 자격···39세도 청년 전세대출 내년부터 가능[3대 민생프로 젝트 Q&A]",
       "source": "경향신문",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qOEk4NWt5LXFmTkNEOW1nQnhhSDFtZy1ldWhoeXRDaDh1djByOTVla1ZJTDN3Mm9qaWhyQ3MxRzBndU1XZVItc0M5WlJ2YkVBaDlGdmduUmJXQdIBX0FVX3lxTE1rYU5BakZDVzg5SHZkSHNUcV9wS3Z6N205VFVuWmJIclpwcXpvTi1tcHBmbzQxR0tuNWI4Yy1ZUVM0TVRQcWtnVGIybHJZRThUSVNHNnI1OFI2cTVCZktv?oc=5",
       "published": "2026-12-22T10:23:00+00:00",
       "category": "세금·대출",
-      "excerpt": "39살도 청년 전세대출 받을 수 있나요?…내가 받을 수 있는 주거 혜택은?[Q&A] 경향신문",
-      "score": 44,
+      "excerpt": "‘월 소득 1천만원’ 신혼부부도 공공임대 자격···39세도 청년 전세대출 내년부터 가능[3대 민생프로 젝트 Q&A] 경향신문",
+      "score": 39,
       "relatedCount": 0,
-      "potentialScore": 19,
+      "potentialScore": 14,
       "noveltyScore": 25,
       "noveltyLabel": "새 이슈 후보",
       "priorCoverageCount": 0,
@@ -397,7 +922,7 @@
       "scoreMax": 100,
       "scoreCoveragePercent": 65,
       "scoreReasons": [
-        "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
+        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -428,6 +953,31 @@
       ]
     },
     {
+      "id": "CBMibEFVX3lxTE5VaXFpVVRkaTZURTNzWmlULUNudU9MTGdva0tseFZTa3hiY2h0MDVCTXJTSE5VTmdGOGlnNFVHU1d1cHJTMXhyOHdFcTRqUkhZVFU2QU83UHg1RWV4T0lJdUdwV0Fmdkx3eEhBYQ",
+      "title": "성남시, 분당 재건축 추가 물량 6134호 배정에 형평성 지적",
+      "source": "한스경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VaXFpVVRkaTZURTNzWmlULUNudU9MTGdva0tseFZTa3hiY2h0MDVCTXJTSE5VTmdGOGlnNFVHU1d1cHJTMXhyOHdFcTRqUkhZVFU2QU83UHg1RWV4T0lJdUdwV0Fmdkx3eEhBYQ?oc=5",
+      "published": "2026-12-22T09:37:28+00:00",
+      "category": "재건축·재개발",
+      "excerpt": "성남시, 분당 재건축 추가 물량 6134호 배정에 형평성 지적 한스경제",
+      "score": 39,
+      "relatedCount": 0,
+      "potentialScore": 14,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
       "id": "CBMibkFVX3lxTE1idllTYzI5UjN0eDlZVnNLSUFYTWJBQVVNbFdacWwyNlFzTHgwQ0xha2lNalBJcGRlblRVaEltTHc3czVBV0NscjN4MFNKUzJzQ0lLS1o4MWkzZWFqcS16cTZIOUhuUFJjVmh5Vnhn",
       "title": "강성삼 의원(하남2), 전세사기 피해금 반환 감사 뜻 전해",
       "source": "현대일보",
@@ -448,31 +998,6 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiaEFVX3lxTE9kbHdEX0puQk1PeDB2RUEyUEZ1VGwzNDhSUm9lVnl0alQ2LWNLVTdlOEIxaV94TEJSSHJ2ckV6dXJhdjF1WXQ0c1J3bU5GdEhZMWVZZlVFclBxeDhSdkpXWjU1MDRRaFdu",
-      "title": "최태양 화성시의원, ‘신혼부부 주택자금 대출이자 지원 확대’ 근거 마련",
-      "source": "뉴스피크",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kbHdEX0puQk1PeDB2RUEyUEZ1VGwzNDhSUm9lVnl0alQ2LWNLVTdlOEIxaV94TEJSSHJ2ckV6dXJhdjF1WXQ0c1J3bU5GdEhZMWVZZlVFclBxeDhSdkpXWjU1MDRRaFdu?oc=5",
-      "published": "2026-12-22T09:31:01+00:00",
-      "category": "세금·대출",
-      "excerpt": "최태양 화성시의원, ‘신혼부부 주택자금 대출이자 지원 확대’ 근거 마련 뉴스피크",
-      "score": 39,
-      "relatedCount": 0,
-      "potentialScore": 14,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -678,19 +1203,19 @@
       ]
     },
     {
-      "id": "CBMiQkFVX3lxTE9CckFIcnR4TjBpZWRpdm1mVDVCUEZJWkh4RW92Skc5QUNsVlVINVJWSEpMd0x6RTlfMlI5bG1KREJwQQ",
+      "id": "CBMiSEFVX3lxTE9vR2dDdkxRVXBxLVVwbVFsQnRVcXh4T0RTTVFQV1UyT2Q3UEVXd25GcGRxUk5xX01YYS1OWGl0aXhxZ1B0ekNrWg",
       "title": "11월 서울 아파트 매매 3287건..전·월세 거래도 동반 감소",
       "source": "브레이크뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9CckFIcnR4TjBpZWRpdm1mVDVCUEZJWkh4RW92Skc5QUNsVlVINVJWSEpMd0x6RTlfMlI5bG1KREJwQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vR2dDdkxRVXBxLVVwbVFsQnRVcXh4T0RTTVFQV1UyT2Q3UEVXd25GcGRxUk5xX01YYS1OWGl0aXhxZ1B0ekNrWg?oc=5",
       "published": "2026-12-22T09:15:00+00:00",
       "category": "임대차",
       "excerpt": "11월 서울 아파트 매매 3287건..전·월세 거래도 동반 감소 브레이크뉴스",
       "score": 24,
-      "relatedCount": 2,
+      "relatedCount": 1,
       "potentialScore": 14,
       "noveltyScore": 10,
       "noveltyLabel": "유사 보도 있음",
-      "priorCoverageCount": 2,
+      "priorCoverageCount": 1,
       "engagementScore": null,
       "engagementStatus": "데이터 없음",
       "scoreAvailableMax": 65,
@@ -703,10 +1228,10 @@
       ]
     },
     {
-      "id": "CBMiQkFVX3lxTFBqN0diajc1X2U3RXMwSVpzaEFxSzRVV3JXN2RXT18yY09uWWR2ZlVaUFh3M1Zsbmw4N3dZODVvYkhOUQ",
+      "id": "CBMiSEFVX3lxTE1ndWp0X0hESEoyeW5fd19KSFV1bFl6UXdITGJEUkpIOFc1c1NfWjA5RFVFQU85OU5WY1gtbWFNSnBKTUN0RkZnYg",
       "title": "서울시 신혼부부 전세 보증금 이자 지원",
       "source": "브레이크뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBqN0diajc1X2U3RXMwSVpzaEFxSzRVV3JXN2RXT18yY09uWWR2ZlVaUFh3M1Zsbmw4N3dZODVvYkhOUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ndWp0X0hESEoyeW5fd19KSFV1bFl6UXdITGJEUkpIOFc1c1NfWjA5RFVFQU85OU5WY1gtbWFNSnBKTUN0RkZnYg?oc=5",
       "published": "2026-12-22T09:15:00+00:00",
       "category": "임대차",
       "excerpt": "서울시 신혼부부 전세 보증금 이자 지원 브레이크뉴스",
@@ -723,31 +1248,6 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiXkFVX3lxTE5EeWJxU21OOUlfTDlsbVRST3IxSk9BeU9fdmt1d2NhQ285UGNfSEFaUVBLY1ktUm9uRHYweEhxcjBEWnZlMGJDMFUweUhvNHhkU3JTYjJ4U1Q0eVlxOWc",
-      "title": "한화 건설부문, 정비사업 수주 2.5조 ‘역대 최대’… ‘포레나’ 브랜드 경쟁력↑",
-      "source": "기후에너지데이터뱅크",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EeWJxU21OOUlfTDlsbVRST3IxSk9BeU9fdmt1d2NhQ285UGNfSEFaUVBLY1ktUm9uRHYweEhxcjBEWnZlMGJDMFUweUhvNHhkU3JTYjJ4U1Q0eVlxOWc?oc=5",
-      "published": "2026-12-22T09:10:03+00:00",
-      "category": "재건축·재개발",
-      "excerpt": "한화 건설부문, 정비사업 수주 2.5조 ‘역대 최대’… ‘포레나’ 브랜드 경쟁력↑ 기후에너지데이터뱅크",
-      "score": 47,
-      "relatedCount": 0,
-      "potentialScore": 22,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 22/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -798,31 +1298,6 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 28/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiUkFVX3lxTFBaaHRla3p5dVdRMUF3TUU4NlFBcjJTOWx1bDl2ZlFnME9PQWRkSzNSRFBiS05BR0QyclUwb192N2FNd3VmSTIyVzdsa3M3QzRISGfSAVNBVV95cUxQQ2pTUGgwVHdHVVAxaDIyczVsdWsySXhnYU5zQ3JONUtvd2V0cWN5MjZLazVkN2NiSF9KSjBnQjRKNXJiR1dNVGM5N1Z2VHZxRmZacw",
-      "title": "HS화성 안산 공공아파트 수주",
-      "source": "서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaaHRla3p5dVdRMUF3TUU4NlFBcjJTOWx1bDl2ZlFnME9PQWRkSzNSRFBiS05BR0QyclUwb192N2FNd3VmSTIyVzdsa3M3QzRISGfSAVNBVV95cUxQQ2pTUGgwVHdHVVAxaDIyczVsdWsySXhnYU5zQ3JONUtvd2V0cWN5MjZLazVkN2NiSF9KSjBnQjRKNXJiR1dNVGM5N1Z2VHZxRmZacw?oc=5",
-      "published": "2026-12-22T09:02:00+00:00",
-      "category": "기타",
-      "excerpt": "HS화성 안산 공공아파트 수주 서울경제",
-      "score": 33,
-      "relatedCount": 0,
-      "potentialScore": 8,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -936,7 +1411,7 @@
       "category": "기타",
       "excerpt": "외국인 부동산 위법 의심행위 543건 적발‥절반은 서울에 집중 MBC 뉴스",
       "score": 24,
-      "relatedCount": 0,
+      "relatedCount": 1,
       "potentialScore": 14,
       "noveltyScore": 10,
       "noveltyLabel": "유사 보도 있음",
@@ -1074,31 +1549,6 @@
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 22/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiakFVX3lxTFBZS2NqY2lXek5wOGlBakNuaTgyZmd5XzFrVjltdndfal9RbjgtOXJJbkhjTl9kU1FIbEF1c1FTM2l6RmFORWxTYThpYXZsYS16MlpfTDJFMnB6RUhMZjJGZzJYUHVHaHlOQlE",
-      "title": "경남은행, 교통비·아파트관리비 부담 덜어주는 카드 행사",
-      "source": "경남도민일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZS2NqY2lXek5wOGlBakNuaTgyZmd5XzFrVjltdndfal9RbjgtOXJJbkhjTl9kU1FIbEF1c1FTM2l6RmFORWxTYThpYXZsYS16MlpfTDJFMnB6RUhMZjJGZzJYUHVHaHlOQlE?oc=5",
-      "published": "2026-12-22T08:41:29+00:00",
-      "category": "기타",
-      "excerpt": "경남은행, 교통비·아파트관리비 부담 덜어주는 카드 행사 경남도민일보",
-      "score": 33,
-      "relatedCount": 0,
-      "potentialScore": 8,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
     },
@@ -1253,6 +1703,31 @@
       ]
     },
     {
+      "id": "CBMiY0FVX3lxTE1iMlZJSm03bXpsb0hJRkI5aUM4MWxfUjRudVY1MTZkOVBtT08wTUlFUUVkWEpCLVMyU3ZyRkpGZnVrU2VQaVR6dUczTmsxSVFhZmRPOWpqSnRYVFJYdGllWkR3UQ",
+      "title": "한화 건설부문, 정비사업 수주 2.5조 ‘역대 최대’… ‘포레나’ 브랜드 경쟁력↑",
+      "source": "에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iMlZJSm03bXpsb0hJRkI5aUM4MWxfUjRudVY1MTZkOVBtT08wTUlFUUVkWEpCLVMyU3ZyRkpGZnVrU2VQaVR6dUczTmsxSVFhZmRPOWpqSnRYVFJYdGllWkR3UQ?oc=5",
+      "published": "2026-12-22T08:33:00+00:00",
+      "category": "재건축·재개발",
+      "excerpt": "한화 건설부문, 정비사업 수주 2.5조 ‘역대 최대’… ‘포레나’ 브랜드 경쟁력↑ 에너지경제신문",
+      "score": 47,
+      "relatedCount": 0,
+      "potentialScore": 22,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 22/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
       "id": "CBMiWkFVX3lxTE5QZjlKeTBZSXFCZXUyQ0hBdVFfWHh2RnJrSnplZFNSOVBfTGxCdjQ2dHNpX2tlbzl4TGNDcUdQS2hHNjNRUEh4QWxpbHRZNndwN2hqbVNRZU5NUQ",
       "title": "20년 만에 층수 제한 풀렸다…고려대 옆 동네의 '대변신'",
       "source": "한국경제",
@@ -1290,7 +1765,7 @@
       "potentialScore": 14,
       "noveltyScore": 10,
       "noveltyLabel": "유사 보도 있음",
-      "priorCoverageCount": 2,
+      "priorCoverageCount": 1,
       "engagementScore": null,
       "engagementStatus": "데이터 없음",
       "scoreAvailableMax": 65,
@@ -1298,6 +1773,31 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiWkFVX3lxTE1nZ0lUc0ZkMXlNNHZqSWdmRzRFeGhQU2tsMXZJWnQtc0JHMjBvOG1NanRpcHBfSkI2bFBuSUpiWlhKWTJNemZoejRGQUxCT3ZJbGgxN3VmN2RYdw",
+      "title": "[아주부동산 PICK] 청년 전세대출 만 39세까지 확대…중산층도 공공임대 입주",
+      "source": "아주경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZ0lUc0ZkMXlNNHZqSWdmRzRFeGhQU2tsMXZJWnQtc0JHMjBvOG1NanRpcHBfSkI2bFBuSUpiWlhKWTJNemZoejRGQUxCT3ZJbGgxN3VmN2RYdw?oc=5",
+      "published": "2026-12-22T08:30:00+00:00",
+      "category": "세금·대출",
+      "excerpt": "[아주부동산 PICK] 청년 전세대출 만 39세까지 확대…중산층도 공공임대 입주 아주경제",
+      "score": 29,
+      "relatedCount": 1,
+      "potentialScore": 19,
+      "noveltyScore": 10,
+      "noveltyLabel": "유사 보도 있음",
+      "priorCoverageCount": 1,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -1324,31 +1824,6 @@
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMib0FVX3lxTE5ITi1ERU1WZk15M0lybVEyaUJIdEM2LXI3OVM3ZWQ4UVdvVlhmeVQ3R09paV9NeGVwT0d2YnBjTTNVcDdJaWowb2dEYWVvalliQ3pyVTMtMzlOZWpxdWREcm9UWVk5M3RhVWtCU1lrTQ",
-      "title": "강북구의회, 강북형 재개발·재건축 상생정비 모델 연구회 최종보고회 개최",
-      "source": "서울시티",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITi1ERU1WZk15M0lybVEyaUJIdEM2LXI3OVM3ZWQ4UVdvVlhmeVQ3R09paV9NeGVwT0d2YnBjTTNVcDdJaWowb2dEYWVvalliQ3pyVTMtMzlOZWpxdWREcm9UWVk5M3RhVWtCU1lrTQ?oc=5",
-      "published": "2026-12-22T08:27:11+00:00",
-      "category": "재건축·재개발",
-      "excerpt": "강북구의회, 강북형 재개발·재건축 상생정비 모델 연구회 최종보고회 개최 서울시티",
-      "score": 39,
-      "relatedCount": 0,
-      "potentialScore": 14,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
     },
@@ -1503,77 +1978,27 @@
       ]
     },
     {
-      "id": "CBMiakFVX3lxTE1PR1NVdWlFTzc0T3E0b2tSQmxaR0Q5T0RHWE9OZXcyLUZzUXAxMDB5ZWtldnFILUVlVmNHZzk3a2JVMlRaRDBTVW9BaXFPUVYtcWgxUWN5QTR6dW0wQUltRjJEZlJXRU1PRnc",
-      "title": "구미시, 우수 아파트 10곳 시상",
-      "source": "www.hidomin.com",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PR1NVdWlFTzc0T3E0b2tSQmxaR0Q5T0RHWE9OZXcyLUZzUXAxMDB5ZWtldnFILUVlVmNHZzk3a2JVMlRaRDBTVW9BaXFPUVYtcWgxUWN5QTR6dW0wQUltRjJEZlJXRU1PRnc?oc=5",
-      "published": "2026-12-22T08:12:24+00:00",
-      "category": "기타",
-      "excerpt": "구미시, 우수 아파트 10곳 시상 www.hidomin.com",
-      "score": 33,
-      "relatedCount": 0,
-      "potentialScore": 8,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
+      "id": "CBMiZEFVX3lxTE41SmpPbDdYTURhLThqLTlxS0RVUFVGMW5INVU0LWRENnpFRzlzd202NkltNU95QnFWVjNXTy1ra1JMN3BWNHVWU3J4RVhYYTEyVGQwcTQ5UHJKNWtmdDVmOEFoRUg",
+      "title": "국토부, 외국인 부동산 위법 의심 거래 543건 적발…10억원 이상 318건",
+      "source": "https://www.ppss.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41SmpPbDdYTURhLThqLTlxS0RVUFVGMW5INVU0LWRENnpFRzlzd202NkltNU95QnFWVjNXTy1ra1JMN3BWNHVWU3J4RVhYYTEyVGQwcTQ5UHJKNWtmdDVmOEFoRUg?oc=5",
+      "published": "2026-12-22T08:11:59+00:00",
+      "category": "정책·규제",
+      "excerpt": "국토부, 외국인 부동산 위법 의심 거래 543건 적발…10억원 이상 318건 https://www.ppss.kr/",
+      "score": 32,
+      "relatedCount": 1,
+      "potentialScore": 22,
+      "noveltyScore": 10,
+      "noveltyLabel": "유사 보도 있음",
+      "priorCoverageCount": 2,
       "engagementScore": null,
       "engagementStatus": "데이터 없음",
       "scoreAvailableMax": 65,
       "scoreMax": 100,
       "scoreCoveragePercent": 65,
       "scoreReasons": [
-        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMijgFBVV95cUxOOEhITXZwR3liMDZGRF9jOTlWQ0hBdElmMldmUzh4V0pDczgzNmJyMzlUcDE0dUVfbGJhRkZDVHNDODN0SmduaVFsT1N3VVBiYzVIUzMycFlYQ3pWV3FFMXNyZmhma1dEMGhWYi1FaDVET2JaYjJFdjEweDZ0MUw0M0x1cjljekJUYWhkbnln",
-      "title": "경찰청, 부정청약 의심 117건 집중 수사··· ‘부동산범죄 3차 특별단속’ 첫 수사과제로 '부정청약' 지정",
-      "source": "Naver Blog",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOEhITXZwR3liMDZGRF9jOTlWQ0hBdElmMldmUzh4V0pDczgzNmJyMzlUcDE0dUVfbGJhRkZDVHNDODN0SmduaVFsT1N3VVBiYzVIUzMycFlYQ3pWV3FFMXNyZmhma1dEMGhWYi1FaDVET2JaYjJFdjEweDZ0MUw0M0x1cjljekJUYWhkbnln?oc=5",
-      "published": "2026-12-22T08:10:48+00:00",
-      "category": "청약·분양",
-      "excerpt": "경찰청, 부정청약 의심 117건 집중 수사··· ‘부동산범죄 3차 특별단속’ 첫 수사과제로 '부정청약' 지정 Naver Blog",
-      "score": 39,
-      "relatedCount": 0,
-      "potentialScore": 14,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiZ0FVX3lxTFByM2Z0bFVKR2pVb09rNmVxODFRRDIwdjJabTlBdzdKM2todGwwcEpXZlNDdUhPakdfWUtFamlQZzZ6d1lycGVjbDN3eUpBZUhsUUt2QVhaRXAzcEhwZDA1NlA4LXl1cXc",
-      "title": "대구 궁전맨션 재건축, 내년 3월 시공사 선정 앞두고 서울 H사 ‘사전 향응,선물 제공 의혹’",
-      "source": "이로운넷",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByM2Z0bFVKR2pVb09rNmVxODFRRDIwdjJabTlBdzdKM2todGwwcEpXZlNDdUhPakdfWUtFamlQZzZ6d1lycGVjbDN3eUpBZUhsUUt2QVhaRXAzcEhwZDA1NlA4LXl1cXc?oc=5",
-      "published": "2026-12-22T08:07:42+00:00",
-      "category": "재건축·재개발",
-      "excerpt": "대구 궁전맨션 재건축, 내년 3월 시공사 선정 앞두고 서울 H사 ‘사전 향응,선물 제공 의혹’ 이로운넷",
-      "score": 39,
-      "relatedCount": 0,
-      "potentialScore": 14,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "제목 기반 숏츠 적합성: 22/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
     },
@@ -1653,10 +2078,10 @@
       ]
     },
     {
-      "id": "CBMibEFVX3lxTE9MVzZ1N1dETG9mNEVuUGpBVk5LeHhzRkNVQl8tM2dxSFFkRGsyclQ4QUh3OUF3cVMtRm1XZzdqODc5VS00ajZ4ZkQ3TnFwaThLMThvM3NWeDFTeFg5M055X3RESk51M3lCTkh4RQ",
+      "id": "CBMiYkFVX3lxTE80Yy12Qnpya1phWWFpMmE5dEhINU1zcWhSbnBHREhobW42SHJ4aXJLRDhYSDUyS29KNE51ek9YV0xidzYtTVgtMFpNNDZyTVNJTE01VkpCTEVLMHpXcTZOdFRB",
       "title": "외국인 부동산 이상거래 543건 적발…미국·중국 국적 최다",
       "source": "티제이비",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MVzZ1N1dETG9mNEVuUGpBVk5LeHhzRkNVQl8tM2dxSFFkRGsyclQ4QUh3OUF3cVMtRm1XZzdqODc5VS00ajZ4ZkQ3TnFwaThLMThvM3NWeDFTeFg5M055X3RESk51M3lCTkh4RQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80Yy12Qnpya1phWWFpMmE5dEhINU1zcWhSbnBHREhobW42SHJ4aXJLRDhYSDUyS29KNE51ek9YV0xidzYtTVgtMFpNNDZyTVNJTE01VkpCTEVLMHpXcTZOdFRB?oc=5",
       "published": "2026-12-22T08:05:13+00:00",
       "category": "기타",
       "excerpt": "외국인 부동산 이상거래 543건 적발…미국·중국 국적 최다 티제이비",
@@ -1678,41 +2103,16 @@
       ]
     },
     {
-      "id": "CBMiUkFVX3lxTE9iUHlURjM2UEZCa0N2QWVfY2JSQ0JBZXYyMzVwU3haSkNEcWlOelRUN3JtWlEtTkd5U3pzZjlvd0hKUUtqeFl1SzhldlZxUjFFcWfSAVNBVV95cUxPTkhaODhEaTVIWHE2dFdVUEhUd0JGM2JvbTFxb3A4dFQ3VTdQaTF4QkVTQndxSU9lbElwSktwcnVoSG5qbHQ5eGlpcE9JcDNzYTZmcw",
-      "title": "“엄마, 서울서 도저히 못 살겠어” 오피스텔 월세 97만원…자취생도 대학생도 비명",
-      "source": "서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iUHlURjM2UEZCa0N2QWVfY2JSQ0JBZXYyMzVwU3haSkNEcWlOelRUN3JtWlEtTkd5U3pzZjlvd0hKUUtqeFl1SzhldlZxUjFFcWfSAVNBVV95cUxPTkhaODhEaTVIWHE2dFdVUEhUd0JGM2JvbTFxb3A4dFQ3VTdQaTF4QkVTQndxSU9lbElwSktwcnVoSG5qbHQ5eGlpcE9JcDNzYTZmcw?oc=5",
-      "published": "2026-12-22T08:04:49+00:00",
-      "category": "임대차",
-      "excerpt": "“엄마, 서울서 도저히 못 살겠어” 오피스텔 월세 97만원…자취생도 대학생도 비명 서울경제",
-      "score": 53,
-      "relatedCount": 0,
-      "potentialScore": 28,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 28/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMib0FVX3lxTE9Rd2hYQm1zeDYtdzhBSExLeWtpRWJQR2t0bV95dUs4M3B1VkExSnBnSUNEZWNndkFKVWphNkM2ck1uZkdHbEpEc04wX1FWbktvclZkNDZpNUtKbUNsM21DVEVLQm9JVXZRSzhkZE5Tdw",
-      "title": "‘20년 숙원’ 인천항 내항 1·8부두 재개발사업 23일 첫삽",
-      "source": "기호일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Rd2hYQm1zeDYtdzhBSExLeWtpRWJQR2t0bV95dUs4M3B1VkExSnBnSUNEZWNndkFKVWphNkM2ck1uZkdHbEpEc04wX1FWbktvclZkNDZpNUtKbUNsM21DVEVLQm9JVXZRSzhkZE5Tdw?oc=5",
-      "published": "2026-12-22T08:03:46+00:00",
+      "id": "CBMiakFVX3lxTE9RZld3ZnI0aC1NNF9fcUgxVVB1dE1QMjdyY082a1FpZUlaWlRBOWJhcG4tUDJxaDZ2UkJqS1h1Z0tkRmxnT1BCUTRwbF9PczMzUHdabkpzSlFoQ1VxNDlzZTJKQ3ZwamRtRkHSAW5BVV95cUxPM2lCcFBNZVdRckZ6SDJyME84OXFvUFp4RS00dmpiTTVzMkt0Vll6aTZ1ZWtJVlROVmR0T3pJdHZkdUI5ckU3MXFyNnprTG4xTkJlRGdoamlHVlRMZVRsekNVZ0p2RV9Jb2pmRU1RQQ",
+      "title": "한화포레나, 디자인 혁신 앞세워 정비사업 수주 2조5,000억원 돌파",
+      "source": "르몽드디플로마티크",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RZld3ZnI0aC1NNF9fcUgxVVB1dE1QMjdyY082a1FpZUlaWlRBOWJhcG4tUDJxaDZ2UkJqS1h1Z0tkRmxnT1BCUTRwbF9PczMzUHdabkpzSlFoQ1VxNDlzZTJKQ3ZwamRtRkHSAW5BVV95cUxPM2lCcFBNZVdRckZ6SDJyME84OXFvUFp4RS00dmpiTTVzMkt0Vll6aTZ1ZWtJVlROVmR0T3pJdHZkdUI5ckU3MXFyNnprTG4xTkJlRGdoamlHVlRMZVRsekNVZ0p2RV9Jb2pmRU1RQQ?oc=5",
+      "published": "2026-12-22T08:05:04+00:00",
       "category": "재건축·재개발",
-      "excerpt": "‘20년 숙원’ 인천항 내항 1·8부두 재개발사업 23일 첫삽 기호일보",
-      "score": 33,
+      "excerpt": "한화포레나, 디자인 혁신 앞세워 정비사업 수주 2조5,000억원 돌파 르몽드디플로마티크",
+      "score": 42,
       "relatedCount": 0,
-      "potentialScore": 8,
+      "potentialScore": 17,
       "noveltyScore": 25,
       "noveltyLabel": "새 이슈 후보",
       "priorCoverageCount": 0,
@@ -1722,32 +2122,7 @@
       "scoreMax": 100,
       "scoreCoveragePercent": 65,
       "scoreReasons": [
-        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiaEFVX3lxTE0wVWZoMnkyYy11MHV3Qm5iWkVwM0hidGlIS1RjdzBZUjZadXBYX3VCeVkxUFpLV2NqcDhjUUpaR1ROQ1F0c3ZRcy1CRWQ2QmZ6M1FVWEllZkExWHROLUt3UTE5dmpQeVJT",
-      "title": "한국부동산원·한국수력원자력,‘적극행정지원제도활성화·내부통제역량강화 감사업무협약’",
-      "source": "대경일보",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wVWZoMnkyYy11MHV3Qm5iWkVwM0hidGlIS1RjdzBZUjZadXBYX3VCeVkxUFpLV2NqcDhjUUpaR1ROQ1F0c3ZRcy1CRWQ2QmZ6M1FVWEllZkExWHROLUt3UTE5dmpQeVJT?oc=5",
-      "published": "2026-12-22T08:02:59+00:00",
-      "category": "기타",
-      "excerpt": "한국부동산원·한국수력원자력,‘적극행정지원제도활성화·내부통제역량강화 감사업무협약’ 대경일보",
-      "score": 33,
-      "relatedCount": 0,
-      "potentialScore": 8,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
+        "제목 기반 숏츠 적합성: 17/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -1860,12 +2235,12 @@
       "published": "2026-12-22T08:00:00+00:00",
       "category": "기타",
       "excerpt": "11월 서울 아파트 거래 27% 급감…강남 둔화·동북권 강세 자유일보",
-      "score": 41,
-      "relatedCount": 2,
+      "score": 31,
+      "relatedCount": 3,
       "potentialScore": 31,
-      "noveltyScore": 10,
-      "noveltyLabel": "유사 보도 있음",
-      "priorCoverageCount": 2,
+      "noveltyScore": 0,
+      "noveltyLabel": "반복 보도",
+      "priorCoverageCount": 3,
       "engagementScore": null,
       "engagementStatus": "데이터 없음",
       "scoreAvailableMax": 65,
@@ -1873,7 +2248,7 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 31/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
+        "72시간 뉴스 중복도: 0/25점 (반복 보도)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
     },
@@ -1998,31 +2373,6 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMia0FVX3lxTE1Kd0J6Mm9wUmZPb056NTh0WFZFVzZkdVBpN096Zm5SQ0hUTmFCbGJod1k0YnZXelNMdUQ0Mk1LQUNzR0dJS29vRlZqamhmOWNTU0huQnV5UWpGQnFrTUpzeWUybngydENfWFRj",
-      "title": "[서울북부] 제1기 부동산임대관리사 자격증 취득과정 수료식 성료",
-      "source": "한국부동산뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Kd0J6Mm9wUmZPb056NTh0WFZFVzZkdVBpN096Zm5SQ0hUTmFCbGJod1k0YnZXelNMdUQ0Mk1LQUNzR0dJS29vRlZqamhmOWNTU0huQnV5UWpGQnFrTUpzeWUybngydENfWFRj?oc=5",
-      "published": "2026-12-22T07:52:00+00:00",
-      "category": "기타",
-      "excerpt": "[서울북부] 제1기 부동산임대관리사 자격증 취득과정 수료식 성료 한국부동산뉴스",
-      "score": 39,
-      "relatedCount": 0,
-      "potentialScore": 14,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -2328,31 +2678,6 @@
       ]
     },
     {
-      "id": "CBMiTkFVX3lxTFA5RlJBNkFNMmdfOTA0WXVQS2REVTZJazBwUWgyeWNlaGxyZ0xCc3daUGtfRnlwS19DTkxyYnp1U252bEJVWjFNbXBGMG14UQ",
-      "title": "과기정통부, 내년 아파트 400곳에 '우리동네 과학관' 추진",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5RlJBNkFNMmdfOTA0WXVQS2REVTZJazBwUWgyeWNlaGxyZ0xCc3daUGtfRnlwS19DTkxyYnp1U252bEJVWjFNbXBGMG14UQ?oc=5",
-      "published": "2026-12-22T07:30:00+00:00",
-      "category": "기타",
-      "excerpt": "과기정통부, 내년 아파트 400곳에 '우리동네 과학관' 추진 전자신문",
-      "score": 33,
-      "relatedCount": 0,
-      "potentialScore": 8,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMia0FVX3lxTE9POHRqZFBtb0E3WUl6dGQ0RzZDbEM1RUx1SEJLajN2N3FNekdnTEhLdWtHZndHb25hazFRTzhMVnRRQ0k0UVR2cUx4LUoyU1dOZ2ZCQUY0TG94TE9OdjZaWjJLWnN2a1o1ZXZn0gFwQVVfeXFMUFJ4YTA1ZjhmcVNGT0hSekR0OG0zUlZnZFlvdFpCQjZCRXMwZjBSb240LXRDdFFCNmQzRGg1aHcwZGk4T3pOU2FnbFdKN0VCeEJqcEVQNU9CNV94TG1ILWVwZ3ptQmEzRWNYVHZFVXJYZw",
       "title": "보증금에 월세 2년 치까지…은행권, 청년전월세대출 출시 채비",
       "source": "머니투데이",
@@ -2404,26 +2729,26 @@
     },
     {
       "id": "CBMibkFVX3lxTE1uOHc2eEh4bk8xN1BWY1luejBUaVpzeGFOQUpscHVLSG9PcmxPWDc4WXc5VVBRU3Y1QjE5Z2tOZVpSOXFMaWF3VGZvTktfVVd6Q1BpVlpKQjIyZDE1R0F3YTVEMTJYcUJLOHg1S2tn",
-      "title": "서울 아파트 매매 한 달 만에 3000건대로 하락",
+      "title": "서울 아파트 매매 한 달 새 26.7% 급감",
       "source": "세이프머니",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uOHc2eEh4bk8xN1BWY1luejBUaVpzeGFOQUpscHVLSG9PcmxPWDc4WXc5VVBRU3Y1QjE5Z2tOZVpSOXFMaWF3VGZvTktfVVd6Q1BpVlpKQjIyZDE1R0F3YTVEMTJYcUJLOHg1S2tn?oc=5",
       "published": "2026-12-22T07:28:24+00:00",
       "category": "집값·거래",
-      "excerpt": "서울 아파트 매매 한 달 만에 3000건대로 하락 세이프머니",
-      "score": 39,
-      "relatedCount": 0,
-      "potentialScore": 14,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
+      "excerpt": "서울 아파트 매매 한 달 새 26.7% 급감 세이프머니",
+      "score": 26,
+      "relatedCount": 3,
+      "potentialScore": 26,
+      "noveltyScore": 0,
+      "noveltyLabel": "반복 보도",
+      "priorCoverageCount": 3,
       "engagementScore": null,
       "engagementStatus": "데이터 없음",
       "scoreAvailableMax": 65,
       "scoreMax": 100,
       "scoreCoveragePercent": 65,
       "scoreReasons": [
-        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "제목 기반 숏츠 적합성: 26/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 0/25점 (반복 보도)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
     },
@@ -2503,56 +2828,6 @@
       ]
     },
     {
-      "id": "CBMiXEFVX3lxTE1GMmVtcGlIWFRRSUhObGg0dlh4RGhUQ2NHRVJlWHdZM2NmdDlsVU8yNTJnTnc5R1ZfQUFLQmpYdzhLcFl4aGhfZjlwUnN4aTBoUlYtOWl5YTlFem5s",
-      "title": "인천 내항 1·8부두 재개발 첫 삽…143년 만에 시민 품으로",
-      "source": "뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GMmVtcGlIWFRRSUhObGg0dlh4RGhUQ2NHRVJlWHdZM2NmdDlsVU8yNTJnTnc5R1ZfQUFLQmpYdzhLcFl4aGhfZjlwUnN4aTBoUlYtOWl5YTlFem5s?oc=5",
-      "published": "2026-12-22T07:22:00+00:00",
-      "category": "재건축·재개발",
-      "excerpt": "인천 내항 1·8부두 재개발 첫 삽…143년 만에 시민 품으로 뉴스핌",
-      "score": 38,
-      "relatedCount": 0,
-      "potentialScore": 13,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiVkFVX3lxTE9NZzN0d1dsZF9zaXNuNk9fb283bnBfcGtNeTlsSWZJa2x1TEpsMU5uWjhfSHVGaHVudDlkbmtnZUFVRk45c3ZqQTlOdUVjdkhOSmt4WXpn",
-      "title": "2026 연말정산 세대별 환급 전략 총정리｜청년 월세·50대 교육비 공제·식비 아끼는 세테크",
-      "source": "고향사랑기부제 위기브",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NZzN0d1dsZF9zaXNuNk9fb283bnBfcGtNeTlsSWZJa2x1TEpsMU5uWjhfSHVGaHVudDlkbmtnZUFVRk45c3ZqQTlOdUVjdkhOSmt4WXpn?oc=5",
-      "published": "2026-12-22T07:21:08+00:00",
-      "category": "임대차",
-      "excerpt": "2026 연말정산 세대별 환급 전략 총정리｜청년 월세·50대 교육비 공제·식비 아끼는 세테크 고향사랑기부제 위기브",
-      "score": 33,
-      "relatedCount": 0,
-      "potentialScore": 8,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMib0FVX3lxTE1CdklpREZydHVWSFoyUGd6QjVoMGZibFY3Y3hneFdFdjk5RTdpd09MQTF0RWgxeDlKbHRwRDdHY0RSRUV2bmlrTzNlcy02UW43QURqQVZNSTYwTm8tc29nZGM2VTRzZGNYWVh0OFppdw",
       "title": "[투고] 경북 전세사기 피해자 열에 여덟은 청년이었다",
       "source": "www.kyongbuk.co.kr",
@@ -2574,6 +2849,31 @@
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMibkFVX3lxTE85Z1YzLVdNalhsbEFnMnNGTkNuQ3phd3NlcUZBeTExS2pGTkxsSUwyRkN4Q1kwd09hNW1mX0x4SFdXaHQwUk9SbnRlYktWSjdhblBXZTFWbWEzdG5yYlBncVZXdUVEZ2huQTZVOThn0gFzQVVfeXFMT1ZKeXBqUEh4dVM4cE5nVHVyYUF0ZjRyaGVjWHF3VGQwUWhfcWhSZnJPbTBDbEN5OWRQMG9STmRGZ0tkNTBOakw4aFdSOXFYbDA3aGJBZnR0MXB3ZVBWMXNKMVN1WWQ3b3BFWTNpSURxbHBGdw",
+      "title": "외국인 부동산 거래 위법 의심 543건 적발... 미국인이 제일 많아",
+      "source": "한국일보",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85Z1YzLVdNalhsbEFnMnNGTkNuQ3phd3NlcUZBeTExS2pGTkxsSUwyRkN4Q1kwd09hNW1mX0x4SFdXaHQwUk9SbnRlYktWSjdhblBXZTFWbWEzdG5yYlBncVZXdUVEZ2huQTZVOThn0gFzQVVfeXFMT1ZKeXBqUEh4dVM4cE5nVHVyYUF0ZjRyaGVjWHF3VGQwUWhfcWhSZnJPbTBDbEN5OWRQMG9STmRGZ0tkNTBOakw4aFdSOXFYbDA3aGJBZnR0MXB3ZVBWMXNKMVN1WWQ3b3BFWTNpSURxbHBGdw?oc=5",
+      "published": "2026-12-22T07:20:00+00:00",
+      "category": "기타",
+      "excerpt": "외국인 부동산 거래 위법 의심 543건 적발... 미국인이 제일 많아 한국일보",
+      "score": 18,
+      "relatedCount": 1,
+      "potentialScore": 8,
+      "noveltyScore": 10,
+      "noveltyLabel": "유사 보도 있음",
+      "priorCoverageCount": 1,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
     },
@@ -2623,31 +2923,6 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiaEFVX3lxTE1GRWd4Q0szV0NyeklPRVdic3YxemE3Q2wwalZaSDdQOV8zYW5KX2lsSmtBOXMxYWlyTkcwdmh6ampxS0RoNEk1X3Z0XzFqbmRvVnluWHFfSHRhYmQ2N2lGOVBFaTNyQ3dj",
-      "title": "5대 은행 대출 한도 1조5000억원 여유…새해 숨통 트이나",
-      "source": "데일리팝",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GRWd4Q0szV0NyeklPRVdic3YxemE3Q2wwalZaSDdQOV8zYW5KX2lsSmtBOXMxYWlyTkcwdmh6ampxS0RoNEk1X3Z0XzFqbmRvVnluWHFfSHRhYmQ2N2lGOVBFaTNyQ3dj?oc=5",
-      "published": "2026-12-22T07:12:00+00:00",
-      "category": "세금·대출",
-      "excerpt": "5대 은행 대출 한도 1조5000억원 여유…새해 숨통 트이나 데일리팝",
-      "score": 53,
-      "relatedCount": 0,
-      "potentialScore": 28,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 28/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -2703,6 +2978,31 @@
       ]
     },
     {
+      "id": "CBMiVkFVX3lxTFBTZWIySHdGY2NhcUlrajVtcC1Hd1ZPY2g1R0FDX3Nmb3NSZHJTaURQUlFRNlNJdW9RWnpZVEVwRnZBR2RaYnFGT3dDTm10VlFfak9CTXpn",
+      "title": "한국부동산분석학회, 연구자 대상 ‘AI 에이전트 활용 교육’",
+      "source": "중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTZWIySHdGY2NhcUlrajVtcC1Hd1ZPY2g1R0FDX3Nmb3NSZHJTaURQUlFRNlNJdW9RWnpZVEVwRnZBR2RaYnFGT3dDTm10VlFfak9CTXpn?oc=5",
+      "published": "2026-12-22T07:04:22+00:00",
+      "category": "기타",
+      "excerpt": "한국부동산분석학회, 연구자 대상 ‘AI 에이전트 활용 교육’ 중앙일보",
+      "score": 18,
+      "relatedCount": 1,
+      "potentialScore": 8,
+      "noveltyScore": 10,
+      "noveltyLabel": "유사 보도 있음",
+      "priorCoverageCount": 1,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
       "id": "CBMib0FVX3lxTFBYOXFiNnc2NEVSV1V2aGhYN2dBM0hkRldqcFB4QVBCUmNfZk82Q3ZvLXBOSGJwWk5PWDBKUTdOdVpLSkM3SDJKeGZXWGY4R3ZfbW5IclZJRVBWODFjNmF4OWtyZGUyMFZvWEpqU0tkUdIBc0FVX3lxTE1LeW9Od3l2dE1TR0tTR05tX01CdWhHUjJvc3RCaHhRZ2ZJRE1vR2JjbjJXM0JwdlRmNTE3X1NuaktKbC1seEktS2JXWXh5U29kRnJJd3dScUNGenY1R0k0NHVpRUliYzZIZzlQWG1yRU54b1E",
       "title": "李 '전월세 씨 말랐다니, 오히려 늘어'…늘어난 매물 10건 중 6건은 월세",
       "source": "데일리한국",
@@ -2748,6 +3048,31 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 28/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiW0FVX3lxTE8zVEd2R3ZNSTNqQmZGLUUwOW5fbTVsZHo4d2dFMmdFeG9jT2xnZ1llQnpsNVRSZG12WUYtaDVWRHoybDlPNm5DLURMcTM1OElFY0d6bHBTLWRmMEnSAWBBVV95cUxPbjdZVHVLTkJiY0YyMXEzYy0tSGRDWnp3dnF4ekhkdWN3ZF9sLWF0VFJoX29zNTZXTnNCUXRNOEdVUXRObFJxNzdWOWtqanNCUnFjSVJyWnhwcVZmMDVrQmk",
+      "title": "해외자금 불법반입해 아파트 매수…외국인 위법 의심 543건 적발",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zVEd2R3ZNSTNqQmZGLUUwOW5fbTVsZHo4d2dFMmdFeG9jT2xnZ1llQnpsNVRSZG12WUYtaDVWRHoybDlPNm5DLURMcTM1OElFY0d6bHBTLWRmMEnSAWBBVV95cUxPbjdZVHVLTkJiY0YyMXEzYy0tSGRDWnp3dnF4ekhkdWN3ZF9sLWF0VFJoX29zNTZXTnNCUXRNOEdVUXRObFJxNzdWOWtqanNCUnFjSVJyWnhwcVZmMDVrQmk?oc=5",
+      "published": "2026-12-22T07:00:01+00:00",
+      "category": "기타",
+      "excerpt": "해외자금 불법반입해 아파트 매수…외국인 위법 의심 543건 적발 연합뉴스",
+      "score": 38,
+      "relatedCount": 0,
+      "potentialScore": 13,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -2803,31 +3128,6 @@
       ]
     },
     {
-      "id": "CBMibkFVX3lxTE5HZUtUSHlzYlJCdXRTN29HOXN3eFR4MmdsUndQdm5NZlV0OC1LaEFUaW1vbkpCMHIzWGJnaEhfTFNUV0QxSzJ2S0dUUTM4dWt4VlUtLW41ZXhNRHpqa2VWc3N4aFVwenZKVUJSdnp3",
-      "title": "외국인 부동산 이상거래 543건…강남3구·용산에 몰렸다",
-      "source": "아시아투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HZUtUSHlzYlJCdXRTN29HOXN3eFR4MmdsUndQdm5NZlV0OC1LaEFUaW1vbkpCMHIzWGJnaEhfTFNUV0QxSzJ2S0dUUTM4dWt4VlUtLW41ZXhNRHpqa2VWc3N4aFVwenZKVUJSdnp3?oc=5",
-      "published": "2026-12-22T07:00:00+00:00",
-      "category": "기타",
-      "excerpt": "외국인 부동산 이상거래 543건…강남3구·용산에 몰렸다 아시아투데이",
-      "score": 44,
-      "relatedCount": 0,
-      "potentialScore": 19,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMiXEFVX3lxTFBtYlMtWWlYcndzdW9wd0txcGhUNUsxUm1qMUk2czdEVC1ZeV9xamYtVHdERDUzQ080akQwSldFVkJSWXVMWFpoTWhuN2F4ZWIzXzluNVVoRWhmYUJB",
       "title": "외국인 부동산 위법의심 행위 543건 적발…편법증여 등 39%",
       "source": "뉴스핌",
@@ -2853,16 +3153,16 @@
       ]
     },
     {
-      "id": "CBMiWkFVX3lxTE1RS0tMU1VfUWxwVXFhWm9YTl8waHUzZl8wY2VTX3ZUSFVaTlJhMXNvcG40S2hSVWk5OFlncFMyTloyUXF1OXhza194dEcwdlg1X3pocTRDT0RMdw",
-      "title": "외국인 부동산 위법의심 543건 적발…미국인이 중국인보다 많아",
-      "source": "파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RS0tMU1VfUWxwVXFhWm9YTl8waHUzZl8wY2VTX3ZUSFVaTlJhMXNvcG40S2hSVWk5OFlncFMyTloyUXF1OXhza194dEcwdlg1X3pocTRDT0RMdw?oc=5",
+      "id": "CBMibkFVX3lxTE5HZUtUSHlzYlJCdXRTN29HOXN3eFR4MmdsUndQdm5NZlV0OC1LaEFUaW1vbkpCMHIzWGJnaEhfTFNUV0QxSzJ2S0dUUTM4dWt4VlUtLW41ZXhNRHpqa2VWc3N4aFVwenZKVUJSdnp3",
+      "title": "외국인 부동산 이상거래 543건…강남3구·용산에 몰렸다",
+      "source": "아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HZUtUSHlzYlJCdXRTN29HOXN3eFR4MmdsUndQdm5NZlV0OC1LaEFUaW1vbkpCMHIzWGJnaEhfTFNUV0QxSzJ2S0dUUTM4dWt4VlUtLW41ZXhNRHpqa2VWc3N4aFVwenZKVUJSdnp3?oc=5",
       "published": "2026-12-22T07:00:00+00:00",
       "category": "기타",
-      "excerpt": "외국인 부동산 위법의심 543건 적발…미국인이 중국인보다 많아 파이낸셜뉴스",
-      "score": 38,
+      "excerpt": "외국인 부동산 이상거래 543건…강남3구·용산에 몰렸다 아시아투데이",
+      "score": 44,
       "relatedCount": 0,
-      "potentialScore": 13,
+      "potentialScore": 19,
       "noveltyScore": 25,
       "noveltyLabel": "새 이슈 후보",
       "priorCoverageCount": 0,
@@ -2872,7 +3172,7 @@
       "scoreMax": 100,
       "scoreCoveragePercent": 65,
       "scoreReasons": [
-        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
+        "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -2924,31 +3224,6 @@
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 17/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMia0FVX3lxTFBxZW1rVTRTSWlZNDNQcEZUbEl3QndtUmdnZEtiX2pWd05zQnltQ2xzVExUbmQ5Q2ZQZEh4Tlgzams2QjYwd2g5dTI0VTR3ZnVnOXVVMWhQN0Fvc0xWcGFIRE9UNjJEeVNIaGpN",
-      "title": "李 \"전월세 늘었다\"는데...전세·월세 매물 1년 새 감소",
-      "source": "자유일보",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxZW1rVTRTSWlZNDNQcEZUbEl3QndtUmdnZEtiX2pWd05zQnltQ2xzVExUbmQ5Q2ZQZEh4Tlgzams2QjYwd2g5dTI0VTR3ZnVnOXVVMWhQN0Fvc0xWcGFIRE9UNjJEeVNIaGpN?oc=5",
-      "published": "2026-12-22T06:54:00+00:00",
-      "category": "임대차",
-      "excerpt": "李 \"전월세 늘었다\"는데...전세·월세 매물 1년 새 감소 자유일보",
-      "score": 33,
-      "relatedCount": 0,
-      "potentialScore": 8,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
     },
@@ -3053,31 +3328,6 @@
       ]
     },
     {
-      "id": "CBMibEFVX3lxTE82NkpFNUVJaUpEdGplRVM0OVlualpZZTR1dGR3ejNmNDlUX09kZnBfYTBvYUFUZ2Z6Y0ZoaVNESDJaTWNXdXd6b25lM3NDS2x1ZUdSbWNQOFI4V21EQWlHUDhZNWdJX0Q2TDQzUw",
-      "title": "완성된 생활권에 7년 만의 새 아파트 ‘대신 해모로 클래시움’ 오늘(22일) 1순위 청약",
-      "source": "경상일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82NkpFNUVJaUpEdGplRVM0OVlualpZZTR1dGR3ejNmNDlUX09kZnBfYTBvYUFUZ2Z6Y0ZoaVNESDJaTWNXdXd6b25lM3NDS2x1ZUdSbWNQOFI4V21EQWlHUDhZNWdJX0Q2TDQzUw?oc=5",
-      "published": "2026-12-22T06:48:55+00:00",
-      "category": "청약·분양",
-      "excerpt": "완성된 생활권에 7년 만의 새 아파트 ‘대신 해모로 클래시움’ 오늘(22일) 1순위 청약 경상일보",
-      "score": 39,
-      "relatedCount": 0,
-      "potentialScore": 14,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMibkFVX3lxTE92QVVjTk9yREZLYktCeUpRVktNdGZMaTdWZ0RGNFh2T3JhZURId0JqX2x0QUJHWXFWa25lcjhheG9RMTl6TEFnWWNwWUtfTmptMWxZeDdaeXd4MHRRYkJHaUFFaXlUTEZ5cktFQXln",
       "title": "李대통령 \"전월세 물량 늘고 있다..집값 떨어져도 공급 계획대로\"",
       "source": "알파경제",
@@ -3103,31 +3353,6 @@
       ]
     },
     {
-      "id": "CBMiYkFVX3lxTE5EenBoWkJlbEhwQTVrbnZKaWJhRlRDX3hQVXhKRzZpRlBqblR0Yk1KamNpUWxiemZsYlNKRHh5YkZTQnJBV3dxWGdXNGw1aENEd0Q4cWJETlFCcnVrdHp4XzRn",
-      "title": "李대통령 ``전월세 씨 말랐다`는 보도 자꾸 나와…오히려 물량 늘어`",
-      "source": "매일신문",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EenBoWkJlbEhwQTVrbnZKaWJhRlRDX3hQVXhKRzZpRlBqblR0Yk1KamNpUWxiemZsYlNKRHh5YkZTQnJBV3dxWGdXNGw1aENEd0Q4cWJETlFCcnVrdHp4XzRn?oc=5",
-      "published": "2026-12-22T06:44:04+00:00",
-      "category": "임대차",
-      "excerpt": "李대통령 ``전월세 씨 말랐다`는 보도 자꾸 나와…오히려 물량 늘어` 매일신문",
-      "score": 23,
-      "relatedCount": 1,
-      "potentialScore": 13,
-      "noveltyScore": 10,
-      "noveltyLabel": "유사 보도 있음",
-      "priorCoverageCount": 1,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMiaEFVX3lxTE1TMnREbHJXTXFjcllneWRmRUFnN01PcWxkZXFiMml6RUJicENVQVNmWi1zNE1aWFU1cC1scVppWWxlMS1zQ2RjUjBVdWlhSkRlODcwNGVWLXc0d0I4VFp0bl9veUFUaUpi",
       "title": "상계한신1·2차 재건축, 정비계획 동시 재공람…3개 단지 시공사 단일화 추진",
       "source": "디벨로퍼뉴스",
@@ -3148,31 +3373,6 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiZ0FVX3lxTE9DODBPMXUxMnN0VGJQUTlqNklXdzJGZ2xPSkttSk5iVW4ybEFfTUw1dHlFUFNMS1dXYUVwLXVZbDM0WDdhSDhxdERJTl9JOFRFSjlXUEx4VEQ0NEZ0dkVVMy1zaEhHRHPSAWpBVV95cUxQY2FONWtJOWRuaERLNU9xaEpTeTN6eUtBdW1FcjZFVmY4TUtCbWVOVFhNLXVYa3dKVkFReXdtR3pDcllreU1CNm5HLUlWOFNubEZjVldzMm1RWHQyV1FqWFlJM0NTMXpvclFn",
-      "title": "김포시, 신탁제도를 악용한 부동산실명법 위반행위 조사 강화",
-      "source": "새한일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DODBPMXUxMnN0VGJQUTlqNklXdzJGZ2xPSkttSk5iVW4ybEFfTUw1dHlFUFNMS1dXYUVwLXVZbDM0WDdhSDhxdERJTl9JOFRFSjlXUEx4VEQ0NEZ0dkVVMy1zaEhHRHPSAWpBVV95cUxQY2FONWtJOWRuaERLNU9xaEpTeTN6eUtBdW1FcjZFVmY4TUtCbWVOVFhNLXVYa3dKVkFReXdtR3pDcllreU1CNm5HLUlWOFNubEZjVldzMm1RWHQyV1FqWFlJM0NTMXpvclFn?oc=5",
-      "published": "2026-12-22T06:42:42+00:00",
-      "category": "기타",
-      "excerpt": "김포시, 신탁제도를 악용한 부동산실명법 위반행위 조사 강화 새한일보",
-      "score": 33,
-      "relatedCount": 0,
-      "potentialScore": 8,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -3328,56 +3528,6 @@
       ]
     },
     {
-      "id": "CBMia0FVX3lxTE5SVG9pU2tMaS00aGRuZFUxczlubllzS0ZVME45cS1MeHVsVmgtcFJ0RGZvcmM4OUxsaGZteFNzNWM5SmtFRjJldzFGbnNIUG9pXzBCU3VsbTdBYmg3bDhGeXZxTlhmd2VSUUU0",
-      "title": "[아유경제_부동산] 서울시, 시흥동에 양육친화주택 ‘금천아이사랑홈’ 200가구 짓는다",
-      "source": "아유경제",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SVG9pU2tMaS00aGRuZFUxczlubllzS0ZVME45cS1MeHVsVmgtcFJ0RGZvcmM4OUxsaGZteFNzNWM5SmtFRjJldzFGbnNIUG9pXzBCU3VsbTdBYmg3bDhGeXZxTlhmd2VSUUU0?oc=5",
-      "published": "2026-12-22T06:27:52+00:00",
-      "category": "기타",
-      "excerpt": "[아유경제_부동산] 서울시, 시흥동에 양육친화주택 ‘금천아이사랑홈’ 200가구 짓는다 아유경제",
-      "score": 48,
-      "relatedCount": 0,
-      "potentialScore": 23,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 23/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMibkFVX3lxTE1FRnNpbGlnem5qaV9fM3U3YTNnSlJrcnRGcmZKZHpDeWt5ejhMbVBGZTRIZDBpYl9EZW5DMHNpSFFGQVRva1Itb0lOUWlLV0Y3Qk9HWHJvazI1V0x5OWQ1NXpfY1hLSmdYNmZ5V2lB",
-      "title": "11월 서울 아파트 거래 급감..매매 3000건대로 떨어져",
-      "source": "알파경제",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FRnNpbGlnem5qaV9fM3U3YTNnSlJrcnRGcmZKZHpDeWt5ejhMbVBGZTRIZDBpYl9EZW5DMHNpSFFGQVRva1Itb0lOUWlLV0Y3Qk9HWHJvazI1V0x5OWQ1NXpfY1hLSmdYNmZ5V2lB?oc=5",
-      "published": "2026-12-22T06:26:35+00:00",
-      "category": "집값·거래",
-      "excerpt": "11월 서울 아파트 거래 급감..매매 3000건대로 떨어져 알파경제",
-      "score": 39,
-      "relatedCount": 0,
-      "potentialScore": 14,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMiZ0FVX3lxTE5kOHFtX0h2ekh2Qk5fUmtNMWg0cURJcDBYZ3c1RllCQjZkUFUtXzBaOGp0dnNyZGZTWFpmQ0M1cFRkV3pUdEIwVTlEdFhGU1NnMmwyTUlJNUFGUFR1UnF4QmE0ejF3N2c",
       "title": "만 39세까지 청년전세대출…전월세 부담 줄까",
       "source": "연합뉴스TV",
@@ -3473,31 +3623,6 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMickFVX3lxTE9JSU90dzJJV1g3QzdQUTQ2RmdSeFF5TGduOXNTaHdGVndSVkN2aWl4Z0lPRnBGdTl5eGJEd2tQcmp5YmJFX3VYaXgtWnFrOWdvaTNUX2xad2J1UGpnTHlWTXBXeWx1Vy03T3hxdC1Rek9CZw",
-      "title": "한화포레나, 아파트 브랜드 9위로 8계단 상승…입주민 체감품질 5위",
-      "source": "오피니언뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JSU90dzJJV1g3QzdQUTQ2RmdSeFF5TGduOXNTaHdGVndSVkN2aWl4Z0lPRnBGdTl5eGJEd2tQcmp5YmJFX3VYaXgtWnFrOWdvaTNUX2xad2J1UGpnTHlWTXBXeWx1Vy03T3hxdC1Rek9CZw?oc=5",
-      "published": "2026-12-22T06:18:40+00:00",
-      "category": "공급·교통",
-      "excerpt": "한화포레나, 아파트 브랜드 9위로 8계단 상승…입주민 체감품질 5위 오피니언뉴스",
-      "score": 38,
-      "relatedCount": 0,
-      "potentialScore": 13,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -3953,31 +4078,6 @@
       ]
     },
     {
-      "id": "CBMicEFVX3lxTFBNd283bDJXMVF4VW9nYVR0Rnl4eDhtTFZzcmVkWFVEQldhd2dGandNZUcwWVNYTmlJd1VCMmdrV1Z0ZHd3QVhIRXAyMFlsTjRHWjRtaWlqN2F5R3RwTTNsVFRYTVg3OFh5ci1HU0d0VFk",
-      "title": "성남시, 분당 재건축 추가 물량 최소 배정에 유감 표명",
-      "source": "신아일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNd283bDJXMVF4VW9nYVR0Rnl4eDhtTFZzcmVkWFVEQldhd2dGandNZUcwWVNYTmlJd1VCMmdrV1Z0ZHd3QVhIRXAyMFlsTjRHWjRtaWlqN2F5R3RwTTNsVFRYTVg3OFh5ci1HU0d0VFk?oc=5",
-      "published": "2026-12-22T05:49:17+00:00",
-      "category": "재건축·재개발",
-      "excerpt": "성남시, 분당 재건축 추가 물량 최소 배정에 유감 표명 신아일보",
-      "score": 39,
-      "relatedCount": 0,
-      "potentialScore": 14,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMibkFVX3lxTE91ZG9tNW5KZmVvNjZZQmhGcUo1MDkycmNBNDRuRWdsR2h0SEtQWXNRbmVIczRQR0I5R2MyNTlBR2l2dXRSbnJjcEV4VEpUQ0hiV0xzTEtmUDJ2Y3lIS3RBQlNmekUweGRLRVlIVjF3",
       "title": "정부, 집값 안정·전월세 부담 완화에 팔 걷어",
       "source": "전국매일신문",
@@ -4153,10 +4253,10 @@
       ]
     },
     {
-      "id": "CBMiZkFVX3lxTE4yUWY0MjM2RVJSUVpEMlVMNXE4Yk52ejhlaGRybDE4OVF0R2YyTHJMaGtrclVNN2wxVkNJS1dNVzI4NF9NUVoycGN3bW40MElCc2gxNnZRTGhuRHZXX0hCWkhxb25uZw",
+      "id": "CBMiYEFVX3lxTE9KVndWRzJ2V29vYkkzY204MmFVcnB5Q21oa2ZzcDR1YWZESTFsZzdCZ3h6blBfRzVkS25aZnozX0lZZUZuTkRjSmk5OG5oVzFBcXF0VnBaVFF4VWhrMjFzXw",
       "title": "[그래픽] 지방 이주 시 양도세 최대 50% 감면…지역상품권 32.6조원으로 확대",
       "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yUWY0MjM2RVJSUVpEMlVMNXE4Yk52ejhlaGRybDE4OVF0R2YyTHJMaGtrclVNN2wxVkNJS1dNVzI4NF9NUVoycGN3bW40MElCc2gxNnZRTGhuRHZXX0hCWkhxb25uZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KVndWRzJ2V29vYkkzY204MmFVcnB5Q21oa2ZzcDR1YWZESTFsZzdCZ3h6blBfRzVkS25aZnozX0lZZUZuTkRjSmk5OG5oVzFBcXF0VnBaVFF4VWhrMjFzXw?oc=5",
       "published": "2026-12-22T05:30:25+00:00",
       "category": "세금·대출",
       "excerpt": "[그래픽] 지방 이주 시 양도세 최대 50% 감면…지역상품권 32.6조원으로 확대 뉴시스",
@@ -4278,6 +4378,31 @@
       ]
     },
     {
+      "id": "CBMiUkFVX3lxTE5ONTB2S2dDaU5QdlRRdU9rd1haMGxaSmlLN01zV1hSZGUxZ1l0TGVCRW8yR1RFWjBUN3k0b0RGNEVPMGNaTF9lT2dlcmdXZk1wZkE",
+      "title": "\"구더기 아파트에서 구더기 차타면서^^\"…불법주차 차주의 황당 막말",
+      "source": "JTBC",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ONTB2S2dDaU5QdlRRdU9rd1haMGxaSmlLN01zV1hSZGUxZ1l0TGVCRW8yR1RFWjBUN3k0b0RGNEVPMGNaTF9lT2dlcmdXZk1wZkE?oc=5",
+      "published": "2026-12-22T05:28:43+00:00",
+      "category": "기타",
+      "excerpt": "\"구더기 아파트에서 구더기 차타면서^^\"…불법주차 차주의 황당 막말 JTBC",
+      "score": 38,
+      "relatedCount": 0,
+      "potentialScore": 13,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
       "id": "CBMiVkFVX3lxTE40T0Fub2VQMXdoVlE5OG9SQ3EzS09wV2I5bS0tNHdPUkUxLTlPaWUtSm5fX2R4NXRWTVlHMV9ja0Y1cTdoNjhlcldEWlZKM25fdEZ3c2xn",
       "title": "[12.22] 재건축에 뒤집힌 전세가…올 · 파 · 포 33평 18.5억, 압구정현대 44평 16억",
       "source": "르데스크",
@@ -4328,6 +4453,56 @@
       ]
     },
     {
+      "id": "CBMiiAFBVV95cUxNUEFkQ0RIYmx1SlJWZHJKc2ZUVEtmcHpvM3JqUlVfTE9wT1YwTWJsSmdsMEl5Yk1MOTFxZUxOS1hfejFLVWNVODFDSWJZNndSLS1oMG5XbGtsM3h3VVlPXzEyZzdCbjhHUThwam9qM1pfcGZMUVJoTGViQzJIY1YzbnloeFJkSU1i",
+      "title": "李 \"전월세 씨 안 말랐다... 물량 오히려 늘어\"",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEFkQ0RIYmx1SlJWZHJKc2ZUVEtmcHpvM3JqUlVfTE9wT1YwTWJsSmdsMEl5Yk1MOTFxZUxOS1hfejFLVWNVODFDSWJZNndSLS1oMG5XbGtsM3h3VVlPXzEyZzdCbjhHUThwam9qM1pfcGZMUVJoTGViQzJIY1YzbnloeFJkSU1i?oc=5",
+      "published": "2026-12-22T05:26:11+00:00",
+      "category": "임대차",
+      "excerpt": "李 \"전월세 씨 안 말랐다... 물량 오히려 늘어\" 조선일보",
+      "score": 33,
+      "relatedCount": 0,
+      "potentialScore": 8,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiUkFVX3lxTE9Jb0xSSmI0YV9nemJTU2pFMkVBNkNJTUJaM2djYlhjemR5a1BsYlZFTGRhUFY5R2lLUk5fc3R5RmdOMXlMN3dTWnE1NkJvRlc5c2fSAVNBVV95cUxNQ0JGbUhmOGYzbWtZSHZab05FeUZ4Ynd4Qi1XLUJqem91d3Bnd3hjUjNRRUk3Vk5KZWxINlZ6emtXMUo3ZE5aajFZbDZTMEFlQkdWaw",
+      "title": "서울 아파트 전세 거래 비중 9개월째 50% 밑돌아…월세와 거래량 격차 늘어",
+      "source": "서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Jb0xSSmI0YV9nemJTU2pFMkVBNkNJTUJaM2djYlhjemR5a1BsYlZFTGRhUFY5R2lLUk5fc3R5RmdOMXlMN3dTWnE1NkJvRlc5c2fSAVNBVV95cUxNQ0JGbUhmOGYzbWtZSHZab05FeUZ4Ynd4Qi1XLUJqem91d3Bnd3hjUjNRRUk3Vk5KZWxINlZ6emtXMUo3ZE5aajFZbDZTMEFlQkdWaw?oc=5",
+      "published": "2026-12-22T05:25:57+00:00",
+      "category": "임대차",
+      "excerpt": "서울 아파트 전세 거래 비중 9개월째 50% 밑돌아…월세와 거래량 격차 늘어 서울경제",
+      "score": 56,
+      "relatedCount": 0,
+      "potentialScore": 31,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 31/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
       "id": "CBMiaEFVX3lxTE1zcjJBbFV6SDRsU0NuSDR0eDBuS2p5d21YWjBkRTFNLXlmN3haVVlyYXhjaW0xRG1xZGg2YWlXQzRtMWJGYkg5MWg5SmJad3EzZnBXdloxbXo5TW16TGRkenZMODJSUXR3",
       "title": "도마·변동5구역 재개발조합 HUG(주택도시보증공사) 정비사업자금 대출보증 행정대행 협력업체 선정 입찰공고",
       "source": "한국주택경제신문",
@@ -4353,31 +4528,6 @@
       ]
     },
     {
-      "id": "CBMiaEFVX3lxTE5aeVROQ0xQRUhzQ200eHZRU1Z1RUpFZWY3LUo2aGxPdTJhSHVZZ0tpMWUxSHRSUVRTVGN3RVN3d0R2dVkzdElWcUxxWDFEajFOUVBxMU4weWdtaXE0VUJtU3RWdUFHTXVv",
-      "title": "“내년 21만8000가구 푼다”…119만가구 공급 시동, 집값·전셋값 잡을까",
-      "source": "매일경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aeVROQ0xQRUhzQ200eHZRU1Z1RUpFZWY3LUo2aGxPdTJhSHVZZ0tpMWUxSHRSUVRTVGN3RVN3d0R2dVkzdElWcUxxWDFEajFOUVBxMU4weWdtaXE0VUJtU3RWdUFHTXVv?oc=5",
-      "published": "2026-12-22T05:24:00+00:00",
-      "category": "공급·교통",
-      "excerpt": "“내년 21만8000가구 푼다”…119만가구 공급 시동, 집값·전셋값 잡을까 매일경제TV",
-      "score": 53,
-      "relatedCount": 0,
-      "potentialScore": 28,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 28/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMia0FVX3lxTE5acmNka3h4Z2VFclVVS1ZUYmNEaG5fUFBMYmNMdWJqV3Y0bDNWeVVSN0Z5Z3F3UFVVVFpDOHRjVmNZUEY4dmJHSkFINTJKRHVlUF91dHhEVk9TU1RDS1BKVUpCSkhhR1h5ZjF3",
       "title": "[아유경제_재개발] 신당10구역 재개발, 지상 33층 아파트 1388가구 단지 조성한다",
       "source": "아유경제",
@@ -4398,6 +4548,31 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 17/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiWEFVX3lxTFBaUkg1b3htdUd1NEZIQUNWZTJZX01aQmREMUtNaUl1aXg2SGZyTTdPTUNWWC1IaFBLX3R3YlpOQUlOLXJXdGlHSHlkX0JVWlByY0xMakNCUkk",
+      "title": "“내년 21만8000가구 푼다”…119만가구 공급 시동, 집값·전셋값 잡을까",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaUkg1b3htdUd1NEZIQUNWZTJZX01aQmREMUtNaUl1aXg2SGZyTTdPTUNWWC1IaFBLX3R3YlpOQUlOLXJXdGlHSHlkX0JVWlByY0xMakNCUkk?oc=5",
+      "published": "2026-12-22T05:21:20+00:00",
+      "category": "공급·교통",
+      "excerpt": "“내년 21만8000가구 푼다”…119만가구 공급 시동, 집값·전셋값 잡을까 매일경제",
+      "score": 53,
+      "relatedCount": 0,
+      "potentialScore": 28,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 28/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -4578,31 +4753,6 @@
       ]
     },
     {
-      "id": "CBMiWkFVX3lxTE5Id1dQUUtYOENPd1JRcXlVRXJOU2J5RUtBNXR2ZHNBT01yTHFEcjZuOWNSdThtUmVTQXotanFPbmtvQ0o4YzFHU0d5YWdDUDROMlE4T1hLN3pfQQ",
-      "title": "부동산분석학회, 연구자 대상 'AI 에이전트' 교육…22~23일 이틀간",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Id1dQUUtYOENPd1JRcXlVRXJOU2J5RUtBNXR2ZHNBT01yTHFEcjZuOWNSdThtUmVTQXotanFPbmtvQ0o4YzFHU0d5YWdDUDROMlE4T1hLN3pfQQ?oc=5",
-      "published": "2026-12-22T05:08:25+00:00",
-      "category": "기타",
-      "excerpt": "부동산분석학회, 연구자 대상 'AI 에이전트' 교육…22~23일 이틀간 한국경제",
-      "score": 38,
-      "relatedCount": 0,
-      "potentialScore": 13,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMickFVX3lxTE9LTks5SVJ4ZWhfUUVOUDEzS2lIYXJLalJpUXdQdzhTX0NRb0FkaHlHeWM5TlVwbkVFRmk3WTFCTzlGOEZOODdBSndvMVp3TjBxQmlmRVZ1bUVVSXdmMFRkckhKY0tOek1FemhUM0R6ZlZGQQ",
       "title": "李대통령, 전월세 품귀 보도 반박…\"물량 늘고 있어, 가격과 구분해야\"",
       "source": "KB Think",
@@ -4728,6 +4878,31 @@
       ]
     },
     {
+      "id": "CBMiXEFVX3lxTFAwOG9WYmp6Z2JxS0tDNUdjUTlFUWcxYXUtZzR6TmNSTXJlcU01bWk5SnJySXVfMEdZUjlZVlNpSG5TTjlvb3BRNmZZUDFpeGFTdjJYNXZWM2VwMXM0",
+      "title": "“집값 더 오르고 전ㆍ월세난 심해진다”⋯수도권 집주인들의 전망",
+      "source": "서플 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwOG9WYmp6Z2JxS0tDNUdjUTlFUWcxYXUtZzR6TmNSTXJlcU01bWk5SnJySXVfMEdZUjlZVlNpSG5TTjlvb3BRNmZZUDFpeGFTdjJYNXZWM2VwMXM0?oc=5",
+      "published": "2026-12-22T05:00:02+00:00",
+      "category": "임대차",
+      "excerpt": "“집값 더 오르고 전ㆍ월세난 심해진다”⋯수도권 집주인들의 전망 서플 뉴스",
+      "score": 39,
+      "relatedCount": 0,
+      "potentialScore": 14,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
       "id": "CBMic0FVX3lxTE1JUElGWkx5RXA0TWFoUkp0Q2g5X2VEaDQ0VTM5c1hvWVAyeVdMMkp1WFlJb0dlbkRGV0hLMVVYTURlYlFPYkM3YndGWFh5VVUyRDZtZ0dIR01ORkFtOHhqbW9jZ0dmUlF0cWtqa185UldlRTg",
       "title": "월세 세액공제 1400만원, 내년 초 연말정산엔 적용 안 된다…2027년 낸 월세부터",
       "source": "경제시그널",
@@ -4778,16 +4953,16 @@
       ]
     },
     {
-      "id": "CBMiVEFVX3lxTE5yYzcyMGhGWUE3UXpFWXgwcHRnX1ZUOUxXMlRDVUJKRER4cHBBdXdvOVVKOE9sNjBId3lETFJTbVhTWTdDUktCckh5a1NTU0ZPcVRvRw",
-      "title": "“집값 더 오르고 전ㆍ월세난 심해진다”⋯수도권 집주인들의 전망",
-      "source": "이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yYzcyMGhGWUE3UXpFWXgwcHRnX1ZUOUxXMlRDVUJKRER4cHBBdXdvOVVKOE9sNjBId3lETFJTbVhTWTdDUktCckh5a1NTU0ZPcVRvRw?oc=5",
-      "published": "2026-12-22T04:54:00+00:00",
-      "category": "임대차",
-      "excerpt": "“집값 더 오르고 전ㆍ월세난 심해진다”⋯수도권 집주인들의 전망 이투데이",
-      "score": 39,
+      "id": "CBMiWkFVX3lxTE9MdVd2T1pBRjlRNXI0WlFHZW51RkNOSVNtWEJxTDVZREdMSFd5UUxsWGFZR3BUVTRnT3FqaGxPUzFNYWpYSGswaDh4Q2NacjdNM1IzWFNPa0lZUQ",
+      "title": "\"애 키우기 좋겠네\"…금천에 '육아특화 아파트' 200가구 푼다",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MdVd2T1pBRjlRNXI0WlFHZW51RkNOSVNtWEJxTDVZREdMSFd5UUxsWGFZR3BUVTRnT3FqaGxPUzFNYWpYSGswaDh4Q2NacjdNM1IzWFNPa0lZUQ?oc=5",
+      "published": "2026-12-22T04:50:47+00:00",
+      "category": "기타",
+      "excerpt": "\"애 키우기 좋겠네\"…금천에 '육아특화 아파트' 200가구 푼다 한국경제",
+      "score": 47,
       "relatedCount": 0,
-      "potentialScore": 14,
+      "potentialScore": 22,
       "noveltyScore": 25,
       "noveltyLabel": "새 이슈 후보",
       "priorCoverageCount": 0,
@@ -4797,7 +4972,7 @@
       "scoreMax": 100,
       "scoreCoveragePercent": 65,
       "scoreReasons": [
-        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
+        "제목 기반 숏츠 적합성: 22/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -4885,31 +5060,6 @@
       "published": "2026-12-22T04:48:00+00:00",
       "category": "기타",
       "excerpt": "단지 규모 클수록 세대당 공용관리비 낮아…아파트 관리비에도 ‘규모의 경제’ 리얼캐스트",
-      "score": 38,
-      "relatedCount": 0,
-      "potentialScore": 13,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiVEFVX3lxTE5CMTE3dUZXRWlZdG03a19LR3pqb0FPWHF3RnZTdXBRN21WY2dqNGxGSU5feEZVdi1femlQNUtPSGNyT216WEtJbDVWWHZrdGhNSTZBTA",
-      "title": "\"구더기 아파트에서 구더기 차타면서^^\"…불법주차 차주의 황당 막말",
-      "source": "JTBC",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CMTE3dUZXRWlZdG03a19LR3pqb0FPWHF3RnZTdXBRN21WY2dqNGxGSU5feEZVdi1femlQNUtPSGNyT216WEtJbDVWWHZrdGhNSTZBTA?oc=5",
-      "published": "2026-12-22T04:47:00+00:00",
-      "category": "기타",
-      "excerpt": "\"구더기 아파트에서 구더기 차타면서^^\"…불법주차 차주의 황당 막말 JTBC",
       "score": 38,
       "relatedCount": 0,
       "potentialScore": 13,
@@ -5353,6 +5503,31 @@
       ]
     },
     {
+      "id": "CBMiaEFVX3lxTE1oaXdUUzVXb1pUREktOC1SeVhULUVKYmRWQVd3bjRCYUdRX3hEcXVlSk9qM2t3LTYzME9QM0d1M2hIU1JrN1dIQi1VOE9nUWd1R0JQdFY4VkJwTVpkTWlObzJyV2JRUTBJ",
+      "title": "단대미도아파트 재건축조합 추진위원회 법무사 선정 입찰공고",
+      "source": "한국주택경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oaXdUUzVXb1pUREktOC1SeVhULUVKYmRWQVd3bjRCYUdRX3hEcXVlSk9qM2t3LTYzME9QM0d1M2hIU1JrN1dIQi1VOE9nUWd1R0JQdFY4VkJwTVpkTWlObzJyV2JRUTBJ?oc=5",
+      "published": "2026-12-22T03:49:40+00:00",
+      "category": "재건축·재개발",
+      "excerpt": "단대미도아파트 재건축조합 추진위원회 법무사 선정 입찰공고 한국주택경제신문",
+      "score": 14,
+      "relatedCount": 5,
+      "potentialScore": 14,
+      "noveltyScore": 0,
+      "noveltyLabel": "반복 보도",
+      "priorCoverageCount": 5,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 0/25점 (반복 보도)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
       "id": "CBMiYEFVX3lxTFBuTWNhV2Rsd21UZGFHQnZoMFdiY25mYmJsRFNreFZxVmZzamxmVVBjRVV0aFd5UkVMOF9oSmtwamJubnRqdDVWem01aHp1WDFydWQ5NVYzYm16Y01qMnVaUg",
       "title": "[그래픽] 서울 아파트 매매량 26.7% 감소…9개월째 월세가 전세 추월",
       "source": "뉴시스",
@@ -5374,31 +5549,6 @@
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 31/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiaEFVX3lxTE9KemhXUTFJSlJMSnNPa0ZRU1NZdGhwWGJ4WE9fNTNrX3EwUWV6NnZjaHV4ck1mbTZxNktsUGhJSkpfNWJwRS1sU29pQURQVzBkVFZZLWlPY3pnajN6SHhRb0pFVHFyMXNV",
-      "title": "단대미도아파트 재건축조합 추진위원회 자문변호사 선정 입찰공고",
-      "source": "한국주택경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KemhXUTFJSlJMSnNPa0ZRU1NZdGhwWGJ4WE9fNTNrX3EwUWV6NnZjaHV4ck1mbTZxNktsUGhJSkpfNWJwRS1sU29pQURQVzBkVFZZLWlPY3pnajN6SHhRb0pFVHFyMXNV?oc=5",
-      "published": "2026-12-22T03:48:22+00:00",
-      "category": "재건축·재개발",
-      "excerpt": "단대미도아파트 재건축조합 추진위원회 자문변호사 선정 입찰공고 한국주택경제신문",
-      "score": 14,
-      "relatedCount": 4,
-      "potentialScore": 14,
-      "noveltyScore": 0,
-      "noveltyLabel": "반복 보도",
-      "priorCoverageCount": 4,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 0/25점 (반복 보도)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
     },
@@ -5528,6 +5678,31 @@
       ]
     },
     {
+      "id": "CBMif0FVX3lxTE1jUkYta2o2S0dMbm9ZaU1HLXlENUhzVVRwblFqaHhLR3VHdWhVOXR5VXoxZ2FWQkFkTk5GSDJDX2xXMFpjWkdqSWFkM3pRNlBkd2M0OHRUejF4WkdjYVBOU2x1M3IxU2NYNGlFcGIxTHpZQ2NQWlAyYUtIVzhlNHfSAXNBVV95cUxOOG5KS1JuQ1Q2NWNDcEQtN2RPb1VWN0FSTV84bDFrbU91ZmMzeEdMaUtYdzRSbDRrSFNhclpqSXg0VXd6U21MX01LeDhmc2hFZk8tLXh1cDRKS2licF8yRWE3MHFPVWtveUdhZXllNGtxTnYw",
+      "title": "숙대입구 재개발 수주 성공 IPARK현산, 다음은 강변강서 재건축",
+      "source": "땅집고",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jUkYta2o2S0dMbm9ZaU1HLXlENUhzVVRwblFqaHhLR3VHdWhVOXR5VXoxZ2FWQkFkTk5GSDJDX2xXMFpjWkdqSWFkM3pRNlBkd2M0OHRUejF4WkdjYVBOU2x1M3IxU2NYNGlFcGIxTHpZQ2NQWlAyYUtIVzhlNHfSAXNBVV95cUxOOG5KS1JuQ1Q2NWNDcEQtN2RPb1VWN0FSTV84bDFrbU91ZmMzeEdMaUtYdzRSbDRrSFNhclpqSXg0VXd6U21MX01LeDhmc2hFZk8tLXh1cDRKS2licF8yRWE3MHFPVWtveUdhZXllNGtxTnYw?oc=5",
+      "published": "2026-12-22T03:21:47+00:00",
+      "category": "재건축·재개발",
+      "excerpt": "숙대입구 재개발 수주 성공 IPARK현산, 다음은 강변강서 재건축 땅집고",
+      "score": 39,
+      "relatedCount": 0,
+      "potentialScore": 14,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 14/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
       "id": "CBMiaEFVX3lxTFBVcEhmQlIteW9kWVhZNHZtTkdWaEtnZGsxY28ySUZmSUNLNlVuOXFvbk5URENyQTZLTVBORXlLZ2R0bTE4cVEwakk3anNUbmFvU1lDaUxIM3RtOENMRVBfczBPTjBMOUhZ",
       "title": "전주 송천 롯데1·2단지, 재건축 시공자로 이수건설",
       "source": "한국주택경제신문",
@@ -5623,31 +5798,6 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiZEFVX3lxTFBMNmN3Q1ZQN1FzQjdqM1R5ZGJzWEYtR3dqM3FRT0hVV3owUlRFazl1eldjZl83cDI5dm4xeWdhb21YaXNRWW56S1AwTEg0b2RlRGlXUkFuWXRZZ0oyNUpPMVNfVlU",
-      "title": "인천시, 내항 1·8부두 재개발 착공… 해양문화 거점 조성",
-      "source": "매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMNmN3Q1ZQN1FzQjdqM1R5ZGJzWEYtR3dqM3FRT0hVV3owUlRFazl1eldjZl83cDI5dm4xeWdhb21YaXNRWW56S1AwTEg0b2RlRGlXUkFuWXRZZ0oyNUpPMVNfVlU?oc=5",
-      "published": "2026-12-22T03:04:13+00:00",
-      "category": "재건축·재개발",
-      "excerpt": "인천시, 내항 1·8부두 재개발 착공… 해양문화 거점 조성 매일일보",
-      "score": 38,
-      "relatedCount": 0,
-      "potentialScore": 13,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -5878,31 +6028,6 @@
       ]
     },
     {
-      "id": "CBMijAFBVV95cUxPRmFkWl9HckRjZzF0em5TVTBRZ2xWWTMtZVhKY3dRZlY0MVluaWtHeUpGZkhjVXRXVk5aOVpJc19aUi1MSnNsSlB3S0lETUgwclhpYVlseGhxeU5QekhUV1RySEV5VHN2dFQ2VHgtRUt6VC11aU5PYjhyeXkybWZXOFo1T05ZZkxXUDZWU9IBoAFBVV95cUxNNkMyYTVOQUZ4YjhDaWJ2Q29iZzd1bHBvakFJYzFoQUlQWFVueWhMYURDNHdIR0RyZVU4S1QwcDVCT2pKOHp0NDl0ZXV3anpQQnhQaHZqX3pRR3p3emtGRnVmdTR5THNRWF9UMDR4SlUxNThWYzFkZm9vZEdtWC1Vb3lmak9HNTg5c29rTVZtX2hRZ0cxalFIOTEwYzBzS0w1",
-      "title": "강남3구 아파트값 하락…중랑·금천구는 상승",
-      "source": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRmFkWl9HckRjZzF0em5TVTBRZ2xWWTMtZVhKY3dRZlY0MVluaWtHeUpGZkhjVXRXVk5aOVpJc19aUi1MSnNsSlB3S0lETUgwclhpYVlseGhxeU5QekhUV1RySEV5VHN2dFQ2VHgtRUt6VC11aU5PYjhyeXkybWZXOFo1T05ZZkxXUDZWU9IBoAFBVV95cUxNNkMyYTVOQUZ4YjhDaWJ2Q29iZzd1bHBvakFJYzFoQUlQWFVueWhMYURDNHdIR0RyZVU4S1QwcDVCT2pKOHp0NDl0ZXV3anpQQnhQaHZqX3pRR3p3emtGRnVmdTR5THNRWF9UMDR4SlUxNThWYzFkZm9vZEdtWC1Vb3lmak9HNTg5c29rTVZtX2hRZ0cxalFIOTEwYzBzS0w1?oc=5",
-      "published": "2026-12-22T02:40:00+00:00",
-      "category": "집값·거래",
-      "excerpt": "강남3구 아파트값 하락…중랑·금천구는 상승 Chosunbiz",
-      "score": 44,
-      "relatedCount": 0,
-      "potentialScore": 19,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMiVkFVX3lxTE1HQ0tKT2huOUx6WENpYXJlLXB6NnlVeVNIOXU3blFEeDI5cE9IQjJjX0hvdEhLREpURDBHeXFieUVaQXBNUFVVWGJUWkNKX3FZemlVUGFn",
       "title": "총 2122세대 청약 시작…'힐스테이트 고덕엘리스트' 특공, 분양가는?",
       "source": "위키트리",
@@ -5923,56 +6048,6 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiZ0FVX3lxTFBPRGhfcnh6enAwNTRQdU9FVVJ2NmRZSlk0Q3dlWnkwX3hkdlJpYnVGcVNUY3VIWWNBRU1vSDdIRTl5LVQ3THVoemdMNHR5YUQyV29kTUhUVHRCcDI0ODhfcXRHZ090Wms",
-      "title": "11월 서울 아파트 거래 급감…매매 거래 26.7% 감소",
-      "source": "청년일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPRGhfcnh6enAwNTRQdU9FVVJ2NmRZSlk0Q3dlWnkwX3hkdlJpYnVGcVNUY3VIWWNBRU1vSDdIRTl5LVQ3THVoemdMNHR5YUQyV29kTUhUVHRCcDI0ODhfcXRHZ090Wms?oc=5",
-      "published": "2026-12-22T02:33:30+00:00",
-      "category": "집값·거래",
-      "excerpt": "11월 서울 아파트 거래 급감…매매 거래 26.7% 감소 청년일보",
-      "score": 41,
-      "relatedCount": 1,
-      "potentialScore": 31,
-      "noveltyScore": 10,
-      "noveltyLabel": "유사 보도 있음",
-      "priorCoverageCount": 1,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 31/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiaEFVX3lxTE5XdFdRM1NzTnNoSU9iYzNaTkJTc3AzendwY2p1UEhQWVR5cEVoT01feEpIREs2cXdQbXdzZlI5aE5TZ2NiTVBuY2dJVk4yczROSTd1czNHTjRqemZDMWxoc3JiS2J2eWta",
-      "title": "서울 아파트값 1년 새 13.31% 상승…최근 매매가격 하락 전환, 거래량도 뚝",
-      "source": "키즈맘",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XdFdRM1NzTnNoSU9iYzNaTkJTc3AzendwY2p1UEhQWVR5cEVoT01feEpIREs2cXdQbXdzZlI5aE5TZ2NiTVBuY2dJVk4yczROSTd1czNHTjRqemZDMWxoc3JiS2J2eWta?oc=5",
-      "published": "2026-12-22T02:31:35+00:00",
-      "category": "집값·거래",
-      "excerpt": "서울 아파트값 1년 새 13.31% 상승…최근 매매가격 하락 전환, 거래량도 뚝 키즈맘",
-      "score": 56,
-      "relatedCount": 0,
-      "potentialScore": 31,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 31/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -6203,16 +6278,16 @@
       ]
     },
     {
-      "id": "CBMiWkFVX3lxTE9TOHNodlppcVNHSVpUdk5taHlRakQxbXB5OGdqYXJPTzBjelNadGNMY2RxVFRVQXNGeHNtT2pWeWdqQk5GTFBKQ2V6MTdna25GWEJhZ0VZMW01dw",
-      "title": "[2027 경제정책방향] 청년 전세대출 만 39세까지 확대…중산층도 공공임대 입주",
-      "source": "아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOHNodlppcVNHSVpUdk5taHlRakQxbXB5OGdqYXJPTzBjelNadGNMY2RxVFRVQXNGeHNtT2pWeWdqQk5GTFBKQ2V6MTdna25GWEJhZ0VZMW01dw?oc=5",
-      "published": "2026-12-22T02:03:14+00:00",
-      "category": "정책·규제",
-      "excerpt": "[2027 경제정책방향] 청년 전세대출 만 39세까지 확대…중산층도 공공임대 입주 아주경제",
-      "score": 44,
+      "id": "CBMic0FVX3lxTE5ma082SFNhMEFvNWVlRjZZQkxwdHpKZTJjSDZ1OEp5RkRxOEZpSDNFYXpOX1hBX3VHM0VMX3drWW5zc003ZFFYVlpUdllvNjhNb1RIUjJWdHRyU2w4YXRzUDVuTkZxcFlHbGpoQzdyZEhLNk0",
+      "title": "‘인천 내항 재개발사업’ 23일 착공식 개최",
+      "source": "대한경제",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ma082SFNhMEFvNWVlRjZZQkxwdHpKZTJjSDZ1OEp5RkRxOEZpSDNFYXpOX1hBX3VHM0VMX3drWW5zc003ZFFYVlpUdllvNjhNb1RIUjJWdHRyU2w4YXRzUDVuTkZxcFlHbGpoQzdyZEhLNk0?oc=5",
+      "published": "2026-12-22T02:00:35+00:00",
+      "category": "재건축·재개발",
+      "excerpt": "‘인천 내항 재개발사업’ 23일 착공식 개최 대한경제",
+      "score": 33,
       "relatedCount": 0,
-      "potentialScore": 19,
+      "potentialScore": 8,
       "noveltyScore": 25,
       "noveltyLabel": "새 이슈 후보",
       "priorCoverageCount": 0,
@@ -6222,7 +6297,7 @@
       "scoreMax": 100,
       "scoreCoveragePercent": 65,
       "scoreReasons": [
-        "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
+        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -6553,31 +6628,6 @@
       ]
     },
     {
-      "id": "CBMiREFVX3lxTE1uUHVyVFVMUnBQOW10VE9FRE5mS0EtOElZR3R2WmV6TzdvREZSM3J0bG02YlhKZXgxb2tPN1k4M2diTWgy",
-      "title": "10월 서울 아파트 매매 실거래가 1.09% 상승…11월 거래량은 26.7% 급감",
-      "source": "국토매일",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uUHVyVFVMUnBQOW10VE9FRE5mS0EtOElZR3R2WmV6TzdvREZSM3J0bG02YlhKZXgxb2tPN1k4M2diTWgy?oc=5",
-      "published": "2026-12-22T01:48:00+00:00",
-      "category": "집값·거래",
-      "excerpt": "10월 서울 아파트 매매 실거래가 1.09% 상승…11월 거래량은 26.7% 급감 국토매일",
-      "score": 56,
-      "relatedCount": 0,
-      "potentialScore": 31,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 31/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMiakFVX3lxTE1PUm1JeGFlT2lWU3FpUUgwWDQ1cno2Y1NPZ1ZHMDhHYkp6dU0yWkdlaWU0ZFgwS2ZQRTZDUGNIcTZPYmFBUGoxT3RhVEpLNDVYVF81aUhaa1JJZzgzSkJiZmRPWW9kN3JRc2fSAW9BVV95cUxQeTY2Z1BUV2Y5VHJla2haU1VPYmk1dFc3Smg5bXNBZUZVS216X3FhQ3RZR3VMRGhyNnpYWXNDelNDMlpHcU5Tbk5YM2E1SEZFZXc3MENmVXJkRDZJQ3REZl9oN1ppMlJrVkRCWU94ZDA",
       "title": "\"전·월세 매물 마를라\" 성남시, 국토부 토지거래허가구역 연장 '유감'",
       "source": "머니투데이",
@@ -6878,31 +6928,6 @@
       ]
     },
     {
-      "id": "CBMiaEFVX3lxTE85ak1WWm1TLXFXV3NlTE5sRVhiNGxYSHN1al9YMU5GY3dzRW1uS1JESDFqNDJtQjJveWFlUmNiQkdDMWEycnlRajhRNlAzb1hSUjdMWUtpcDgtQW5YRXZpMmRkLUYzMThr",
-      "title": "호원2구역 재개발조합 협력업체(지적측량 분야) 선정 입찰공고",
-      "source": "한국주택경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ak1WWm1TLXFXV3NlTE5sRVhiNGxYSHN1al9YMU5GY3dzRW1uS1JESDFqNDJtQjJveWFlUmNiQkdDMWEycnlRajhRNlAzb1hSUjdMWUtpcDgtQW5YRXZpMmRkLUYzMThr?oc=5",
-      "published": "2026-12-22T01:37:00+00:00",
-      "category": "재건축·재개발",
-      "excerpt": "호원2구역 재개발조합 협력업체(지적측량 분야) 선정 입찰공고 한국주택경제신문",
-      "score": 33,
-      "relatedCount": 0,
-      "potentialScore": 8,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
       "id": "CBMiYEFVX3lxTFBydGpab0dfT2JqcE1OVW50Tll0SzJWZkFVZEctQTBqOHc0U3J3eDB6OU4zaFZuVmtadUVKVW9zbGk4bERfN012Z1ZCUDUzWXJzNTBtQWRwbEN3RE5jcURoSNIBeEFVX3lxTE9LRkJzTXBuclhXRVVnS2VrdFd3SDJFb3owVTViNVFwT2RjWHp6X0dNZkdOd2ZXQnNkOFpramZoNUF2bGg4NmpnZHE3MnB3dzcxRG5RUHZ0RTFoY0RhRk5CbXNfN1YzTVlfNVRCWmRyanlaQnBOZFlRTQ",
       "title": "청년 버팀목 대출 39세까지…전세보증금 기준 3억→4억원",
       "source": "뉴시스",
@@ -6973,6 +6998,31 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 8/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
+      "id": "CBMiVEFVX3lxTE1KMVVhSDhxS05NLUtTc1JTX2M5RlMwemlCTHdsMURjVjBXM2FuaEt6cjJKUWN3S2VQWlNVYW05Z09Td0I4b2FPOEZ6ZkpLTllZVExqUw",
+      "title": "연 4.5% 민생지킴크레딧 신설…버팀목 전세대출 요건 완화 [2027년 경제정책방향]",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KMVVhSDhxS05NLUtTc1JTX2M5RlMwemlCTHdsMURjVjBXM2FuaEt6cjJKUWN3S2VQWlNVYW05Z09Td0I4b2FPOEZ6ZkpLTllZVExqUw?oc=5",
+      "published": "2026-12-22T01:33:44+00:00",
+      "category": "정책·규제",
+      "excerpt": "연 4.5% 민생지킴크레딧 신설…버팀목 전세대출 요건 완화 [2027년 경제정책방향] 매일경제",
+      "score": 56,
+      "relatedCount": 0,
+      "potentialScore": 31,
+      "noveltyScore": 25,
+      "noveltyLabel": "새 이슈 후보",
+      "priorCoverageCount": 0,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 31/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -7123,31 +7173,6 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 13/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiaEFVX3lxTFBMcFVxSXhkOTViYngwZTVueHlNaTZ2c2xlR2J6NS1qbUdoYVdtaTEwUV9zNWpYX0JRV0Q4SzlYdUtzSzdodXhDUk84LWJsQ2d4OThVdGVXckxMQ2M1WHYzY1hrNGtiLTNQ",
-      "title": "서울 아파트 3287건 거래 절벽…강북 신청가격은 올랐다",
-      "source": "자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMcFVxSXhkOTViYngwZTVueHlNaTZ2c2xlR2J6NS1qbUdoYVdtaTEwUV9zNWpYX0JRV0Q4SzlYdUtzSzdodXhDUk84LWJsQ2d4OThVdGVXckxMQ2M1WHYzY1hrNGtiLTNQ?oc=5",
-      "published": "2026-12-22T01:30:00+00:00",
-      "category": "기타",
-      "excerpt": "서울 아파트 3287건 거래 절벽…강북 신청가격은 올랐다 자본시장뉴스",
-      "score": 44,
-      "relatedCount": 0,
-      "potentialScore": 19,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
@@ -7378,6 +7403,31 @@
       ]
     },
     {
+      "id": "CBMiakFVX3lxTE9STDZyY0lvc0lWcWpuZUNIY3RWbEJaUWJpYjdMOURxeThweWk1MnZHZFRrMmxMQmhxc0sxRWR0eVBEWk1oVVFMZjROcnFMb3lHbEQwOFczazRhbmJWNEsxRTl3ZV82QzdLc0E",
+      "title": "11월 아파트 매매 거래 27% 줄어...전·월세도 두 자릿수 감소",
+      "source": "금융소비자뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9STDZyY0lvc0lWcWpuZUNIY3RWbEJaUWJpYjdMOURxeThweWk1MnZHZFRrMmxMQmhxc0sxRWR0eVBEWk1oVVFMZjROcnFMb3lHbEQwOFczazRhbmJWNEsxRTl3ZV82QzdLc0E?oc=5",
+      "published": "2026-12-22T01:13:12+00:00",
+      "category": "임대차",
+      "excerpt": "11월 아파트 매매 거래 27% 줄어...전·월세도 두 자릿수 감소 금융소비자뉴스",
+      "score": 30,
+      "relatedCount": 2,
+      "potentialScore": 20,
+      "noveltyScore": 10,
+      "noveltyLabel": "유사 보도 있음",
+      "priorCoverageCount": 2,
+      "engagementScore": null,
+      "engagementStatus": "데이터 없음",
+      "scoreAvailableMax": 65,
+      "scoreMax": 100,
+      "scoreCoveragePercent": 65,
+      "scoreReasons": [
+        "제목 기반 숏츠 적합성: 20/40점 (규칙 기반 추정)",
+        "72시간 뉴스 중복도: 10/25점 (유사 보도 있음)",
+        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
+      ]
+    },
+    {
       "id": "CBMiZ0FVX3lxTE9SNkdlQ0R1bllQeExnYXdaWXkxQ0U5UFYtODVfazF4R3MxVDhhR295MFktY3hfcUdQdjFDRXNjTG1vbW5HRTBJNXZ6VmN3M0xvYWZMWVlHRzl0cWhBeWVLOEpKMkRUaWM",
       "title": "11월 서울 아파트 거래량 '뚝'",
       "source": "빅터뉴스",
@@ -7432,7 +7482,7 @@
       "title": "반전세 청년, 전·월세 대출 모두 보증 가능… 금리 낮아진다",
       "source": "Chosunbiz",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcEJhSldHRWlxeERabVZYbUo2OGlXYVhJejVqbnZEU1lXNXF2c09Hc0lOTHhheWRsUV8xbG9uNHNoMV9Ta2d4YmstT256TkhDTWlzOHVLS2dmTkkyYjhDQS1tcVFiQ1AyUXBjSno4VFl1amZzU1Y2Zllydm9GMVNwdtIBlAFBVV95cUxPcnR5QXBfdEJTZ2g0eGFuZEtFVDFyWV9GWUkteFBaNk1Td0Y0cl9Uamc5SWJpam9mUFRoR3lRTVRlYWhBQWpqRndlTVBMZjl6bmJzc0pFcGpvWlJkNm56V2Y4RVEwcUlOSXBoTXBHZkZzS0ZUYzQ2SjM3R0Zka1NLcGs2OUM2ZUNDRmpBaFVqNmlmN2xE?oc=5",
-      "published": "2026-12-22T01:02:44+00:00",
+      "published": "2026-12-22T01:00:00+00:00",
       "category": "세금·대출",
       "excerpt": "반전세 청년, 전·월세 대출 모두 보증 가능… 금리 낮아진다 Chosunbiz",
       "score": 53,
@@ -7448,56 +7498,6 @@
       "scoreCoveragePercent": 65,
       "scoreReasons": [
         "제목 기반 숏츠 적합성: 28/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMiYEFVX3lxTE9qdmU4cDFZT0RBUE9FeFpPenFROHdrcFhSOUwtSWxhenFNX2ZQSUNQOVlUZlhlWTNaQlEwaF9MSllFS0tyNWMxNDJQc3Q4NHkxVnl1SVdYRThaamxqeVZNWdIBeEFVX3lxTFBjLWt1dFdubHptVF9BVmhDTGNoUGl1RTZaY2NhMWgzbDVieHdDQ2I0ckZfT2UzYkVGODdJUDJUUGVTNFNLbDctX09lTkFVZ2ZId0NlRG0tY0E3ZC1pbGJBOG1ScFlvX3A0aE9ldXR3djU3dldWNFJfaQ",
-      "title": "서울 84㎡ 평균 전셋값 8.2억…'계양신도시 카이브 유보라' 7억대 분양",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qdmU4cDFZT0RBUE9FeFpPenFROHdrcFhSOUwtSWxhenFNX2ZQSUNQOVlUZlhlWTNaQlEwaF9MSllFS0tyNWMxNDJQc3Q4NHkxVnl1SVdYRThaamxqeVZNWdIBeEFVX3lxTFBjLWt1dFdubHptVF9BVmhDTGNoUGl1RTZaY2NhMWgzbDVieHdDQ2I0ckZfT2UzYkVGODdJUDJUUGVTNFNLbDctX09lTkFVZ2ZId0NlRG0tY0E3ZC1pbGJBOG1ScFlvX3A0aE9ldXR3djU3dldWNFJfaQ?oc=5",
-      "published": "2026-12-22T00:56:11+00:00",
-      "category": "청약·분양",
-      "excerpt": "서울 84㎡ 평균 전셋값 8.2억…'계양신도시 카이브 유보라' 7억대 분양 뉴시스",
-      "score": 53,
-      "relatedCount": 0,
-      "potentialScore": 28,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 28/40점 (규칙 기반 추정)",
-        "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
-        "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
-      ]
-    },
-    {
-      "id": "CBMicEFVX3lxTFBrV0gtUXRmZ0g3RGRVYl83M3VHdmx2dElvdUE3eGJOSkxLMjhXZ1lzYTBuejVrMDdtUEw3QzhxNDYxdWJCSlVMTHA5X3FIekdoUExwSFFYdk5KZnFmTi1BU1V4NWdXRXY3Yms4bjA1OFA",
-      "title": "수도권 토허구역 6개월 연장…'임대차 시장 불안' 요소 지속",
-      "source": "신아일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrV0gtUXRmZ0g3RGRVYl83M3VHdmx2dElvdUE3eGJOSkxLMjhXZ1lzYTBuejVrMDdtUEw3QzhxNDYxdWJCSlVMTHA5X3FIekdoUExwSFFYdk5KZnFmTi1BU1V4NWdXRXY3Yms4bjA1OFA?oc=5",
-      "published": "2026-12-22T00:53:11+00:00",
-      "category": "임대차",
-      "excerpt": "수도권 토허구역 6개월 연장…'임대차 시장 불안' 요소 지속 신아일보",
-      "score": 44,
-      "relatedCount": 0,
-      "potentialScore": 19,
-      "noveltyScore": 25,
-      "noveltyLabel": "새 이슈 후보",
-      "priorCoverageCount": 0,
-      "engagementScore": null,
-      "engagementStatus": "데이터 없음",
-      "scoreAvailableMax": 65,
-      "scoreMax": 100,
-      "scoreCoveragePercent": 65,
-      "scoreReasons": [
-        "제목 기반 숏츠 적합성: 19/40점 (규칙 기반 추정)",
         "72시간 뉴스 중복도: 25/25점 (새 이슈 후보)",
         "기사 조회수·좋아요·댓글 수: 데이터 없음 (35점 미평가)"
       ]
