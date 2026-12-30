@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:54:21+00:00",
+  "updatedAt": "2026-12-30T18:55:11+00:00",
   "headlines": [
     {
       "id": "CBMiZEFVX3lxTE9GMVZCakpuc1ZYM3ZnN3hjU09UZjJuYnlPdGhBX2J0NWlNbEFJTU44em1uWXoxQjFEYzY4ZG1YY0h0YVkyNThXX1ZSVE5YRXdtbmYxMUhzSzd5NU1zT2RkTTQ3ajc",
@@ -1392,16 +1392,6 @@
       "published": "2026-12-23T19:00:00+00:00"
     },
     {
-      "id": "CBMiSkFVX3lxTE9OaExzbXNua3pEaGFvNG5NSXdqMmVmdE54b1pfUFMxcTQwYVYwUUh1dmI5RjVnYjdtY1ZBdk5MYnNkeFF0OWRBOEhB",
-      "title": "전셋값이 매매가보다 비싸다? 오피스텔전세 주의할 4가지",
-      "published": "2026-12-23T16:40:12+00:00"
-    },
-    {
-      "id": "CBMiWkFVX3lxTE00azM0c09nNVpzODV6OTRHVTdBRTcyX0ZVcWphMnM1RnBVdUJualhpSFZsSTFlVkt5NWpLZVNwSnlQeld3My1mTlJuWnd1UUZTeW9FSVlhSWVndw",
-      "title": "강북구, 정비사업 민간합동자문단 위촉 신속 추진 지원 강화",
-      "published": "2026-12-23T16:04:36+00:00"
-    },
-    {
       "id": "CBMiTEFVX3lxTE5JS0d5azJ2N0VnQzNGN005NC05ZGFieWEycFhsMFRyUF81Y0VEQWZzMDl3MktoTUtEVjJpaC1yOW5nUEQ3Q181MXFtbFo",
       "title": "새집 사고 옛집은 나중에 팔았다면, 주택담보대출",
       "published": "2026-12-26T14:32:39+00:00"
@@ -1515,11 +1505,6 @@
       "id": "CBMiUkFVX3lxTE1LSjZLMjBBVnA3cU1PLUJvU1dzbFJKYWUwRHgzLW16XzllWkU2bTc4bTFyYjB5NExrd0kxSmlPVGt4OFY2dmZxVUk3b0ZXcXh1T1E",
       "title": "“이 와중에 설마 아파트값 더 뛰겠어?”…집값상승 기대 9개월 만에 최대폭 하락",
       "published": "2026-12-23T22:31:34+00:00"
-    },
-    {
-      "id": "CBMiekFVX3lxTFBDZHExMERaRTliZGxvbmRMVlpNdUx2WE9kVm9EYkNpSUZiVndRSWdLbHpfbE5pdGRaR0d0OExTYnB1U3gyTGF0LUVnckRRWExadXVQUDF2bFhYVEdRS3dqa1JKMDVPXzZWd2dJRmhfM1BmRmNuUGx1TXZR",
-      "title": "오세훈, 서계·청파서 \"멸실 빼도 1,695세대 순증\"…정비사업 공급효과 입증",
-      "published": "2026-12-23T16:25:44+00:00"
     },
     {
       "id": "CBMiW0FVX3lxTFBCdmlzMVZiU1JXcGFDbWs3LUdYUjVFMmZfRGZzbUtPcjd1RENzUlAxbTdxNlZRSl9kVzBwQl9ycXZ3SE5ZSkl5M05LdXdBSEtMVUp2WjliSm5HSms",
@@ -3520,11 +3505,6 @@
       "id": "CBMiaEFVX3lxTFB4QXlPUHFISS1KNUVLenFObDRQN1ZqblNVdmhuektkZDFGOVpyT1dEWmtmREJqdjVkUUlGNHQ3NnhxUEIxTkoxNjdiMGl2eVVSeFpGUFVBQUl1M2dDYjdkRXJXM0VsQVIy",
       "title": "“숨만 쉬고 살아도 매달 100만원 넘게 나가네”…서울 평균 월세 135만원 넘어",
       "published": "2026-12-24T01:18:00+00:00"
-    },
-    {
-      "id": "CBMiTEFVX3lxTFBwOXU5WF9vbUZpbFlBWWY1a1AtRi1rVDZsbjRBbllFazh6dlhBNWJRNXJJR0tobEpoUDNkRDdpcDlsaEtsU3Ixb1Y4T0c",
-      "title": "미국주식 손실 종목을 올해 양도세에 반영하려면",
-      "published": "2026-12-23T17:23:53+00:00"
     },
     {
       "id": "CBMiYEFVX3lxTE13ZHNjRGdTVEktaVlGVmNtNGIwN3Q0Q2xoMDVaMmhMUDdRcGFlMk1WdnU1TUVsb1BWc2hfb2pPVXE2am02OERreHExOWt4Wm53Q3Y2OU80QmZWSUJzWlIycA",
@@ -6429,12 +6409,12 @@
     {
       "id": "CBMiakFVX3lxTE13UFdKbzNIOERQYVhqbFpyNEU4ckhxVDlUYUZqM3hUaEdFc0loR2VMSHhDa3VZaXo5Y0NhVWNUZ3Qwell6NU5zaGc2TkFBV3E4M1BFZGhFb2FpZ0ZDLVdQZDhneVBlV2RGeXfSAW9BVV95cUxOMHQxd3JoZjUwNjNWOWZ3Qzd2M3Z5c3ZEZmF6aklMQmtmNkhFc3FzVGNnNUhKcXFaSWRoeW1McnUwU1AtRnNDTjF3ZWs2QU9DMWlyOU9MY3k2bm5vSXdtM095bE83MzJWOVNQYkl4VEU",
       "title": "강남권 첫 재초환 부과… 반포현대, 1인당 부담금 2억1850만원 확정",
-      "published": "2026-12-30T08:53:47+00:00"
+      "published": "2026-12-30T16:41:13+00:00"
     },
     {
       "id": "CBMiWkFVX3lxTE9hYm5ybVR3Y19DSmhONi0wOXVqbU1BV192cDhTLUVmYUJDRW5EWFpyaE1BeGM5SVM0Y0tvOG5UYmxHZVZ0eVp5Yk9hWU5RWU15MW42S1FMS0d4QQ",
       "title": "'10억→15억' 서울 아니었다…집값 상승 1위 찍은 동네",
-      "published": "2026-12-30T08:46:52+00:00"
+      "published": "2026-12-30T18:16:00+00:00"
     },
     {
       "id": "CBMiUkFVX3lxTE5wd2kxallCdmdLSzZrbnRIckh6dk5UTE9kc1daWUFkYmJ4TFg4QnpkeUs1d0daMWs1eU5MRHg4cnZaeXBuUG1BZnZaZjZzYklwNkHSAVNBVV95cUxPNUFyNTlHTTlVVlBLU2FVdkh3OEpab0FWcWpSZ2ZmSm9HSG9fb0g4Z2Y5bkx1MmpfNDd4YVpfOC1Ic0NtUjFIS3UxNEE3WV9raV9ESQ",
@@ -6459,7 +6439,7 @@
     {
       "id": "CBMiWkFVX3lxTE9pSjdtOVZVR2ZILVFpV0N2dGtfLW9yeDJfV0NNRHFoRDBTcF9FY21kQnJFQ1c3YU9qeEwzQnZLOFlXMm0yYzRDMmloR3NMX0daX2dxSGhvUXcwUQ",
       "title": "통계 바꾸면 2억짜리 재초환 부담금이 0원?",
-      "published": "2026-12-30T14:37:10+00:00"
+      "published": "2026-12-30T17:37:11+00:00"
     },
     {
       "id": "CBMiYEFVX3lxTE9adTY1cGJjQXZDbWp0RW43NTBZTGt1SnphbTJGZkhXS3dkY1ZzM2FFLWNtVVZFLTBmVFotMTNEZkxFSGRXaDJ1UGE1d1NvQ09qeUxYUTQ2MjFkcG1EZ0h6SQ",
@@ -6489,7 +6469,7 @@
     {
       "id": "CBMiWkFVX3lxTE5YUEhvOHYyTmJwZ0xTY2k3YnNJT0J3MjRDaTlxN3A2aHdxalZFdVVTbk96bDBkWGZJRXZiUUFZMDdBUVNPQm5YM3NOS0JhMGd4M2R2MjV2OXBuQQ",
       "title": "호주, 고금리發 부동산 PF 쇼크…4.3조원 투자 국민연금도 불똥",
-      "published": "2026-12-30T08:28:00+00:00"
+      "published": "2026-12-30T17:19:00+00:00"
     },
     {
       "id": "CBMiVkFVX3lxTE9MUjFjUlZrR1pnbHpPZXJ5NkFQN25ndWVqY1U2T1ZDOWRTSGJfSE9SenF1QURTSGEya1ViR1NoN2prNktiY29JWVZqMnVpLXRkWGdycGZ3",
@@ -6839,7 +6819,7 @@
     {
       "id": "CBMiT0FVX3lxTE5ONVpTMzF3bzJXNV9hS21GUHpFdUNLcURaRGZqR1g3V1pUWDFOREZ4YmJSYVlLcjEweVFmVHlxbUZ2N2RFNFRFcmdWdUttaEE",
       "title": "예능 출연 공인중개사 전세사기 의혹…피해 추정액 52억 원",
-      "published": "2026-12-30T12:31:30+00:00"
+      "published": "2026-12-30T15:29:56+00:00"
     },
     {
       "id": "CBMiWkFVX3lxTFBQY1BITVoza3lPdzJFY1JVdXFtbHFBRkVhcHRQMVRCcGl6R3p0Z2xEVUJETXdCZExCYXlUVDJqaVJ6STgtcWxWRDctTmJvc1hmNjFVRkhSQ3lYdw",
@@ -7000,6 +6980,26 @@
       "id": "CBMigAFBVV95cUxOWmFPa3JaT2d5UFZ6OHVRMWRvR3JzRnVKZVRrTXdsQjFQemVSUGNvV1M4eWNxQmo2cVlkMC12U001N3lKd2JRa24tcmVPWVdYaVduV1dENVEweDlTQnpUUlZwLTFkZnhfazVGTExwMWRRVFpDRGxoTFpXOVlCNnV4eA",
       "title": "'구해줘 홈즈' 나오길래 믿었더니...\"52억 전세 사기 분통\"",
       "published": "2026-12-30T10:55:26+00:00"
+    },
+    {
+      "id": "CBMiakFVX3lxTE1mYktQUXdxc0plMk5BaWg3aWF1cXdyeEx2VFZwc1dleTl6aHM2OHF4dTZBWkNjT1hTTWV0QnB1cHVfbEMtaldBQ2hiRk9iMzRESmpxbkRmb1lBSlNsOVlhRm1Vd2dVOU5kQVHSAW9BVV95cUxPVWpMMV94NmVhMUZXT0NCc3BNSHFzZVlfY05BVDlBSkpLdFJXX1UyanJqQWRqd3l3NmtOallCbTkyZ3cybFlJdjNmTURGOFNEaE44VEdoWjA2aHV3dGl1RkZJUjgxSUFqdW15bGdYTnc",
+      "title": "'재초환' 집값 상승률 산정방식 논란",
+      "published": "2026-12-30T18:26:00+00:00"
+    },
+    {
+      "id": "CBMiT0FVX3lxTE9fZzVTN0I2T01GdnptN1JibUVwaVdraVdEQmRaSnJJNkl6OTBSbHVGaGtlUE15ckFpNU1hREtUSHNxWVIybkFfLUo4MldWU00",
+      "title": "2027년 캐나다 집값 2% 상승 전망… 광역 밴쿠버는 0.5%",
+      "published": "2026-12-30T17:59:26+00:00"
+    },
+    {
+      "id": "CBMiWkFVX3lxTFBNVndDb3dOcmp1YWtOQkpsZ2YyZWxsLVpCUXViWmd0OFZGZURlWEpDMkdSY3pSYXRnUFE4V3dwUFg1cnY5aXFKb3BzelFNWGVVSGtjeXJweERTZw",
+      "title": "'대기업 부도' 트라우마…은행들 30년간 주담대만 늘렸다",
+      "published": "2026-12-30T17:30:00+00:00"
+    },
+    {
+      "id": "CBMia0FVX3lxTE16T29lV1diYkRTajRoS3laMUFPVTNMeXEyX3hfcy1ucjFNNkFrRWM5a3B5cXN0VWdER1VobWtQWUloaTV3NnpnZ1UwNEZPZ3NWcjBMTWtqQzJCYUNwYjB5NUM2MmpZNXJDNUtj0gFwQVVfeXFMT2NsTi1WNW1tcEtJZWU4bDRNU3VTWnNRandxb2V5cmlZaFBXUko1SjlxWW5Mc0dWcG1MczlLYzRBSE1lLWxpcWZIOUxqZFg4eTJocEhtLXB2cW1VN1JSalhoSGUyc255SWlsVkppUGtxMQ",
+      "title": "용산 아파트서 화재…60대 남성 심정지, 소방대원 부상",
+      "published": "2026-12-30T17:15:21+00:00"
     }
   ]
 }
