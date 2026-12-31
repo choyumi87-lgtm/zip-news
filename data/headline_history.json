@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:53:56+00:00",
+  "updatedAt": "2026-12-31T12:57:31+00:00",
   "headlines": [
     {
       "id": "CBMiZkFVX3lxTFBkX2V2bjEtS0RnZDRxUVZzRll0VC1YcFM1R2R1Ry1TZllZeHBEa2pJWWpJRXl1RjBGR2lMcUlqVlJlNzMtc0JfVVVyWmZWSEVkRHNjYTVfa2ZGcWRqUlBPYTdrTHpBQQ",
@@ -15,11 +15,6 @@
       "id": "CBMiaEFVX3lxTE1KaU9wUkMtT0NtZW5YS3RrYWctb2YzYTNUMkxFcjFkcFlGY3lpMFdsOVZlUHd2U3VXUEo5elVLeGJBZHZjUXRKQ2Fud1Bzc25mZWp4cktHY1hLNEdOS214MjBod1dJNUdo",
       "title": "2027년 부동산 급매물 늘어나나…종부세 개편에 고가주택 부담 커지고 시장 양극화 우려",
       "published": "2026-12-25T08:23:54+00:00"
-    },
-    {
-      "id": "CBMickFVX3lxTFA4Z0F0b2VDTTF0X2pGVHR5SENPWWM4T0VjZnJ2NnJLeXlRSlpCLUlXZ0gtblBwMjFZZTRBcnZ6R3dDZzNaZ3ZYeWg1cE5ORFBodmwyRFB1Ym9WSUVPS2JMMldPNTRYWVJyWExZVkVoWS1wZw",
-      "title": "서울 아파트값 4주째 하락…25개 자치구 중 12곳 내림세",
-      "published": "2026-12-24T11:35:00+00:00"
     },
     {
       "id": "CBMisgFBVV95cUxORUtTTTJaUkZoMy1pSTdrc0RlQlJqUE1ZVlB4QmlTYjFoaXl4emVsb3lqSGI1R0NUYU9sVTR0VVZHUTFQcVAxdVgzVmNyZ05sN1pTcHNibW9fd2c1WEE3d3VqYTY0NUVhNGxtWW9OX28ydXg3cnF5RHJJSVFjRWNoRlZVSHM0dnQzaThBOGhDR0pNYWlGSEN4X0NjZmF4RFR3MVpGSUJyVW1XZnJuQ29MRE9n",
@@ -47,139 +42,9 @@
       "published": "2026-12-29T21:25:00+00:00"
     },
     {
-      "id": "CBMiTEFVX3lxTE8xOW9DSEJ1R2tGWFBoRURfZEhkOUFua0VGbUc5dDNsSE9qRVhGMnBCTzBDM2RSV2NVZkF6VkprZ0FMZW1GWkZsNE90dUo",
-      "title": "충북 아파트값 상승률 전국 도 지역 중 1위",
-      "published": "2026-12-24T12:47:02+00:00"
-    },
-    {
-      "id": "CBMibEFVX3lxTE92YmFGZHBQRlJkS2lHZDJFN2plZVlWaUZMNVdzLUx5RWpMTEpRbHZSV04teHpUMWx2TEJvcDVjRXI5WFIxSjNSMHNLUllrTk9TcXNFM1hVa2hXVWJMVmQxd0N0WldvMmRFNjctag",
-      "title": "개포현대2차 재건축, 조합 사무실 외벽 광고물 논란…설계자 선정 갈등 확산",
-      "published": "2026-12-24T12:36:55+00:00"
-    },
-    {
-      "id": "CBMiXEFVX3lxTE44Q042OGs3NXhvMElZVWpaQmhUbExtbHBkOWRoOUxTWFk2TUdMbFBDa2lWeDdDYUlvMU13aTYyMUZIcjNjZVBObk5DNXNScjVUenVMZkpFVk1DZWxR",
-      "title": "내년 대전 아파트 1만 7천 세대 입주…올해 3배 육박",
-      "published": "2026-12-24T12:21:34+00:00"
-    },
-    {
-      "id": "CBMiS0FVX3lxTE91YWo5c09rUk5TSmNDTVE0U2tmWlQ1TDJnOEJPcEttdGUxMFdmUGluVXdNdUFQMjNtTzNONzZSUUhZTG9hYmZEZ1JhRQ",
-      "title": "군포시, 노후계획도시 재건축 4개 구역 특별정비구역 심의 통과 > 뉴스",
-      "published": "2026-12-24T12:02:54+00:00"
-    },
-    {
-      "id": "CBMiS0FVX3lxTFBvUzNNVFIzNjFUQ2g3OHNZNTZac0ZybnBLNVVpZU96ZE1IRW5CZGpBaTZHelhxbjk3MTdFNTN0Qy1NeFNZUFNKRjdXbw",
-      "title": "군포시, 민선9기 제2차 당정협의회 열어… 재건축·재개발 등 7대 현안 점검 > 뉴스",
-      "published": "2026-12-24T12:01:22+00:00"
-    },
-    {
-      "id": "CBMibkFVX3lxTE44ekNZdTBfaDlFNzNabXhJMDZ5TV9Qdkk0QW5mVnh4d1A5YXVMODBnSzdIQUpiaXhvMFVCUS1NeHlVWE9TUzhuSnZydTc4V1F2OURiRzQtSG84V3gzcEVSOXI1Z0k5QVFhcDF6OWV30gFwQVVfeXFMTjUtQzA1aGVybEpUdHBqemRHUDVOUkZLQWNzdFNhYlFYLWRXTXhZZ0U5QzZOdmd3dkVNLW90c0R1cWQ2c1JZYzNVMUdTdlJxUGVwV3QyRE16RkV0anZ1dV9HM0haV2Q5ekFxU0dHSTJmMg",
-      "title": "남부발전, 노후아파트 화재 예방 위해 연기감지기 설치 보조도구 500세트 ‘쾌척’",
-      "published": "2026-12-24T11:55:10+00:00"
-    },
-    {
-      "id": "CBMiW0FVX3lxTE1HM2l5MkhLWko2OWVuY1Q2N2x4UV8zTkVRX2VDV0hONXRKZjQzN3lMRzFURHpiWHZleFJzczE4b29IZmpYYXdBaU1COUpUZ2dkT3FKVHNzUGR6VVU",
-      "title": "경기 안산 아파트 공사장에서 자재에 깔린 60대 남성 숨져",
-      "published": "2026-12-24T11:54:00+00:00"
-    },
-    {
-      "id": "CBMiaEFVX3lxTE5ZUWt4eGN1NjlTQWVoWWJockJNb1lySDBWbE44VGtKOWhlU1d1bU1HOWlDRlJUMnBPTi0wLUpmbTVhc1lKMU8yMDl4WnBVOUJ3QzR0SXBoUVg5SEI0dVB4Zl9ONnpaXzFs",
-      "title": "구청장이 매일 챙긴 재건축 성과 톡톡…강남구, 서울시 정비사업 종합평가 ‘우수’",
-      "published": "2026-12-24T11:49:23+00:00"
-    },
-    {
-      "id": "CBMiX0FVX3lxTE9YOFU3clFmdDU3WVNtRmpLYjJSVlZaOTlDamhpc3c4NEdVRGhiZzBoYTdqUFhFNGd1RXNLUjZoTURXY2drdVJSNWN4R2stam5LeGJ6UmhURUp4S2JNWEc00gFfQVVfeXFMT1g4VTdyUWZ0NTdZU21GaktiMlJWVlo5OUNqaGlzdzg0R1VEaGJnMGhhN2pQWEU0Z3VFc0tSNmhNRFdjZ2t1UlI1Y3hHay1qbkt4YnpSaFRFSnhLYk1YRzQ",
-      "title": "연말에도 얼어붙은 지갑…소비심리 8개월 만에 ‘최저’",
-      "published": "2026-12-24T11:37:00+00:00"
-    },
-    {
-      "id": "CBMijwFBVV95cUxQWmgzZEVKcnBUWFMxdW5CcnpSbk5mWGh2emFjcXZvd1ZOVzlXMjNKQ2dSbnNWMkdVcTlxZkZLWkhQRGlRUWlEbjFyc1JVajRuWDVOTFczTE4weF9IdnYyLTRISl9GYVFVS2dPNDNhYXRoSGVGRXowZlZVODhvbzlZdTN3Wjc3YWlrYmZ0aWx5c9IBZkFVX3lxTE5jNlVKRGVmQjQ2MENsM2I3dW5MeXdWeEVqYkt1NmNrcDZaMnRZTnAzOFdEOG1ieEdsS0NmTVZZdU1USnZTS1J1cGNBamk1QVZPejBWdlMyZDNOamwwcW1Gb3pRQmZndw",
-      "title": "목동 아파트값도 꺾였다…전셋값은 98주째 올라",
-      "published": "2026-12-24T11:34:17+00:00"
-    },
-    {
-      "id": "CBMidEFVX3lxTE50Wk02QVhBSkVtNlBXV0wxVW9EYjdEOXV1cWU5c0RXXzVPQi1QRy1yN2pvaGNGZ3I2NFJJRmgzOEJYcEJCM0dOa0dVNEx1a0RjQnVQTnNBeTRqMk4wQnRpaTh3ank5Yk5JSkdyblhHaEd5bmZI",
-      "title": "“박원순 때 공급 더 늘었다”… 조유진 영등포구청장 발언 논란",
-      "published": "2026-12-24T11:04:58+00:00"
-    },
-    {
-      "id": "CBMibkFVX3lxTFBjMDRDdlFjeXl2TE1mc1JmRXZSVUFHZ21ZakgyWVNCUUJEMUhrelZ6X0JFQjV5QUNfM3JwWDN1T1RGQkJBbXVOeTdGWUtiVWVCY2JSc05rdUpGQUR0bXBxc05ZRmJuY2tPNlE0WTVR",
-      "title": "오세훈, 영등포구청장과 박원순 부동산 정책 놓고 공개 설전",
-      "published": "2026-12-24T11:04:00+00:00"
-    },
-    {
-      "id": "CBMiakFVX3lxTFAwbF9jTV9uUE5wRDVsaVhCQWstZ3d4OUVfeDN2elBwNWVwY0E4QVlRa3ppTTdja1RVbzlOc2dIY0lnVzJYQzh0VG1XOHFCcGNjNjBDQ0tHQksydTJoX1J3RUV4S1hsbUVhVlE",
-      "title": "SH, 시세 60~70% ‘일반주택형 미리내집’ 86채 공급",
-      "published": "2026-12-24T10:47:00+00:00"
-    },
-    {
-      "id": "CBMidkFVX3lxTE1kQzFkNXotZ3Y3VHdwVG5hYnBSb2J0ZWYtNHo5TDVrdnlEUFRwNHdfOEtYM2Znc1ZocFRYaDMyUDdjTy1oNUxEdkdER3RlR0JZOHFWWHhUeHZfR3NOZTcwSlh2Z3Q3aV9qV3ZQV0I4ci1VS1JrN0HSAWZBVV95cUxPd1BtRGlKelZYRXBkWTU0cmJxWWZqLTRfODZ1ckNKa3A4eXhDN0R6YkpDZzE2dmZMcE5BNjFMaHlvdjBHOUNSd1dkX0NBczNJcGZ0a1NFaHhoZXhOMWl3OFROcVczRUE",
-      "title": "안산 아파트 건설현장서 60대 덤프트럭 기사 자재 깔려 숨져",
-      "published": "2026-12-24T10:46:09+00:00"
-    },
-    {
-      "id": "CBMiZEFVX3lxTE9iel9NdG1uWTI4MDgzTGxHOXdXOGtLVzIxSGMtWnAyTDV4eXJRakRGamhHZmdzaHU2UUswVkRSLUgzcHNFZjFyWWMzb3FwU2pKbmwtMV95ZVZPenJpemw1Q0J4Wi0",
-      "title": "청덕동 물푸레마을 호반베르디움 ‘착한 아파트’ 선정",
-      "published": "2026-12-24T10:44:16+00:00"
-    },
-    {
-      "id": "CBMipAFBVV95cUxNZGlQN2FlVzJxc0JJeEp5OTdyY2ZfcTNwZ1VGRG1nX3NDVktDbTJNam5xcXZfSjRqdWZyZTNSYVpWVUhyX2JsY3hOMl9pc1ZtdWRVeWhrRk15aHRoSjFfUHYtN2p3Z1QwR3UwaGZobG81dXhPcU0tZy1nNGtQa08wRGdreFUyUVZXVlNILTlxQ3RUUWZYb1FUUFVOekhUSW5HNTh4Mg",
-      "title": "MB는 선샤인 그룹의 4개 프로젝트에 대해 5년간 연 5%의 주택 담보 대출 금리를 적용한다고 발표했습니다.",
-      "published": "2026-12-24T10:27:30+00:00"
-    },
-    {
-      "id": "CBMiaEFVX3lxTE9qUDdvZVJDYnJTWENGYnVQNlY2MVdRTTBDZXIzUzBQMVd5SXVfd1FfV1gxQVFFYmdqT2NlNXNDMVJlWVVqdjRfWEJveGpwc2NzUndWcTBUc1J0d0d4azhBLXR4bUlmZ1Zk",
-      "title": "외국인 부동산 ‘위법 의심’ 543건 적발…서울 강남3구·용산에 집중",
-      "published": "2026-12-24T10:24:58+00:00"
-    },
-    {
-      "id": "CBMiakFVX3lxTFBqOUJlODQzSktJODV4dGRuV0FnUTlTelZmVXFJZFRCV0N0ZlpQQXFLc3FtcTZvWFhPNUhwdlExcUlvTnhDQUdnZ3RTS0ZVQWNKWER0MzZPY0dtWEZ2NVNLRFU5UkZPNVZfUUE",
-      "title": "[설계] 산청지구 369억 풍수해 종합정비사업",
-      "published": "2026-12-24T10:16:56+00:00"
-    },
-    {
-      "id": "CBMiX0FVX3lxTE8zXzVBbEJnejFhWHNrZnJmUU5XR0lrZ0JKTWF1VmYwamxjWVNtVy1oUXBudVltSWEtMExzREk1eXA3MlNHU2RjQ2k2dk1BVEFRcFd4dXRwdXVDSXFFMGEw",
-      "title": "인천 구월349 재개발 정비구역 지정…1876세대 계획·용적률 최대 300%, 추정비례율 66.29%",
-      "published": "2026-12-24T10:13:00+00:00"
-    },
-    {
-      "id": "CBMickFVX3lxTE5qbHJSRkd6QlM1RXZnaFdpc0FFbkFuN1htb1VoVThlYWtGOGRXN0NCTlVjQU0xeURyaVQyeVQtWThuZWVWT3JoMWRvODBsV3VrOWMtZWFxdmVVbjFQLVBEcEczT0xLY29PQm9VbzBOb3lQQQ",
-      "title": "서울시의회 김지훈 의원, 종부세 부담 증가에 서울시 대응 촉구",
-      "published": "2026-12-24T10:10:15+00:00"
-    },
-    {
-      "id": "CBMicEFVX3lxTE1udmYzZEhxbTdHT0tpMnpoR3cyc1N5SUFYdVU2TFpGY3ZqRDUtYXo5SU10SHp1SE51bVNqR2lDZ3ZjaHRfN194QjlRZE9aMHNUc1JJLXd0YktkNW1UZnpZR19sU1RXQVVrM3JpS0NPZ27SAXRBVV95cUxNb2ZNTUNwR0ZTX0NEMUFpaXA3cDhpOG9JZ1lxY29iMTF5S2ljUThtbUZkRjFpQXR0SldQUW5NZWpxX2xLbHJmMmlmYzJpV2ZTa2xTOTBIUlZ6SE9JandTT0Y3V3gyeGgxUWxMR1pHSE5sOXhFbg",
-      "title": "전국 아파트값 보합…서울 매매가격 0.11% 하락, 전셋값은 0.05% 상승",
-      "published": "2026-12-24T10:10:00+00:00"
-    },
-    {
-      "id": "CBMiX0FVX3lxTE40UFpXaklNcVdXV3VnRGxQOEdRZkdpcU9hYzkybnE1cUxEM1pWTFBBSXJFcklhc3ktRU90Z0MxbC15MWJmNXVkTFFMUF9ObzUtQU1GbE1xZHp3OFBicHJz",
-      "title": "용현1구역 재개발, 토지등소유자 1481명 대상 추진위 구성 착수…조합 설립 첫 관문",
-      "published": "2026-12-24T10:04:00+00:00"
-    },
-    {
       "id": "CBMiV0FVX3lxTE5ERWFjYXNNVmhmT3dEbkVVSTVqLU95ZG1hXzF6Qzd4QTZ2MXpjNmdnUWRtZHVCa0xJZnRYdFBpMVFqTlBFUVhfZkQzQ0VYT3o0ZlNaNmhpZw",
       "title": "황혜연 교수의 부산·경남 부동산 ‘톡톡(talk talk)’-올해가 가기 전 세입자·집주인이 챙겨야 할 3가지",
       "published": "2026-12-25T16:27:05+00:00"
-    },
-    {
-      "id": "CBMiX0FVX3lxTE9NV2JLamFFODlaUFd2WGI5d2c3d2ZPblh6WjRqdUUwREtWOTBQWFpHbkJWZHJYX0F1elBXbEpMVkdsRzlabTd4V3FGRG53dDdaUlNHMGVaVEtXUTMyN05j",
-      "title": "부평 재개발 조합장 불구속 송치…29억 원 예산 집행·12억 원 용역계약 총회 의결 쟁점",
-      "published": "2026-12-24T10:01:15+00:00"
-    },
-    {
-      "id": "CBMiX0FVX3lxTFBoemZhakE1Y1NkTlRHR0xUcmU2M2FscjJndk55cXRBMzdKSTlidjJtWFdfSkM2eWE5VERyV2hEcWs1QkdfcDY0RlpwZU9wQU1oUFZPVmZQTFF0ZHIzZVhn",
-      "title": "부천 중동 1기 신도시 재건축 5개 구역 심의 통과…6개 구역 2만570여 세대 정비 추진",
-      "published": "2026-12-24T10:01:04+00:00"
-    },
-    {
-      "id": "CBMiX0FVX3lxTE5INFZ6RU94VXptaFNxaERZQzFwWldKQXQtU3pXUnZxWjlQQWF3dVI1UHZvLXNrZTh3azRHaU1UUllVNm9XYnRIb1VSa2hiZEJzaGFtakJ2Y1FKQU5WMkww",
-      "title": "금송구역 재개발, 3627세대로 사업계획 변경…84㎡형 확대·2027년 10월 착공 목표",
-      "published": "2026-12-24T10:00:53+00:00"
-    },
-    {
-      "id": "CBMiWkFVX3lxTE9hcUk0NW1jYW9fNU1fYzhxY2lLQkJrWW9nQlktMWJIVm13SVhhSFg1cWpJY2pERS1YcWxsR0VDemU2cVAyQVdBZExxS21UTnZ0YTBPZU9Tak5SQQ",
-      "title": "\"2년 뒤엔 10년 내 다시 못 볼 가격\"…강남 집값 하락세에도 '지금이 바닥'이라는 이유",
-      "published": "2026-12-24T10:00:00+00:00"
     },
     {
       "id": "CBMiS0FVX3lxTE9aeUFzREgyWWUwaC1NbDVXNkpGcDlNNTFBOWFWTlI5OXNRd1pSakZ3WXFLQ0cwRElZRnpHYkdFcWZwRGFDR2o3STlzTQ",
@@ -200,11 +65,6 @@
       "id": "CBMiakFVX3lxTFBIRGRYMlFiR3pUdXJ3aWR6ZDJqWm5HOVZ6V2ZjZk1iZU9OLUljLW9Ra2JrTlBRTE5aYVpTcnozVjBkWldTSzRhSUJCN0hzdUNsT1JLZlVCZFJxU2xuc0JrMDJZRnlobnpIOGfSAWZBVV95cUxQT19iWmJ6M2FwNGZaLVFqX3ZkYmhnelQ3S2lQNzVoNHZpdV9ISEU4dnUxVElPN2dpcGdxX0lyM1k1VTMwU3dWa0RRRlhTQm1VWkNKazJqam5PSV83TGw0ZVhnSE1qclE",
       "title": "목동 아파트값도 꺾였다…전셋값은 98주째 올라",
       "published": "2026-12-24T15:25:53+00:00"
-    },
-    {
-      "id": "CBMiUEFVX3lxTFAyTThfV3Rib1pCd1B0andwSThWV0U3a2RrUTB5WmE1S0JSekd2R2x2dklicnJhTFN6SGVKQUt3cmRPWXM5QldJa1VFdzczS3Ex",
-      "title": "[시사천국] 서울 전월세 가격 계속 상승, 매물도 전부 강남에…\"여우와 두루미격\"",
-      "published": "2026-12-24T12:01:00+00:00"
     },
     {
       "id": "CBMiY0FVX3lxTE9LTmlUckE1c3RyOEY3TUhGZEhrU1J4T0lBaEY0MDNUUFlyTTJUWTJmcmJLT0FsSERmLS1lWUVqU2NlOFlodklfb1FIUVB0UElIY0ZVZFdXM29UT2JFN3ltQXZITQ",
@@ -245,36 +105,6 @@
       "id": "CBMiW0FVX3lxTE9oTmtobC1sVm9VUnNoejNlMDE3NWo1ODA3YUp4OUpIOEVqUHlTckdOU0NPc1FnOTBoWFlIRUk4d0ltOUVuR1V5YVFUNWZwTC1QMVp1NTlNM1kzUDg",
       "title": "美 주택시장 붕괴 맞혔던 ‘빅쇼트’ 버리, 이번엔 英 주택시장에 베팅｜Global Money Club",
       "published": "2026-12-24T12:59:12+00:00"
-    },
-    {
-      "id": "CBMiS0FVX3lxTE1ndmFhLVluZXVTVzRFeEktdEdXRkRscmNwVXF3Z29oQW84cEFMeEpXdW84bk9HVDREMVlVejN5bGhnRlhaZXN3MWlLaw",
-      "title": "충북 아파트값 상승률 전국 도 지역 중 1위",
-      "published": "2026-12-24T12:47:02+00:00"
-    },
-    {
-      "id": "CBMiW0FVX3lxTFBOWXZ6WWtOSXhMU0ljTldXNjhrTFNPYjBRTnl2QkZKWURTaEpsRW5qQ3dOOGVoeWVqUXVlb05LRFlxczVlMGtCRkhrd1JEb0x5LWgwM1FaQ2VZY1E",
-      "title": "“새 아파트 못 들어가요”…분담금·갈등에 ‘재개발 취소’",
-      "published": "2026-12-24T12:42:00+00:00"
-    },
-    {
-      "id": "CBMibEFVX3lxTFAwUWdoNW1LSmEyXzd2Z1pram0yZzltdmY2X3ZjZXVDbWZFRHEyTDY5Tk1CSk82UU5EaDR5LUk5Z0lmRDJtWXZxODFLOUlYOExrUUttd3VVWXhOOTBYLWZ1ZXo3MjF0SzlPbkgzd9IBb0FVX3lxTE1uaW9FaV80SGRZQUozRUg0V1hhV3lOSDJETjFzOG9jTjRGRUJ6bXJrbWJiYndoNW5PRG1XakVRRlRtb1pJZjgySE43VEdRVWZEVFFxSV9uZWd0dkJMYW1MX2VfSDljTU1rSVFSNWtwNA",
-      "title": "회사가 내준 월세, 직원 명의면 근로소득…중소기업 사택의 조건",
-      "published": "2026-12-24T12:14:08+00:00"
-    },
-    {
-      "id": "CBMibEFVX3lxTE1qbW4weVJUWGdNeG1iS0lsUlNCX2RLSk00XzBvU1JvNmt3QjlNOC1ZZmhVd2l3SVFBRHJiMWpJX3RHYXZKaEFBWE0xSWpjdEFDSkczMGx3Y19ER25HbmE2QlBub3k4UTROUjZPOdIBb0FVX3lxTE5wRnRSN19EX3V6Z3c5WFpQSFdJdGY1YmpnV19QNXMtbU1oYlQ1QUdfb21JUkc2VHFmZFNJT0ZROHlCWWlva3Y3ZnlkaTAtWGdCOS1odnNpUUFjNVd1d2lzM1o5TldWOWJsTFEzQlZzdw",
-      "title": "주민 곁에서 아파트 살림 챙긴 관리소장과 전기과장, 나란히 광주 동구청장 표창",
-      "published": "2026-12-24T12:07:06+00:00"
-    },
-    {
-      "id": "CBMibEFVX3lxTE1zaUUxVGtleWdhSTkwUDdEOVpIb0NEQktqOWdKR0RKdVVMbFgySnZBNGxiWUl2dHdZNzg2WE9lbnFhbTgtdWl6c2NTZ3RaTGlxQ2U0Yl9TdGxLRW9hS2ZBTEhoOWxCNm96Z0pTWNIBcEFVX3lxTE41LUMwNWhlcmxKVHRwanpkR1A1TlJGS0Fjc3RTYWJRWC1kV014WWdFOUM2TnZnd3ZFTS1vdHNEdXFkNnNSWWMzVTFHU3ZScVBlcFd0MkRNekZFdGp2dXVfRzNIWldkOXpBcVNHR0kyZjI",
-      "title": "남부발전, 노후아파트 화재 예방 위해 연기감지기 설치 보조도구 500세트 ‘쾌척’",
-      "published": "2026-12-24T11:55:10+00:00"
-    },
-    {
-      "id": "CBMibEFVX3lxTE9fdWpWRnpWTjgtMzhrRHRzSF9TUkZpQVpiUFczd0VzMmZ0Rm41Z1NhenhKcHhTUmpHb1NmTW8wRjhLTFhuVGVyeHBzQ0otYU8tNUJ0a0YwZmxwb2pidTRzSGUydXBMa2ZTdmVmRw",
-      "title": "은마 30억·잠실주공5단지 40억 붕괴…서울 집값 조정 본격화",
-      "published": "2026-12-24T10:30:00+00:00"
     },
     {
       "id": "CBMicEFVX3lxTE1lNW8xNWp2M1FyWUw2WEIzQ1FvZGRaRk4yeWxVbFIwNTcwVVZLSFItRWJXc2syZ3B5cDlSQndxTWROVVlmVjlGVGE2Sm5GWGZtMDlBSDhWSUJNcmlCb21MU3k3Zmo3azBWZmpRNDFXeEs",
@@ -902,11 +732,6 @@
       "published": "2026-12-24T15:25:00+00:00"
     },
     {
-      "id": "CBMiW0FVX3lxTFB2N1d0emx4RGFUOFhpZDROcGx2TWJLWXh1OWFac19hNDVqQWxuamtaR3RoR09aVkpkdEhfYTlyRF90NE11cUhZMUNCOUdIYWlrSDdfZXo2R0NQRHM",
-      "title": "구청장이 매일 챙긴 재건축 성과 톡톡… 강남구, 서울시 정비사업 종합평가 ‘우수’",
-      "published": "2026-12-24T12:54:46+00:00"
-    },
-    {
       "id": "CBMic0FVX3lxTE50bm1WdVhROGNkVnBGbVVrNW15SjNJdmhqZkxwenEzTzZqbnN5V1hleUZHRk9XanpUb3Jjd3RvVTBkVFBoLU12Y0F3RVQ4cUVfQnJjUWVOWEFoMy0zcUVLYXhNb01nYi1acDU1N1NMOXQzQkU",
       "title": "文 정부 국토부장관 \"강남 집값 잡기로는 실패…주거 복지 강화해야\"",
       "published": "2026-12-26T08:00:00+00:00"
@@ -1165,11 +990,6 @@
       "id": "CBMiZkFVX3lxTE9XYVpjeG0wUEpTT095M0lURENqRWtTZW0wQ2o5Vl9MX0xIWExQVW05cnZwSDl6TDJoalNUQnZFSGtvQk9nU3lmclY4QkhKYXpVX1VEVFk2em5Qa193T01DcVA1YUhzQQ",
       "title": "국토부, 공실 공적임대주택, \"입주기준 완화,무주택자에게 신속히 공급 추진\"",
       "published": "2026-12-24T17:30:00+00:00"
-    },
-    {
-      "id": "CBMic0FVX3lxTE84cU55YWxrSDFxdTctbmQtVG54MVgwbUNoOFVUYmFMUHR2b1dSNUZpMUtweW1vRHp2Q0ZiSmVhQjcwajY2Mm5LbWFHU2UyTkd6V3JhLWZybE9yQkNVTW5PaXU2X0ZUYmJFRzBaaVpsUXpLWkk",
-      "title": "“박원순 때 공급 더 늘었다”… 조유진 영등포구청장 발언 논란",
-      "published": "2026-12-24T11:04:58+00:00"
     },
     {
       "id": "CBMiSkFVX3lxTE9rU3VDMzNGckR3Zkx1Q2ZudjlxSUM5UG5ZLU1NWG93WjRlVm9wXzJNNkdmd05nNWpha3FUb3Z3WEJYUlg5Z3dhTkpB",
@@ -4104,7 +3924,7 @@
     {
       "id": "CBMiiAFBVV95cUxQejY3MWZ0SVpKR1pkanBrbVJDNGtqN0gxWlBNME1POWJYYjdwTW5fbnhKWkluZTN0SENVMnlYal9iLTNaZ3J6Q3JvZEJiV2tUYTBkQ21qRkN6ZGI2NnNRb0dSU2dqa2xSMDI0UkRGaUh2aUVXUXNpeUhOVXlFSTJWSDdYeldaV0ZN",
       "title": "성동 67.5%↓ 도봉 65.8%↑…서울 아파트 ‘6억 이하’만 거래 늘었다",
-      "published": "2026-12-31T00:09:00+00:00"
+      "published": "2026-12-31T00:12:32+00:00"
     },
     {
       "id": "CBMiVkFVX3lxTE8yNjFEOE1BNFR2N3hvRF9YdXdxR2pHdTlrd25tbzlGSWRuVlduZEdFaGxCNlBZMHYtbzc0dG9RZDZvLVVGaDJ3RXl6VHJRR2NmanQtYmd3",
@@ -4114,7 +3934,7 @@
     {
       "id": "CBMiiAFBVV95cUxQUzNkaXZEY19Hc3ZqOC1iSnNFNkxpa1dyTHp2ZkVKWmFhLWZQY2FINkhYUklONmttRVo3UlpVLXZTLTgwSVVwdmZxZWFrMlluTkdFc2E0b3BtVVFtOFNlVGs2X0ZwSS1kcUFXQzNpTThXRDdaV3BJbTdvZm1Pbi1BZVQySUstNjRw",
       "title": "1~11월 서울 준공, 작년보다 22% 줄어... 전·월세 중 월세 비율 70% 돌파",
-      "published": "2026-12-31T00:08:00+00:00"
+      "published": "2026-12-31T00:12:32+00:00"
     },
     {
       "id": "CBMibkFVX3lxTE9ka25PeU51SElmai1CYjNjRGhzcm1nUDd0N1F5Q0Z1T2xNV21ldmtzZEJXMml2c2t1T0JZR1lMT01nelEtUDRHMjJoZXhnakYzc1pIMlYxX21seEdJYUdpNlJSVVh2SnNiWjNtX1F3",
@@ -5804,7 +5624,7 @@
     {
       "id": "CBMiYEFVX3lxTE1oR3pnNEgtc2JyS0tKaDg3a0FnM2FjQWtoZHJzTzVoQ3ZFeC11VVhpTmw3Wng4Q1p4MlF0SWU3dndkOFlpRlF3YWpNU0VZa2xYdnpjVHNKaTB1dlRJdGtISg",
       "title": "\"서울 아파트값 상승률 10위권 싹 물갈이\"…송파 1위→23위, 성북 19위→1위",
-      "published": "2026-12-31T09:05:14+00:00"
+      "published": "2026-12-31T05:03:15+00:00"
     },
     {
       "id": "CBMiaEFVX3lxTE1SRFNpV05pdUVVYVdybDFicWFWZThod0Q3NlFEVnE3cE5PWktBU044djFaWkI0WWdBcXpkZ3M2dkc2VmctcXB0OVpraVl2Vm5fWTdXWEk1ZDNhdjMxNVpIeWNsVzhYQThf",
@@ -5878,7 +5698,7 @@
     },
     {
       "id": "CBMiXEFVX3lxTE9wOFc1bGhSWktuSVJxZlRFZWZuTVlrN1pFNmtKSmJJZ2w2R3FOU2xYbmF1TUJ1YlhrNlYyajV2SURpR2Rfb2FzN0I2dXA1b2o3WHEzMzNvZXowaE55",
-      "title": "서울 아파트 전셋값 99주만 상승 멈춰…이 대통령 '매물충분' 진단 현실화",
+      "title": "서울 아파트값 4주 연속 하락...전셋값은 99주만 상승 멈춰",
       "published": "2026-12-31T05:00:00+00:00"
     },
     {
@@ -5978,7 +5798,7 @@
     },
     {
       "id": "CBMic0FVX3lxTE9KQ1RRcTBaMnVaNTFkYUU1UEdXTy1oODVNOTczNzNvcFNUMFZWUEhibVBRVWdfZndmZ2tzRjN0Q21fMjRDS1JjVG0xRHpWSF9vbm5VTUNNRGN4cVlrR2dMYzdUdlczcy1yMkVPUGtnaXo3NjA",
-      "title": "주택 공급 계획 늘어도 입주 공백…수도권 공급 시차 불가피",
+      "title": "수주 곳간은 찼는데 공사 현장은 멈췄다…건설사 실적의 딜레마",
       "published": "2026-12-31T04:56:47+00:00"
     },
     {
@@ -6224,7 +6044,7 @@
     {
       "id": "CBMiUkFVX3lxTE1MY05ha0lMY3VMXzMyQm5KRDA5M3pTd0w2MGJob05Cc08tNlFWMkVlMVNrM251S0p5cEs1bzJxeGJQcmNlOGluckZTUXlaWHVIWlE",
       "title": "15억 아파트 산 청년, 부모 지원금은 얼마?…집값 비쌀수록 커지는 ‘부모 찬스’",
-      "published": "2026-12-31T00:23:15+00:00"
+      "published": "2026-12-30T22:32:31+00:00"
     },
     {
       "id": "CBMiakFVX3lxTFBmOFFpdlI2dlYzaEVfNHViOFlBQWhLMWlubTVoTFhiRmFRQkgzZVJTRHRUdFYyQXBzamVvSnI2ZWtEMTZoQVhUWXNVODF4WmxlbTdtVnl3QmxrTWZGamM1alJJVFhEam55Q0E",
@@ -6499,7 +6319,7 @@
     {
       "id": "CBMiWkFVX3lxTE9aM19mNy1OajhKcFpsbXhXMnVwUDNGNzAzSzRpWkJpLVNLSVVKUkg3S25Hcy1mU29pV25mQ0tvcHkyeXF5R0JzNzFpRGVHajdpWkVjQjhkU1J1QQ",
       "title": "30년간 자산 늘려준 아파트… 청년층 내집 마련 문턱 높였다 [리빌딩 코리아 주거의 길을 열어라]",
-      "published": "2026-12-31T08:57:44+00:00"
+      "published": "2026-12-31T07:54:30+00:00"
     },
     {
       "id": "CBMiaEFVX3lxTE95V3J3NklNVlg1Y1ZQZkY4UjlCSWExZnAwNkNMdjhybWdRR3l4dkxwS2U3R1YxTk9HWnh0OVMxZ0JXOUV6WmVnQmc0MUZjQk9fMGEwVnJLVFlKMzBhQ25BNG9rUW93Ty1v",
@@ -6554,7 +6374,7 @@
     {
       "id": "CBMiWkFVX3lxTE1JeGRwd2pscm9NZkswOU14anBJYmVubmV1YlYyOUJjYlFSeC12aUhyWDVlXzFfNVl2TVNZMTZxMElnR3A1UXhhX05McC0xMmNMbGpRUEl2WDBGZw",
       "title": "서울 아파트값 5주 연속 내리막…관망세 속 재건축 단지 하락 주도",
-      "published": "2026-12-31T08:42:37+00:00"
+      "published": "2026-12-31T05:00:00+00:00"
     },
     {
       "id": "CBMiWkFVX3lxTE1NcTR0cGFlMmt3SS1JMmtvOWd5a0pwZ3RNYml4aG5KdmpEVnpCNEFwX1M0UG5vU3VUSFlCdHh4TmpjbFg1MVowNVVOYm5kN016UkkzQUhxY1pwQQ",
@@ -6599,7 +6419,7 @@
     {
       "id": "CBMieEFVX3lxTE9UVlotc1RWUXZBb3E0U2huNkt5dFpKVy1xNDI2Z0VJbWYybXA3MTBSOVh5bjBnNWVmODFtMk12cTA1Uy04M2lRX25yMjBLb3FKeWRNNlplN1RCYzZTRTkwYThkNTNKSVVteklCVjlpTGE4MDdBNDAzWA",
       "title": "서울 전셋값 상승 98주 만에 멈췄다… 임대 70%가 ‘월세’",
-      "published": "2026-12-31T08:23:07+00:00"
+      "published": "2026-12-31T09:54:12+00:00"
     },
     {
       "id": "CBMibEFVX3lxTE9TcS1pbmNuWm1IYTZSNXlKUDN4el9BOHk5VE9hdFh5TDJ4Ukl4ZW9ZV1c2UWpoZ2VnUXdmbm1XblZnMDBuRXZqYkZvLXpKdTBWQ1d1dUJUQXlpVVBILXl2dWl6OFppUF9uSC1lZQ",
@@ -7000,6 +6820,186 @@
       "id": "CBMiWkFVX3lxTE5kZTVtWkswR1hMVXV5VTAwX2Q0OXQtRlZ4ODBiMFk3WlVNb0hVVTJrYnZ0YUxNYlJ2WGdqVElxZ1I3ZWFUS25ZUVdqY0prWm44WXZFSFpJaVFFQQ",
       "title": "부동산원, 국토부 공직복무관리 평가 우수기관 선정",
       "published": "2026-12-30T05:34:58+00:00"
+    },
+    {
+      "id": "CBMiaEFVX3lxTE5PQ2p0T052aGJvcXR3aWFlSVdfZHJTUl9Jb3F2YXZydEhCYVNUWWlmamhhR3FEa0FaVnhsV0p6OWdsVUNTU1l5WURtUWU3Z0Z5MkhjaEpsanVNTktZMjJnSXE0ZnQzNlNJ",
+      "title": "새해부터 거주 1주택 종부세 공제 14억…보유공제는 거주공제로 전환",
+      "published": "2026-12-31T12:21:58+00:00"
+    },
+    {
+      "id": "CBMiZkFVX3lxTE1hR0Fnd3hTQVRMZER0aURuYmt2U2FQM0pOTlNYWHh3T09FalJ2NGdkdlNraTZfSnNMR0FxZDBISnA2em0tZUFwS3VoSWRxYjlYLUFVREk5SkVxd29ueWV4ay12dVFhZw",
+      "title": "서울 ‘월세’ 비율 70%…전세의 월세화 가속",
+      "published": "2026-12-31T12:20:00+00:00"
+    },
+    {
+      "id": "CBMiREFVX3lxTE02cGtvc195YkNjdVZLNWUteFdPN2ptRHNMX2wyY25kby1scENONUkxZXE5NmJ1MVViNTlFVngtTWtZVGNL",
+      "title": "공공주택 공급 속도 높이는 LH…내년 사업 규모 확대",
+      "published": "2026-12-31T12:00:59+00:00"
+    },
+    {
+      "id": "CBMiZ0FVX3lxTE5tUlE2T1lGNl9OTDZIbzhheFBBdTYxdGtLQTVZdjlqTmJUZ3RuU2QySkItblRIUkM3c3g0dnNfTnpIUkE3UF8wRUY1X2R5dE5LOHR5RVhZQU9XRVFiSFNPZGZ5WjJrajQ",
+      "title": "경산시, 2027 공중케이블 정비사업 공모 선정",
+      "published": "2026-12-31T11:57:43+00:00"
+    },
+    {
+      "id": "CBMihgFBVV95cUxOX0xCaEoyLXAxQUcwUEFNUHpxTnNxZFkxWkh0UXpEcFNiWmFfSm1ZTG8yVGlwRUZkS3lHQkF0Q2R0eFhMN1B0RkY4YjhmRG8xOHl1dGRXd2RkajhrclBmNVphOGpNSld0aC12ZTM3MjBxYVZoT0M5N0RBOTVvVkF4U19QcWUydw",
+      "title": "2026년 대구 아파트 가격 하락 폭 축소...전세는 상승 전환",
+      "published": "2026-12-31T11:52:40+00:00"
+    },
+    {
+      "id": "CBMihgFBVV95cUxPZHE2UjJnOXpkOXNoY1hWUlRRYW1XRXlGa1R2dnRJdHExdGJfOFNPOUFUTktVS29Md0dpaHY3dzhEdzJ5bzZ2eS1rMHdlMDRvM3RCUThBSG5YaEpLcElITUUya0dLUHhNdTlMNUdKMlFmNllLMVI1eXZKek4xZXRnSGlOellzQQ",
+      "title": "대구 재건축 시장 '재초환' 영향은?",
+      "published": "2026-12-31T11:52:40+00:00"
+    },
+    {
+      "id": "CBMickFVX3lxTE02by16UlVCbktVdkJuVzBWVUdUMTloTWlvRV95ckF1TFE3NVZNelJhNzhyZURKQnZlVGczWTJZVUd6VUVhQ19ZeHJoWExUMmJjTWhiNVByeTZRRHRpT1JTZjBlWFk3MmMtczR4cE5DeFpGQQ",
+      "title": "[2027 이렇게 바뀐다] ① 청년정책, 취업부터 월세까지",
+      "published": "2026-12-31T11:24:14+00:00"
+    },
+    {
+      "id": "CBMiX0FVX3lxTFBxdE5GZnhfWnJIUkp6eHk2MUpuangzbTRyd3lRemJfaGtnSEE4cG5tM0pMdl9IMHlaSUd1VW5FZTVvZ3k3U1d3cWdPaDN6WktsSTFRbzBqVjBZTkdraFVr",
+      "title": "‘청년월세’ 지원 대상, 중위소득 100% 이하로 늘려",
+      "published": "2026-12-31T11:23:00+00:00"
+    },
+    {
+      "id": "CBMiZEFVX3lxTE1MUjFrN182a05LTU5aMmNCUzZzM0dKUUdaRkdrbTNvSTZjR09ZYTNuX3hORUVjc0pCcG5lUFdZX2RCdTNyb2c0OWJHMnQ3S1V4WVpyMkpWT3hNZzQ4Y3I0Nm0teS0",
+      "title": "서울 전셋값 100주째 상승… 재건축 이사철 분산한다",
+      "published": "2026-12-31T11:00:00+00:00"
+    },
+    {
+      "id": "CBMiTkFVX3lxTE84ajNldTk5UlVzT2dnRjVfaFRzbVBFYzFWM2hPR1RNUWdlbWs1MGRyV25Fd2NnZVM0SllSNHZqUFc1RGlJZVhiaW9KY05nQQ",
+      "title": "'구해줘 홈즈' 나와 얼굴 알리더니, 이걸 노렸나…“52억 전세사기 터졌다”",
+      "published": "2026-12-31T10:52:54+00:00"
+    },
+    {
+      "id": "CBMibkFVX3lxTE5fQWE1bWp3MGVVR1lSRmNJVHJTS2c1cTl5Z1l5V05RT2lOM0Zid1J5cDF0VS1SSkEzR19PRkhPUVdOVWJ4dnJRSWUxbzdvRTJWSGFHd0pwdGQ3cFZmdlkzRmUxNU1Oa2R6c1ZLeUdn",
+      "title": "군포시, 민선9기 제2차 당정협의회 열어… 재건축·재개발 등 7대 현안 점검",
+      "published": "2026-12-31T10:50:38+00:00"
+    },
+    {
+      "id": "CBMib0FVX3lxTFA2dGQxTFdXeEhTYmZDV0p5WVRNWDcxV0xILWEyRFpGZDZab0lMaWpIbDRJYUtmcHV0ZVFYcGJUelZSZ0dpQTBzZmc2cWppX0NoV1BwRlNudUhVbG1iSEE5SGg3ZmwzREFnVTZJUFR0SQ",
+      "title": "전국 아파트 매매가 보합…서울은 하락, 전셋값은 상승세 지속",
+      "published": "2026-12-31T10:42:48+00:00"
+    },
+    {
+      "id": "CBMiaEFVX3lxTE1XOU1VVGU2N0YxRTJZcTRyT1l5QkZfOExhTVV3NFVkVTc0UWgtVEQ1T0VqY1FMcTRfRHFmaDRQUHlzVUduQTF5VW9iQXh2TVNESjZDR2dZV0dnMFpER0NEamJHdmFsVTZr",
+      "title": "수도권 1주택 전세대출 보증 70%로…국민연금 보험료 인상",
+      "published": "2026-12-31T10:40:00+00:00"
+    },
+    {
+      "id": "CBMibkFVX3lxTE1WNzhSb0JET1o5eTNzMUFBVExkZ1VseGNPRjNVVUJWeVJ2Uk5YTUNWOXRGT2RZY1BWWHpZLThURmtWYXNsS3FJZ3B3Ul9lZ09uYjB4V0NYM2x6RDZvSWl1dFFON1lxRUQtdlBVaG1n",
+      "title": "군포시, 노후계획도시 재건축 4개 구역 특별정비구역 심의 통과",
+      "published": "2026-12-31T10:37:36+00:00"
+    },
+    {
+      "id": "CBMiaEFVX3lxTFBnMWpRTmtnUU9kejhFc1hOVlNXTnRIdWhWQ3JFTzY2M2YwMDJuMmpuaEFTSFVOMUhWcHJzSjY3Z1ZrVjNocXpuSGJxZlhPc3B6TG5QQXVaaHdwNXdLejRCR2ttR2xDNXBz",
+      "title": "서울 아파트 매매·전세 동반 약세…집값 조정 본격화",
+      "published": "2026-12-31T10:33:06+00:00"
+    },
+    {
+      "id": "CBMiWkFVX3lxTE81cjEzenFvZENjOFkzb3JYeEZJODVoeUhRYlltbWl5T29MUTg1V1FVNzdBckVLRW1SdzR6RWJuN1N3V3d4Vm9BUGxNVHUyV3E0eEZwMllmQWhnUdIBX0FVX3lxTE9JamxxVEZwTkJTNWl3NEFfU2VNS1N3ZjNYV1JfRXRzX1JXdXVfUkxTSGlDb3pMX20wSTR6Z1l4YmVOMzhwbGR2UzREUlNhV1psX2NmRVB3MEJrX1dZQXpR",
+      "title": "서울 아파트값 5주째 내리막…작년 누적 상승률 8.55%",
+      "published": "2026-12-31T10:23:00+00:00"
+    },
+    {
+      "id": "CBMiaEFVX3lxTFA0a1dxODRuaWNOZ2wxckhtU213aVVlekhRS3BFVjRLWjdQcTFxeE84LWdEQ0Zia1ZZYnkxSFk4TG1lSjBuc01mdE9zbmQtWWZ0dGhuRm50WFR5NG1TOXUzQ3RXTW5uam83",
+      "title": "서울 아파트 전셋값 99주 만에 멈춰…송파 0.29% 내려",
+      "published": "2026-12-31T10:20:00+00:00"
+    },
+    {
+      "id": "CBMickFVX3lxTE0zZklIcVZteFdNcXhFZ3ZyQVM1R2dWWWtBLUJoSkRMVk9pQUlaSXNNcThfQnNvaVJWSlY1R2d5NW5mN0tpT294VFNWUHVOY0Y2VWdKZXVFdklnVVFOVVRjY2NQZnl4aWdtSVZ3a092QmxwZw",
+      "title": "‘구해줘! 홈즈’ 출연 임대인, 52억 전세사기 의혹",
+      "published": "2026-12-31T10:17:22+00:00"
+    },
+    {
+      "id": "CBMic0FVX3lxTE04UXpSZnlESkxsZkxfZDhnNHg1VWR4R0hhUlBVZ3hvU0w3bGdoeWxrU1RnYVBlR3hacEUxUVhBYzN0bVNEUnZiUXJlUWpJRGczN2EzY2FtLVdvR0xLM0FKS3kzWWExakRHZC1RbkpLU2JHODQ",
+      "title": "서울 아파트값 5주째 하락, 전세는 99주 만에 보합 전환",
+      "published": "2026-12-31T10:06:52+00:00"
+    },
+    {
+      "id": "CBMiZEFVX3lxTE56ZzNuSkJ6QUhLUmVEZHp6anR6eGhvNG02SVo4N3N3bURfb3JfR0VfOUdrRDJka0tudWpZajFOOE9tcUpSZ1hnVXI0Y2VsNFFZUEtPWUhFbE0wbFZucVhJemxrWm4",
+      "title": "서초구, 반포현대 재건축부담금 결정‧부과…주민 부담 최소화에 최선",
+      "published": "2026-12-31T10:04:58+00:00"
+    },
+    {
+      "id": "CBMicEFVX3lxTFAzblJlNFFPYjhYWVU3XzFOREgzRFVORGpZbHYybkRuR1JGamtnam5vSThjMTdXX0NFX0twbV9PLWRVU1duNE81TE5lQUY1ek5mSGg0UDBxc1UxVFg1LXpVWTNQaHJXajJDRG9JYzU0bks",
+      "title": "서울 서초 롯데캐슬 아트팰리스, 1순위 평균 24.5대 1… 내년 1월 4일 정당계약",
+      "published": "2026-12-31T10:02:38+00:00"
+    },
+    {
+      "id": "CBMiW0FVX3lxTE9aelcydUVBcVlsVDdDUFVhaXJEeW82ZXk5Y1Uwem1QbTlpNVdic09Lc2x3MXN2WmMxeElBVU9OcEZmN25vclRYMnN6UUlUbThWRlhlclludWJKNjTSAWBBVV95cUxPY3RTX2hZcURFeVRkVG9INTY0WmxLT05RTGRzYS13akswSUVtc19CQUdMRWNsTUYyNVVJQWxqSkRLTUlyOGdKTHgtd0lTQnpvZ3E3ODJqOTBuVjNEWTlHUmY",
+      "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+      "published": "2026-12-31T10:01:13+00:00"
+    },
+    {
+      "id": "CBMiZkFVX3lxTE94TWRVY3Z4blVCaEItZkdRM2xSSVVaM0tXXzNXV0pHN0xtTGdNNzZOZkU0bXR1WHA1NUlWX05lOU04eWxqSVJ0cjhDMzBHSGxIYTV6YXBiSktPTWloZTVZcDE1ckF4dw",
+      "title": "`구해줘 홈즈` 나온 집주인 믿었다가…52억대 전세사기 터졌다",
+      "published": "2026-12-31T10:01:00+00:00"
+    },
+    {
+      "id": "CBMiaEFVX3lxTE5NT251NDB2MFZSUTVJVnlQckhYTlFGODdnb1A5bm8zTkNCcmg5ZWNDVDRTbnI4ZGk2S2x4QmFkM2FVR2pCRFNTRVFUaUZNN29mQWVCRm14TDNZU19qamVCQkZYOXNEeWpN",
+      "title": "서울 아파트값 5주 연속 하락…강남3구 낙폭 줄고 중하위권 상승세 둔화",
+      "published": "2026-12-31T10:00:30+00:00"
+    },
+    {
+      "id": "CBMib0FVX3lxTE5qTE1hRFpvUFhZLXFkX1FMRkdxWUo1d0ZVZHZEVUxWdDBLVnNfbzVsb2J3R1NuU0NOb1RfMjNKV3k5NGVXM2hFRVAtdUhDMlgwdTRyQnZMd3dlOXpiYXVpN2k3a3RlTERmR3RsTl9XTQ",
+      "title": "강남불패 깨진 2026년...외곽·전셋값은 뛰었다",
+      "published": "2026-12-31T09:58:00+00:00"
+    },
+    {
+      "id": "CBMibkFVX3lxTE1aRkZkZDJUWDZwOFROc29Zc2g5TVVERTZydi1kNlRXaXdOZ2JBMDFGeDl3MFQzZGVQZTNOZ3dvb3JhbEdTdGdSRnR6eGZ1VlU3Y0F2V01weGhtd1VxTjB6UFBnTmIxdHF5NEN2MTZ3",
+      "title": "[데일리 경제 분석] (12월 31일) 물가 다시 고개 들고 월세 시장 커졌다…새해 경제, 성장의 온기를 가계와 중소기업에 돌릴 수 있을까",
+      "published": "2026-12-31T09:57:47+00:00"
+    },
+    {
+      "id": "CBMic0FVX3lxTFBycGVqVW1YLXBRVEJTSmkyZ25uLXhSS2lYdnBDZzQtOTVwZVQ1M00wdENSaHpTNktVeUVsazhwQWptLTVldWF3OWxiN0J2S3gtMUdFRmFHNDJKOVh5RFBTbEtxZVM2U01XY1ZReFdQZHo4X3M",
+      "title": "서울시 “전세 100주 연속 상승·내년 갱신권 만료 6.5만 가구” 정부에 규제 혁파 촉구",
+      "published": "2026-12-31T09:46:46+00:00"
+    },
+    {
+      "id": "CBMickFVX3lxTE1HZGp0UTRUUlZMRlVKQUV5VjA3dG5YcTZ1YTRCLURXZjZkaU1OeXVNbWU0TVNpQjV3V0hHdDhPV21GSmVZWWJyZVFTRUFoNFhTSkhJWXVFYV9BVE1mMV9jbFNhTFd6ODF4WU1xRFdDZGdtdw",
+      "title": "수원 장안·팔달·영통구 아파트 거래허가제 6개월 연장…내년 6월 말까지",
+      "published": "2026-12-31T09:41:32+00:00"
+    },
+    {
+      "id": "CBMiU0FVX3lxTE4wZzlUd2dPT0Z3V3pwRUh3ZmNGOWZrOE9nUWhFX1pONXJ0VmJ2TlozOF9RTlpmR29YbW9MdUlEb3E2S0VrSmJxSF9IMmJadDVtLVU00gFYQVVfeXFMT1ozbVRoNXBmWE9aWlByLUpjT3ZzWm5yWXd6WFA2bndrZl9RS0xXam16aHhJWEtEWmM1MEt3eDJPY2ZtOWpDR3QwdUpoU2tOUE8xY0lQbngyeA",
+      "title": "내일부터 1주택자 전세대출 빡빡…월세 세액공제 확대",
+      "published": "2026-12-31T08:51:00+00:00"
+    },
+    {
+      "id": "CBMibEFVX3lxTE43Qkd4cmRjZ3JkZUFLa3ptX1FhZ1VNdktyTjdPQ1kzQWhQLVRuUmFPaU1jTW5WQ0NfMTlPWTY2dm5OTU9RWDQzeUQtUUVXUERrdXhkc2hmcTFTdGVOVll6amFlS05xWnBRSG53dA",
+      "title": "올해 서울 아파트 매매 8.55%·전세 9.89% 급등… 전셋값 11년 만에 최고",
+      "published": "2026-12-31T08:49:26+00:00"
+    },
+    {
+      "id": "CBMicEFVX3lxTFBBWmk4ZWhYUTBIcElNanNVSXFIQm1mUmREMThxOUhUUHJoclJsSlBrX0RTWVhCSlVkRmpWRkZVS09POWI3ZXJtNTkxY3FLSXhuQzIxUndXRmFHYkxDQ1VERlg5dnRKTXRpNHRNRnpLT2Q",
+      "title": "2026년 대구 아파트값 0.92% 하락…전세 1.26% 상승",
+      "published": "2026-12-31T08:38:52+00:00"
+    },
+    {
+      "id": "CBMiWkFVX3lxTFBWb2k1TDlGOEp5RUh6QVJ0VE1DOGZpdko4ZUNkclBpNkdoU0I1Y010ZEVLTjZPbmZuaUNWQWZKdWhjSllUQ3VTU1NDWGJJMVVIaTYzUWhTak9odw",
+      "title": "[단독] 재초환 53곳 중 비강남 절반 넘어… 한강벨트 15곳·외곽 13곳 [서울 재초환 전수분석]",
+      "published": "2026-12-31T08:19:25+00:00"
+    },
+    {
+      "id": "CBMiU0FVX3lxTE5PWUhaUjJGdFpOS3pka1k0ZWJvMHlmQWp4TDRYZDhOc25BOGRDMXRVX3dfeWk5TEE1OWFSODZZNGE3NGl5Zk9fYjl4WEF6ZDJucFNJ",
+      "title": "서울 아파트 전셋값 98주 만에 상승 멈춰, 매매가는 5주째 하락 🏠",
+      "published": "2026-12-31T07:25:52+00:00"
+    },
+    {
+      "id": "CBMiVEFVX3lxTE5vV3VtalJQYmhrR1Qyd1lGMHNUZ0JLVnlveXdoek96ZlF6ZmYzOXdYVUhxai1nVElna0RqNW9sZVpzOTZUVk5GeTlna3Z4Rm5QSHpBXw",
+      "title": "올해 가장 많이 조회한 아파트 ‘헬리오시티’…실거주 최대 불만은 ‘주차’",
+      "published": "2026-12-31T07:00:00+00:00"
+    },
+    {
+      "id": "CBMiZ0FVX3lxTE1iclZrLThsWWkzcVN5Q2FTLURmSmRBdFMtb2tZT3JOVU5DRmZaLUR6UVE3SlBUZjZhdkQ2b0JiU1daQU44TjdNamlJbU1CSExzSDVENlpyMThvZUVic3JSNTgzZ25ZaGs",
+      "title": "새해, 은행들 대출 빗장 연다…신용대출 한도 1억→연소득",
+      "published": "2026-12-31T06:37:00+00:00"
+    },
+    {
+      "id": "CBMiVEFVX3lxTFBJSWRQMmJuNEtUR3RnZjdMSFg3MDlyMUZBQy1Dd2hFOWFyenFsOGQ3cjl4eFZpakx3RG1DYUtvWW8xN1Q3X2hfRnlGdVZzZVR2UG9qdg",
+      "title": "엇갈린 의정부 vs 파주…역전의 기회 올까 [감평사의 부동산 현장진단]",
+      "published": "2026-12-31T06:10:50+00:00"
     }
   ]
 }
