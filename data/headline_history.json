@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:57:23+00:00",
+  "updatedAt": "2027-01-02T09:43:05+00:00",
   "headlines": [
     {
       "id": "CBMiTEFVX3lxTE5JS0d5azJ2N0VnQzNGN005NC05ZGFieWEycFhsMFRyUF81Y0VEQWZzMDl3MktoTUtEVjJpaC1yOW5nUEQ3Q181MXFtbFo",
@@ -15,11 +15,6 @@
       "id": "CBMiQEFVX3lxTE5lOHJVM3ZEckprZUphSXVtZkZaRVZ3ZnJRZTA5a0RjcGVobDF1MEhITS1VWmVSa2RUTXQ1Zjk0T0I",
       "title": "내 돈으로 청약 가능한 아파트｜분양가·계약금·필요자금 총정리 (12/30)",
       "published": "2026-12-29T21:25:00+00:00"
-    },
-    {
-      "id": "CBMic0FVX3lxTE50bm1WdVhROGNkVnBGbVVrNW15SjNJdmhqZkxwenEzTzZqbnN5V1hleUZHRk9XanpUb3Jjd3RvVTBkVFBoLU12Y0F3RVQ4cUVfQnJjUWVOWEFoMy0zcUVLYXhNb01nYi1acDU1N1NMOXQzQkU",
-      "title": "文 정부 국토부장관 \"강남 집값 잡기로는 실패…주거 복지 강화해야\"",
-      "published": "2026-12-26T08:00:00+00:00"
     },
     {
       "id": "CBMiVEFVX3lxTE1jT1N2M3RZOU1oUU9uNTA5bDFSMkNHTG52RE90OXJHcnI2anpaYmd5RmZ5em53OVpVaTJNS0RReklNZ1E4dXRvT0hVRkp0cm9YWGlvbA",
@@ -783,8 +778,8 @@
     },
     {
       "id": "CBMic0FVX3lxTE8wUHpYNkV5WHRMSndEOU9TNGFWREdsakdfbmtZTllCY1dCaFdsOVZVX1Z4UmFNdGdwX1FRV2NjQmtVaVRISnJtaDlVQXp5NWlwQXFCSFJUajUwMVhrdlBZdDl5a0k1bzZWazFUSlhXRUo1SzA",
-      "title": "[데스크칼럼] 평당 1억도 ‘로또’라니…분양가 상한제의 불편한 진실",
-      "published": "2026-12-29T18:50:00+00:00"
+      "title": "[데스크칼럼] 민낯 드러낸 ‘디에이치 반포124’ 분양가",
+      "published": "2026-12-31T08:00:00+00:00"
     },
     {
       "id": "CBMiiwFBVV95cUxNNHExNjFGVFVSV3pDTkVEenBsSC00S2xrajJ6bVpzaDNDaDhuNmlzOGlfVUZOZDNud0VERDFBYXhsdHVUeXgwX0VQa1RCSnAxZjRTanNpRC1HQl9MM3BrMGUyc3BPY25pcU5scGJuZ1FSdHdxTXRKTTZuUUR3UDc0NElGbHB4SlgtZ0ZR",
@@ -7000,6 +6995,11 @@
       "id": "CBMiYEFVX3lxTE5SeEczS1IxcmdyRXVfYUlST2ZCOVZJV0w4b2JkYWc2S1dCamYwRU5WMEVqem44N3VMelJlcjdDemFaQVktb0ZHalVFYzVOSndKZmVPZzFOQ1JlOWtqRkdzOdIBeEFVX3lxTE8xZExOTHlPQmgtZGgtUUlrZjJ1MmkzU1l5NUtKY21CRVVOaHV5QWZCWm1XcHIwZHBvTkNFVG5aNHJoRjk0aW5QeU1maWFEWE1XNUtVM1Z5NGJ4Tms0aUJkQWNZSUpvZlNtZU9xanBMd25XTWFfeGQ0bQ",
       "title": "강남 집값 떨어지는데 중저가 주택은 오른다…올해 부동산 시장 전망은",
       "published": "2027-01-02T03:31:00+00:00"
+    },
+    {
+      "id": "CBMiWkFVX3lxTE16VlFKcjd0QXJWWVRSSUZESnVIYU53eXM4a2VHNFZ2Ym1NaFU1ZGlYVVRERS1YRFd4NnNnb09sNkt2M05CZXpZamlRZU9MNnNkakxnVGpiSXJoUQ",
+      "title": "\"2년 전엔 이사 꿈꿨는데\"…갈아타기 사다리 끊긴 수도권 [아파트 계급사회 下]",
+      "published": "2027-01-02T09:30:03+00:00"
     }
   ]
 }
