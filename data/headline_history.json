@@ -1,15 +1,10 @@
 {
-  "updatedAt": "2027-01-02T00:59:46+00:00",
+  "updatedAt": "2027-01-02T03:51:26+00:00",
   "headlines": [
     {
       "id": "CBMiTEFVX3lxTE5JS0d5azJ2N0VnQzNGN005NC05ZGFieWEycFhsMFRyUF81Y0VEQWZzMDl3MktoTUtEVjJpaC1yOW5nUEQ3Q181MXFtbFo",
       "title": "새집 사고 옛집은 나중에 팔았다면, 주택담보대출",
       "published": "2026-12-26T14:32:39+00:00"
-    },
-    {
-      "id": "CBMisgFBVV95cUxORUtTTTJaUkZoMy1pSTdrc0RlQlJqUE1ZVlB4QmlTYjFoaXl4emVsb3lqSGI1R0NUYU9sVTR0VVZHUTFQcVAxdVgzVmNyZ05sN1pTcHNibW9fd2c1WEE3d3VqYTY0NUVhNGxtWW9OX28ydXg3cnF5RHJJSVFjRWNoRlZVSHM0dnQzaThBOGhDR0pNYWlGSEN4X0NjZmF4RFR3MVpGSUJyVW1XZnJuQ29MRE9n",
-      "title": "건설 전문 잡지는 부동산 시장의 새로운 법적 틀에 대한 세미나를 개최했습니다.",
-      "published": "2026-12-26T03:21:09+00:00"
     },
     {
       "id": "CBMiT0FVX3lxTE1WTUdRUUx4Tk1KSWNMenI3Y1VuRDQ3ZU5UX0gxdzBPc3YyRGtuXzNmN3pvNHNkak1uTGNIeGhmVjdwWWVfRklQYTJKa2Fta0E",
@@ -45,11 +40,6 @@
       "id": "CBMiT0FVX3lxTE1lanlBVkNOSWtCRTJtZnh1UmhPMGszQW04M0RnZS1oZHFRUzA2R3lGZHhlTzVTcHk2TFZ3ZzNCWjdJMndmeDczdGNYa2lJUEE",
       "title": "집을 팔고 세입자로 계속 살면 대항력은 언제 생기나요",
       "published": "2026-12-27T23:07:24+00:00"
-    },
-    {
-      "id": "CBMib0FVX3lxTFBvRTJTRUk0U2JYM3JWS2p2Y1RTcE0zR2Z4RWQ1QVVLRlMtS2V3RWVmd0xqSDY3Rk12Q19ianR2R24xaUxSVkhydm5UcGY2dlI2T1BrV0tpelktOUVtOWdJcm5hbjlpOEc2d25hcmFMWQ",
-      "title": "올 겨울 전남 광주 아파트 시장 곤두박질…5주째 하락",
-      "published": "2026-12-26T01:55:55+00:00"
     },
     {
       "id": "CBMiXEFVX3lxTE10ZUk2TEQ3QWZDREhjc3pSM0RLM1k3QmFSQ21sdGVMeGJ5eXB6aHZhbFdXSUlqX21tclM2UHAzZzFwTnp0M3pQMnpnNzl1LVJwN2lqMWVNcDVRTmY2",
@@ -7000,6 +6990,16 @@
       "id": "CBMia0FVX3lxTE9RU01Wa3RLdnJLU2p0Mmhla1VPRV9QMVdHbVRLMFlJOU1NVlVpRlJRb0F4TnJOT2pJQzdvX2xSd2E0U3hfeWFIb3lFNVUwUkgyc0RSaFAydWVkbktCSTBVdlZiWmJWcnlQWk5r0gFvQVVfeXFMTjh0U0VfUW9hQlE0MV9sWjZxSHFGcE1feU1TbUtmY3d4MGNCSExmaGV4S3l0WVFvNlRqV2JQUnp6N29zejNqOHhBTHQtZVhoWjRxSlR4RFdLUE1uSVJ4VEVlWnNiVWVlUHhyS29kVi0w",
       "title": "헝다 파산·비구이위안 지급 중단·완커 만기···中 부동산 '흔들'",
       "published": "2027-01-01T21:01:40+00:00"
+    },
+    {
+      "id": "CBMic0FVX3lxTE1nalNQbFp2OS1MYnk1NnlSRGw1aHZOTHdJdVFfQVpycEh6TUdoT3FIclJFeTAzQWZ2Y2VfNklUU1NMVS1uTzBmVWFmbDhlOTJQbVVJZkpsV0wwekpsX29Ha1BrSVpYaWd5MnhBdGRUZjZQbXc",
+      "title": "월세 4000만원 시대…서울 아파트 평균 월세도 170만원 넘었다",
+      "published": "2027-01-02T03:32:49+00:00"
+    },
+    {
+      "id": "CBMiYEFVX3lxTE5SeEczS1IxcmdyRXVfYUlST2ZCOVZJV0w4b2JkYWc2S1dCamYwRU5WMEVqem44N3VMelJlcjdDemFaQVktb0ZHalVFYzVOSndKZmVPZzFOQ1JlOWtqRkdzOdIBeEFVX3lxTE8xZExOTHlPQmgtZGgtUUlrZjJ1MmkzU1l5NUtKY21CRVVOaHV5QWZCWm1XcHIwZHBvTkNFVG5aNHJoRjk0aW5QeU1maWFEWE1XNUtVM1Z5NGJ4Tms0aUJkQWNZSUpvZlNtZU9xanBMd25XTWFfeGQ0bQ",
+      "title": "강남 집값 떨어지는데 중저가 주택은 오른다…올해 부동산 시장 전망은",
+      "published": "2027-01-02T03:31:00+00:00"
     }
   ]
 }
